@@ -288,6 +288,66 @@
     .survey-bar-bg { height: 6px; background: #e5e7eb; border-radius: 3px; margin-top: 10px; }
     .survey-bar { height: 100%; border-radius: 3px; transition: width 0.5s; }
 
+    /* Candidates Section */
+    .cand-section {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+    }
+    .cand-section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+    .cand-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .cand-card {
+      background: var(--bg-card-hover);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 10px 6px;
+      text-align: center;
+    }
+    .cand-img-wrap {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      margin: 0 auto 8px auto;
+      overflow: hidden;
+      background: var(--border-light);
+      border: 2px solid white;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cand-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .cand-name {
+      font-size: 0.72rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 4px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      height: 2.6em;
+    }
+    .cand-party {
+      font-size: 0.65rem;
+      font-weight: 800;
+    }
+
     /* Swing/Tossup */
     .swing-section {
       display: grid;
@@ -461,6 +521,8 @@
 
     <section class="tally-section" id="tally-section"></section>
 
+    <section class="filter-section" id="filter-section" style="margin-top: 28px;"></section>
+
     <section class="map-section">
       <div class="map-wrap">
         <h2>Constituency Map</h2>
@@ -530,6 +592,7 @@
 
       renderTally();
       renderSwing();
+      renderFilters();
       renderTable();
       renderDistricts();
       await loadMap();
@@ -611,31 +674,42 @@
       return list;
     }
 
-    function renderTable() {
+    function applyFilters() {
+      renderTable();
+      colorMap();
+    }
+
+    function renderFilters() {
       const districts = [...new Set(predictions.map(p => p.district))].sort();
-      const filtered = getFiltered();
-      const el = document.getElementById('table-section');
+      const el = document.getElementById('filter-section');
       el.innerHTML = `
-        <h2>All 140 Constituencies</h2>
         <div class="filters">
-          <input type="text" placeholder="Search constituency or district..." oninput="searchQ=this.value;renderTable()" value="${searchQ}">
-          <select onchange="filterAlliance=this.value;renderTable()">
+          <input type="text" placeholder="Search constituency or district..." oninput="searchQ=this.value;applyFilters()" value="${searchQ}">
+          <select onchange="filterAlliance=this.value;applyFilters()">
             <option value="All">All Alliances</option>
             <option value="LDF" ${filterAlliance==='LDF'?'selected':''}>LDF</option>
             <option value="UDF" ${filterAlliance==='UDF'?'selected':''}>UDF</option>
             <option value="NDA" ${filterAlliance==='NDA'?'selected':''}>NDA</option>
           </select>
-          <select onchange="filterConf=this.value;renderTable()">
+          <select onchange="filterConf=this.value;applyFilters()">
             <option value="All">All Confidence</option>
             <option value="Safe" ${filterConf==='Safe'?'selected':''}>Safe</option>
             <option value="Lean" ${filterConf==='Lean'?'selected':''}>Lean</option>
             <option value="Toss-up" ${filterConf==='Toss-up'?'selected':''}>Toss-up</option>
           </select>
-          <select onchange="filterDistrict=this.value;renderTable()">
+          <select onchange="filterDistrict=this.value;applyFilters()">
             <option value="All">All Districts</option>
             ${districts.map(d => `<option value="${d}" ${filterDistrict===d?'selected':''}>${d}</option>`).join('')}
           </select>
         </div>
+      `;
+    }
+
+    function renderTable() {
+      const filtered = getFiltered();
+      const el = document.getElementById('table-section');
+      el.innerHTML = `
+        <h2>All 140 Constituencies</h2>
         <div class="count-label">${filtered.length} constituencies</div>
         <table class="pred-table">
           <thead><tr>
@@ -773,6 +847,18 @@
             </div>
             <div class="survey-bar-bg"><div class="survey-bar" style="width:${cf.surveyScore*10}%;background:${survC}"></div></div>
           </div>` : ''}
+          ${p.candidates ? `
+          <div class="cand-section">
+            <div class="cand-section-label">2026 Candidates</div>
+            <div class="cand-grid">
+              ${['LDF','UDF','NDA'].map(a => `
+              <div class="cand-card" style="border-top: 3px solid ${AC[a]}">
+                <div class="cand-img-wrap"><img src="${p.candidates[a].image}" onerror="this.style.display='none'" alt="${p.candidates[a].name}"></div>
+                <div class="cand-name" title="${p.candidates[a].name}">${p.candidates[a].name}</div>
+                <div class="cand-party" style="color:${AC[a]}">${a}</div>
+              </div>`).join('')}
+            </div>
+          </div>` : ''}
         </div>`;
     }
 
@@ -810,14 +896,24 @@
     function colorMap() {
       const container = document.getElementById('map-container');
       if (!container) return;
+      const filtered = getFiltered();
+      const filteredNumbers = new Set(filtered.map(p => p.number));
+
       container.querySelectorAll('path').forEach(path => {
         const qid = path.getAttribute('data-qid');
         const row = predByQid[qid];
         if (row) {
-          path.style.fill = AC[row.predictedWinner] || '#999';
-          path.style.opacity = OPC[row.confidence] || 0.5;
-          path.style.stroke = '#232323';
-          path.style.strokeWidth = '0.003';
+          if (filteredNumbers.has(row.number)) {
+            path.style.fill = AC[row.predictedWinner] || '#999';
+            path.style.opacity = OPC[row.confidence] || 0.5;
+            path.style.stroke = '#232323';
+            path.style.strokeWidth = '0.003';
+          } else {
+            path.style.fill = '#e5e7eb';
+            path.style.opacity = '0.2';
+            path.style.stroke = '#d1d5db';
+            path.style.strokeWidth = '0.002';
+          }
           if (selected && row.number === selected) {
             path.style.stroke = '#ffd700';
             path.style.strokeWidth = '0.015';

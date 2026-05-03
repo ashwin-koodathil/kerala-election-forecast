@@ -23,8 +23,22 @@
         "surveyScore": 7.95,
         "surveyRank": 32,
         "surveyAdj": 1.5,
-        "mlaName": "എ കെ എം അഷറഫ്",
+        "mlaName": "\u0d0e \u0d15\u0d46 \u0d0e\u0d02 \u0d05\u0d37\u0d31\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. R. Jayananda",
+          "image": "data/candidate_photos/26kla001.jpg"
+        },
+        "UDF": {
+          "name": "A. K. M. Ashraf",
+          "image": "data/candidate_photos/26kla141.jpg"
+        },
+        "NDA": {
+          "name": "K. Surendran",
+          "image": "data/candidate_photos/26kla281.jpg"
+        }
       }
     },
     {
@@ -47,8 +61,22 @@
         "surveyScore": 4.72,
         "surveyRank": 123,
         "surveyAdj": -2.0,
-        "mlaName": "എൻ എ നെല്ലിക്കുന്ന്",
+        "mlaName": "\u0d0e\u0d7b \u0d0e \u0d28\u0d46\u0d32\u0d4d\u0d32\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Shanavas Padhoor",
+          "image": "data/candidate_photos/26kla002.jpg"
+        },
+        "UDF": {
+          "name": "Kallatra Mahin Haji",
+          "image": "data/candidate_photos/26kla142.jpg"
+        },
+        "NDA": {
+          "name": "Ashwini M.L.",
+          "image": "data/candidate_photos/26kla282.jpg"
+        }
       }
     },
     {
@@ -71,8 +99,22 @@
         "surveyScore": 7.27,
         "surveyRank": 70,
         "surveyAdj": 1.5,
-        "mlaName": "സി എച്ച് കുഞ്ഞമ്പു",
+        "mlaName": "\u0d38\u0d3f \u0d0e\u0d1a\u0d4d\u0d1a\u0d4d \u0d15\u0d41\u0d1e\u0d4d\u0d1e\u0d2e\u0d4d\u0d2a\u0d41",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "C. H. Kunhambu",
+          "image": "data/candidate_photos/26kla003.jpg"
+        },
+        "UDF": {
+          "name": "Neelakantan",
+          "image": "data/candidate_photos/26kla143.jpg"
+        },
+        "NDA": {
+          "name": "Manulal Meloth",
+          "image": "data/candidate_photos/26kla283.jpg"
+        }
       }
     },
     {
@@ -95,8 +137,22 @@
         "surveyScore": 6.71,
         "surveyRank": 101,
         "surveyAdj": 0.0,
-        "mlaName": "ഇ ചന്ദ്രശേഖരൻ",
+        "mlaName": "\u0d07 \u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d36\u0d47\u0d16\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Govindan Pallikkappil",
+          "image": "data/candidate_photos/26kla004.jpg"
+        },
+        "UDF": {
+          "name": "Shyji Ottapalli",
+          "image": "data/candidate_photos/26kla144.jpg"
+        },
+        "NDA": {
+          "name": "M. Balraj",
+          "image": "data/candidate_photos/26kla284.jpg"
+        }
       }
     },
     {
@@ -119,8 +175,22 @@
         "surveyScore": 7.54,
         "surveyRank": 51,
         "surveyAdj": 1.5,
-        "mlaName": "എം രാജഗോപാലൻ",
+        "mlaName": "\u0d0e\u0d02 \u0d30\u0d3e\u0d1c\u0d17\u0d4b\u0d2a\u0d3e\u0d32\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. V. P. P. Mustafa",
+          "image": "data/candidate_photos/26kla005.jpg"
+        },
+        "UDF": {
+          "name": "Sandeep Varier",
+          "image": "data/candidate_photos/26kla145.jpg"
+        },
+        "NDA": {
+          "name": "Ravi Kulangara",
+          "image": "data/candidate_photos/26kla285.jpg"
+        }
       }
     },
     {
@@ -143,8 +213,22 @@
         "surveyScore": 7.41,
         "surveyRank": 61,
         "surveyAdj": 1.5,
-        "mlaName": "ടി ഐ മധുസൂദനൻ",
+        "mlaName": "\u0d1f\u0d3f \u0d10 \u0d2e\u0d27\u0d41\u0d38\u0d42\u0d26\u0d28\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "T. I. Madhusoodanan",
+          "image": "data/candidate_photos/26kla006.jpg"
+        },
+        "UDF": {
+          "name": "V. Kunjikrishnan",
+          "image": "data/candidate_photos/26kla146.jpg"
+        },
+        "NDA": {
+          "name": "A. P. Gangadharan",
+          "image": "data/candidate_photos/26kla286.jpg"
+        }
       }
     },
     {
@@ -167,8 +251,22 @@
         "surveyScore": 8.4,
         "surveyRank": 7,
         "surveyAdj": 3.0,
-        "mlaName": "എം വിജിൻ",
+        "mlaName": "\u0d0e\u0d02 \u0d35\u0d3f\u0d1c\u0d3f\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. Vijin",
+          "image": "data/candidate_photos/26kla007.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Rajeevan Kappacheri",
+          "image": "data/candidate_photos/26kla147.jpg"
+        },
+        "NDA": {
+          "name": "A.V. Sanil Kumar",
+          "image": "data/candidate_photos/26kla287.jpg"
+        }
       }
     },
     {
@@ -191,8 +289,22 @@
         "surveyScore": 7.13,
         "surveyRank": 83,
         "surveyAdj": 1.5,
-        "mlaName": "എം വി ഗോവിന്ദൻ",
+        "mlaName": "\u0d0e\u0d02 \u0d35\u0d3f \u0d17\u0d4b\u0d35\u0d3f\u0d28\u0d4d\u0d26\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. K. Shyamala",
+          "image": "data/candidate_photos/26kla008.jpg"
+        },
+        "UDF": {
+          "name": "T K Govindan Master",
+          "image": "data/candidate_photos/26kla1041.jpg"
+        },
+        "NDA": {
+          "name": "N. Haridas",
+          "image": "data/candidate_photos/26kla288.jpg"
+        }
       }
     },
     {
@@ -215,8 +327,22 @@
         "surveyScore": 6.74,
         "surveyRank": 98,
         "surveyAdj": 0.0,
-        "mlaName": "സജീവ് ജോസഫ്",
+        "mlaName": "\u0d38\u0d1c\u0d40\u0d35\u0d4d \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Mathew Kunnappally",
+          "image": "data/candidate_photos/26kla009.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Sajeev Joseph",
+          "image": "data/candidate_photos/26kla149.jpg"
+        },
+        "NDA": {
+          "name": "Sreenath Padmanabhan",
+          "image": "data/candidate_photos/26kla289.jpg"
+        }
       }
     },
     {
@@ -239,8 +365,22 @@
         "surveyScore": 8.64,
         "surveyRank": 4,
         "surveyAdj": 3.0,
-        "mlaName": "കെ വി സുമേഷ്",
+        "mlaName": "\u0d15\u0d46 \u0d35\u0d3f \u0d38\u0d41\u0d2e\u0d47\u0d37\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. V. Sumesh",
+          "image": "data/candidate_photos/26kla010.jpg"
+        },
+        "UDF": {
+          "name": "Adv.  Kareem Cheleri",
+          "image": "data/candidate_photos/26kla150.jpg"
+        },
+        "NDA": {
+          "name": "K. K. Vinod Kumar",
+          "image": "data/candidate_photos/26kla290.jpg"
+        }
       }
     },
     {
@@ -263,8 +403,22 @@
         "surveyScore": 6.63,
         "surveyRank": 105,
         "surveyAdj": 0.0,
-        "mlaName": "രാമചന്ദ്രൻ കടന്നപ്പള്ളി",
+        "mlaName": "\u0d30\u0d3e\u0d2e\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b \u0d15\u0d1f\u0d28\u0d4d\u0d28\u0d2a\u0d4d\u0d2a\u0d33\u0d4d\u0d33\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Kadannappalli Ramachandran",
+          "image": "data/candidate_photos/26kla011.jpg"
+        },
+        "UDF": {
+          "name": "Adv. T. O. Mohanan",
+          "image": "data/candidate_photos/26kla151.jpg"
+        },
+        "NDA": {
+          "name": "C. Raghunath",
+          "image": "data/candidate_photos/26kla291.jpg"
+        }
       }
     },
     {
@@ -287,8 +441,22 @@
         "surveyScore": 8.35,
         "surveyRank": 9,
         "surveyAdj": 3.0,
-        "mlaName": "പിണറായി വിജയൻ",
+        "mlaName": "\u0d2a\u0d3f\u0d23\u0d31\u0d3e\u0d2f\u0d3f \u0d35\u0d3f\u0d1c\u0d2f\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Pinarayi Vijayan",
+          "image": "data/candidate_photos/26kla012.jpg"
+        },
+        "UDF": {
+          "name": "Adv. V.P Abdul Rasheed",
+          "image": "data/candidate_photos/26kla152.jpg"
+        },
+        "NDA": {
+          "name": "K. Ranjith",
+          "image": "data/candidate_photos/26kla292.jpg"
+        }
       }
     },
     {
@@ -311,8 +479,22 @@
         "surveyScore": 7.99,
         "surveyRank": 29,
         "surveyAdj": 1.5,
-        "mlaName": "എ എൻ ഷംസീർ",
+        "mlaName": "\u0d0e \u0d0e\u0d7b \u0d37\u0d02\u0d38\u0d40\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Karayi Rajan",
+          "image": "data/candidate_photos/26kla013.jpg"
+        },
+        "UDF": {
+          "name": "K. P. Saju",
+          "image": "data/candidate_photos/26kla153.jpg"
+        },
+        "NDA": {
+          "name": "O. Nidheesh",
+          "image": "data/candidate_photos/26kla293.jpg"
+        }
       }
     },
     {
@@ -335,8 +517,22 @@
         "surveyScore": 6.41,
         "surveyRank": 109,
         "surveyAdj": 0.0,
-        "mlaName": "കെ പി മോഹനൻ",
+        "mlaName": "\u0d15\u0d46 \u0d2a\u0d3f \u0d2e\u0d4b\u0d39\u0d28\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. K. Praveen",
+          "image": "data/candidate_photos/26kla014.jpg"
+        },
+        "UDF": {
+          "name": "Jayanthi Rajan",
+          "image": "data/candidate_photos/26kla154.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Shijilal",
+          "image": "data/candidate_photos/26kla294.jpg"
+        }
       }
     },
     {
@@ -359,8 +555,22 @@
         "surveyScore": 8.18,
         "surveyRank": 20,
         "surveyAdj": 3.0,
-        "mlaName": "കെ കെ ശൈലജ",
+        "mlaName": "\u0d15\u0d46 \u0d15\u0d46 \u0d36\u0d48\u0d32\u0d1c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. K. Sanoj",
+          "image": "data/candidate_photos/26kla015.jpg"
+        },
+        "UDF": {
+          "name": "Chandran Thillankeri",
+          "image": "data/candidate_photos/26kla155.jpg"
+        },
+        "NDA": {
+          "name": "Biju Elakkuzhi",
+          "image": "data/candidate_photos/26kla295.jpg"
+        }
       }
     },
     {
@@ -383,8 +593,22 @@
         "surveyScore": 7.78,
         "surveyRank": 42,
         "surveyAdj": 1.5,
-        "mlaName": "സണ്ണി ജോസഫ്",
+        "mlaName": "\u0d38\u0d23\u0d4d\u0d23\u0d3f \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. K. Shailaja",
+          "image": "data/candidate_photos/26kla016.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Sunny Joseph",
+          "image": "data/candidate_photos/26kla156.jpg"
+        },
+        "NDA": {
+          "name": "Paily Vathiatt",
+          "image": "data/candidate_photos/26kla296.jpg"
+        }
       }
     },
     {
@@ -407,8 +631,22 @@
         "surveyScore": 7.8,
         "surveyRank": 40,
         "surveyAdj": 1.5,
-        "mlaName": "ഒ ആർ കേളു",
+        "mlaName": "\u0d12 \u0d06\u0d7c \u0d15\u0d47\u0d33\u0d41",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "O. R. Kelu",
+          "image": "data/candidate_photos/26kla017.jpg"
+        },
+        "UDF": {
+          "name": "Usha M A",
+          "image": "data/candidate_photos/26kla157.jpg"
+        },
+        "NDA": {
+          "name": "P. Shyam Raj",
+          "image": "data/candidate_photos/26kla297.jpg"
+        }
       }
     },
     {
@@ -431,8 +669,22 @@
         "surveyScore": 3.02,
         "surveyRank": 137,
         "surveyAdj": -3.5,
-        "mlaName": "ഐ സി ബാലകൃഷ്ണൻ",
+        "mlaName": "\u0d10 \u0d38\u0d3f \u0d2c\u0d3e\u0d32\u0d15\u0d43\u0d37\u0d4d\u0d23\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. S. Viswanathan",
+          "image": "data/candidate_photos/26kla018.jpg"
+        },
+        "UDF": {
+          "name": "I. C. Balakrishnan",
+          "image": "data/candidate_photos/26kla158.jpg"
+        },
+        "NDA": {
+          "name": "A. S. Kavitha",
+          "image": "data/candidate_photos/26kla298.jpg"
+        }
       }
     },
     {
@@ -455,8 +707,22 @@
         "surveyScore": 8.2,
         "surveyRank": 18,
         "surveyAdj": 3.0,
-        "mlaName": "ടി സിദ്ദിഖ്",
+        "mlaName": "\u0d1f\u0d3f \u0d38\u0d3f\u0d26\u0d4d\u0d26\u0d3f\u0d16\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. K. Anil Kumar",
+          "image": "data/candidate_photos/26kla893.jpg"
+        },
+        "UDF": {
+          "name": "T. Siddique",
+          "image": "data/candidate_photos/26kla159.jpg"
+        },
+        "NDA": {
+          "name": "Prasanth Malavayal",
+          "image": "data/candidate_photos/26kla299.jpg"
+        }
       }
     },
     {
@@ -479,8 +745,22 @@
         "surveyScore": 8.13,
         "surveyRank": 24,
         "surveyAdj": 3.0,
-        "mlaName": "കെ കെ രമ",
+        "mlaName": "\u0d15\u0d46 \u0d15\u0d46 \u0d30\u0d2e",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. K. Bhaskaran",
+          "image": "data/candidate_photos/26kla020.jpg"
+        },
+        "UDF": {
+          "name": "K. K. Rema",
+          "image": "data/candidate_photos/26kla160.jpg"
+        },
+        "NDA": {
+          "name": "Adv. K. Dileep",
+          "image": "data/candidate_photos/26kla300.jpg"
+        }
       }
     },
     {
@@ -503,8 +783,22 @@
         "surveyScore": 7.73,
         "surveyRank": 45,
         "surveyAdj": 1.5,
-        "mlaName": "കെ പി കുഞ്ഞമ്മദ് കുട്ടി മാസ്റ്റർ",
+        "mlaName": "\u0d15\u0d46 \u0d2a\u0d3f \u0d15\u0d41\u0d1e\u0d4d\u0d1e\u0d2e\u0d4d\u0d2e\u0d26\u0d4d \u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f \u0d2e\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. P. Kunhammad Kutti Master",
+          "image": "data/candidate_photos/26kla021.jpg"
+        },
+        "UDF": {
+          "name": "Parakkal Abdulla",
+          "image": "data/candidate_photos/26kla161.jpg"
+        },
+        "NDA": {
+          "name": "Ramadas Manaleri",
+          "image": "data/candidate_photos/26kla301.jpg"
+        }
       }
     },
     {
@@ -527,8 +821,22 @@
         "surveyScore": 7.13,
         "surveyRank": 82,
         "surveyAdj": 1.5,
-        "mlaName": "ഇ കെ വിജയൻ",
+        "mlaName": "\u0d07 \u0d15\u0d46 \u0d35\u0d3f\u0d1c\u0d2f\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. P. Vasantham",
+          "image": "data/candidate_photos/26kla022.jpg"
+        },
+        "UDF": {
+          "name": "K. M. Abhijith",
+          "image": "data/candidate_photos/26kla162.jpg"
+        },
+        "NDA": {
+          "name": "C. P. Vipin Chandran",
+          "image": "data/candidate_photos/26kla302.jpg"
+        }
       }
     },
     {
@@ -551,8 +859,22 @@
         "surveyScore": 7.61,
         "surveyRank": 49,
         "surveyAdj": 1.5,
-        "mlaName": "കാനത്തിൽ ജമീല (2021-2025)",
+        "mlaName": "\u0d15\u0d3e\u0d28\u0d24\u0d4d\u0d24\u0d3f\u0d7d \u0d1c\u0d2e\u0d40\u0d32 (2021-2025)",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Dasan",
+          "image": "data/candidate_photos/26kla023.jpg"
+        },
+        "UDF": {
+          "name": "K. Praveen Kumar",
+          "image": "data/candidate_photos/26kla163.jpg"
+        },
+        "NDA": {
+          "name": "C. R. Praphul Krishnan",
+          "image": "data/candidate_photos/26kla303.jpg"
+        }
       }
     },
     {
@@ -575,8 +897,22 @@
         "surveyScore": 7.19,
         "surveyRank": 77,
         "surveyAdj": 1.5,
-        "mlaName": "ടി പി രാമകൃഷ്ണൻ",
+        "mlaName": "\u0d1f\u0d3f \u0d2a\u0d3f \u0d30\u0d3e\u0d2e\u0d15\u0d43\u0d37\u0d4d\u0d23\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "T. P. Ramakrishnan",
+          "image": "data/candidate_photos/26kla024.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Fathima Thahiliya",
+          "image": "data/candidate_photos/26kla164.jpg"
+        },
+        "NDA": {
+          "name": "M. Mohanan Master",
+          "image": "data/candidate_photos/26kla304.jpg"
+        }
       }
     },
     {
@@ -599,8 +935,22 @@
         "surveyScore": 7.23,
         "surveyRank": 71,
         "surveyAdj": 1.5,
-        "mlaName": "സച്ചിന്‍ ദേവ്",
+        "mlaName": "\u0d38\u0d1a\u0d4d\u0d1a\u0d3f\u0d28\u0d4d\u200d \u0d26\u0d47\u0d35\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. K.M. Sachindev",
+          "image": "data/candidate_photos/26kla025.jpg"
+        },
+        "UDF": {
+          "name": "V. T. Sooraj",
+          "image": "data/candidate_photos/26kla165.jpg"
+        },
+        "NDA": {
+          "name": "C. P. Sateeshan",
+          "image": "data/candidate_photos/26kla305.jpg"
+        }
       }
     },
     {
@@ -623,8 +973,22 @@
         "surveyScore": 6.74,
         "surveyRank": 99,
         "surveyAdj": 0.0,
-        "mlaName": "എ കെ ശശീന്ദ്രൻ",
+        "mlaName": "\u0d0e \u0d15\u0d46 \u0d36\u0d36\u0d40\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "A. K. Saseendran",
+          "image": "data/candidate_photos/26kla026.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Vidya Balakrishnan",
+          "image": "data/candidate_photos/26kla166.jpg"
+        },
+        "NDA": {
+          "name": "T. Devadas",
+          "image": "data/candidate_photos/26kla306.jpg"
+        }
       }
     },
     {
@@ -647,8 +1011,22 @@
         "surveyScore": 7.17,
         "surveyRank": 79,
         "surveyAdj": 1.5,
-        "mlaName": "തോട്ടത്തില്‍ രവീന്ദ്രൻ",
+        "mlaName": "\u0d24\u0d4b\u0d1f\u0d4d\u0d1f\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d4d\u200d \u0d30\u0d35\u0d40\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Thottathil Ravindran",
+          "image": "data/candidate_photos/26kla027.jpg"
+        },
+        "UDF": {
+          "name": "Adv. K Jayanth",
+          "image": "data/candidate_photos/26kla167.jpg"
+        },
+        "NDA": {
+          "name": "Navya Haridas",
+          "image": "data/candidate_photos/26kla307.jpg"
+        }
       }
     },
     {
@@ -671,8 +1049,22 @@
         "surveyScore": 7.11,
         "surveyRank": 84,
         "surveyAdj": 1.5,
-        "mlaName": "അഹമ്മദ് ദേവർകോവിൽ",
+        "mlaName": "\u0d05\u0d39\u0d2e\u0d4d\u0d2e\u0d26\u0d4d \u0d26\u0d47\u0d35\u0d7c\u0d15\u0d4b\u0d35\u0d3f\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Ahamed Devarkovil",
+          "image": "data/candidate_photos/26kla028.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Fyzal Babu",
+          "image": "data/candidate_photos/26kla168.jpg"
+        },
+        "NDA": {
+          "name": "T. Raneesh",
+          "image": "data/candidate_photos/26kla308.jpg"
+        }
       }
     },
     {
@@ -695,8 +1087,22 @@
         "surveyScore": 8.34,
         "surveyRank": 11,
         "surveyAdj": 3.0,
-        "mlaName": "പി എ മുഹമ്മദ് റിയാസ്",
+        "mlaName": "\u0d2a\u0d3f \u0d0e \u0d2e\u0d41\u0d39\u0d2e\u0d4d\u0d2e\u0d26\u0d4d \u0d31\u0d3f\u0d2f\u0d3e\u0d38\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Muhammad Riyas",
+          "image": "data/candidate_photos/26kla029.jpg"
+        },
+        "UDF": {
+          "name": "P. V. Anvar",
+          "image": "data/candidate_photos/26kla169.jpg"
+        },
+        "NDA": {
+          "name": "Adv. K. P. Prakash Babu",
+          "image": "data/candidate_photos/26kla309.jpg"
+        }
       }
     },
     {
@@ -719,8 +1125,22 @@
         "surveyScore": 7.5,
         "surveyRank": 54,
         "surveyAdj": 1.5,
-        "mlaName": "പി ടി എ റഹീം",
+        "mlaName": "\u0d2a\u0d3f \u0d1f\u0d3f \u0d0e \u0d31\u0d39\u0d40\u0d02",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. P.T.A Rahim",
+          "image": "data/candidate_photos/26kla030.jpg"
+        },
+        "UDF": {
+          "name": "M. A. Razak Master",
+          "image": "data/candidate_photos/26kla170.jpg"
+        },
+        "NDA": {
+          "name": "Adv. V. K. Sajeevan",
+          "image": "data/candidate_photos/26kla310.jpg"
+        }
       }
     },
     {
@@ -743,8 +1163,22 @@
         "surveyScore": 7.09,
         "surveyRank": 87,
         "surveyAdj": 1.5,
-        "mlaName": "എം കെ മുനീർ",
+        "mlaName": "\u0d0e\u0d02 \u0d15\u0d46 \u0d2e\u0d41\u0d28\u0d40\u0d7c",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Saleem Madavoor",
+          "image": "data/candidate_photos/26kla031.jpg"
+        },
+        "UDF": {
+          "name": "P. K. Firos",
+          "image": "data/candidate_photos/26kla171.jpg"
+        },
+        "NDA": {
+          "name": "Giri Pambanal",
+          "image": "data/candidate_photos/26kla311.jpg"
+        }
       }
     },
     {
@@ -767,8 +1201,22 @@
         "surveyScore": 8.26,
         "surveyRank": 13,
         "surveyAdj": 3.0,
-        "mlaName": "ലിന്റോ ജോസഫ്",
+        "mlaName": "\u0d32\u0d3f\u0d28\u0d4d\u0d31\u0d4b \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Linto Joseph",
+          "image": "data/candidate_photos/26kla032.jpg"
+        },
+        "UDF": {
+          "name": "C. K. Kasim",
+          "image": "data/candidate_photos/26kla172.jpg"
+        },
+        "NDA": {
+          "name": "Sunny Thomas",
+          "image": "data/candidate_photos/26kla312.jpg"
+        }
       }
     },
     {
@@ -791,8 +1239,22 @@
         "surveyScore": 4.19,
         "surveyRank": 127,
         "surveyAdj": -2.0,
-        "mlaName": "ടി വി ഇബ്രാഹിം",
+        "mlaName": "\u0d1f\u0d3f \u0d35\u0d3f \u0d07\u0d2c\u0d4d\u0d30\u0d3e\u0d39\u0d3f\u0d02",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. P. Jiji",
+          "image": "data/candidate_photos/26kla033.jpg"
+        },
+        "UDF": {
+          "name": "T. P. Ashrafali",
+          "image": "data/candidate_photos/26kla173.jpg"
+        },
+        "NDA": {
+          "name": "P. Subrahmanian",
+          "image": "data/candidate_photos/26kla313.jpg"
+        }
       }
     },
     {
@@ -815,8 +1277,22 @@
         "surveyScore": 4.52,
         "surveyRank": 125,
         "surveyAdj": -2.0,
-        "mlaName": "പി കെ ബഷീർ",
+        "mlaName": "\u0d2a\u0d3f \u0d15\u0d46 \u0d2c\u0d37\u0d40\u0d7c",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Shafeer Kizhisseri",
+          "image": "data/candidate_photos/26kla034.jpg"
+        },
+        "UDF": {
+          "name": "P. K. Basheer",
+          "image": "data/candidate_photos/26kla174.jpg"
+        },
+        "NDA": {
+          "name": "Adv. N. Sreeprakash",
+          "image": "data/candidate_photos/26kla314.jpg"
+        }
       }
     },
     {
@@ -839,8 +1315,22 @@
         "surveyScore": 5.12,
         "surveyRank": 120,
         "surveyAdj": -1.0,
-        "mlaName": "ആര്യാടന്‍ ഷൗക്കത്ത്",
+        "mlaName": "\u0d06\u0d30\u0d4d\u0d2f\u0d3e\u0d1f\u0d28\u0d4d\u200d \u0d37\u0d57\u0d15\u0d4d\u0d15\u0d24\u0d4d\u0d24\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "U. Sharafali",
+          "image": "data/candidate_photos/26kla035.jpg"
+        },
+        "UDF": {
+          "name": "Aryadan Shoukath",
+          "image": "data/candidate_photos/26kla175.jpg"
+        },
+        "NDA": {
+          "name": "Gireesh Mekkad",
+          "image": "data/candidate_photos/26kla315.jpg"
+        }
       }
     },
     {
@@ -863,8 +1353,22 @@
         "surveyScore": 6.69,
         "surveyRank": 103,
         "surveyAdj": 0.0,
-        "mlaName": "എ പി അനിൽകുമാർ",
+        "mlaName": "\u0d0e \u0d2a\u0d3f \u0d05\u0d28\u0d3f\u0d7d\u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. K.K Damodaran",
+          "image": "data/candidate_photos/26kla036.jpg"
+        },
+        "UDF": {
+          "name": "A. P. Anil Kumar",
+          "image": "data/candidate_photos/26kla176.jpg"
+        },
+        "NDA": {
+          "name": "E. P. Kumaradas",
+          "image": "data/candidate_photos/26kla316.jpg"
+        }
       }
     },
     {
@@ -887,8 +1391,22 @@
         "surveyScore": 2.85,
         "surveyRank": 138,
         "surveyAdj": -3.5,
-        "mlaName": "യു എ ലത്തീഫ്",
+        "mlaName": "\u0d2f\u0d41 \u0d0e \u0d32\u0d24\u0d4d\u0d24\u0d40\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. M. Mustafa",
+          "image": "data/candidate_photos/26kla037.jpg"
+        },
+        "UDF": {
+          "name": "Adv. M. Rahmathulla",
+          "image": "data/candidate_photos/26kla177.jpg"
+        },
+        "NDA": {
+          "name": "Pathmasree M.",
+          "image": "data/candidate_photos/26kla317.jpg"
+        }
       }
     },
     {
@@ -911,8 +1429,22 @@
         "surveyScore": 8.34,
         "surveyRank": 12,
         "surveyAdj": 3.0,
-        "mlaName": "നജീബ് കാന്തപുരം",
+        "mlaName": "\u0d28\u0d1c\u0d40\u0d2c\u0d4d \u0d15\u0d3e\u0d28\u0d4d\u0d24\u0d2a\u0d41\u0d30\u0d02",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. P. Muhammad Haneefa",
+          "image": "data/candidate_photos/26kla038.jpg"
+        },
+        "UDF": {
+          "name": "Najeeb Kanthapuram",
+          "image": "data/candidate_photos/26kla178.jpg"
+        },
+        "NDA": {
+          "name": "Adv. K.P. Baburaj",
+          "image": "data/candidate_photos/26kla318.jpg"
+        }
       }
     },
     {
@@ -935,8 +1467,22 @@
         "surveyScore": 4.79,
         "surveyRank": 122,
         "surveyAdj": -2.0,
-        "mlaName": "മഞ്ഞളാംകുഴി അലി",
+        "mlaName": "\u0d2e\u0d1e\u0d4d\u0d1e\u0d33\u0d3e\u0d02\u0d15\u0d41\u0d34\u0d3f \u0d05\u0d32\u0d3f",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Kunnath Mohamed S/o Ali Haji",
+          "image": "data/candidate_photos/26kla836.jpg"
+        },
+        "UDF": {
+          "name": "Manjalamkuzhi Ali",
+          "image": "data/candidate_photos/26kla179.jpg"
+        },
+        "NDA": {
+          "name": "Lijoy Paul",
+          "image": "data/candidate_photos/26kla319.jpg"
+        }
       }
     },
     {
@@ -959,8 +1505,22 @@
         "surveyScore": 4.31,
         "surveyRank": 126,
         "surveyAdj": -2.0,
-        "mlaName": "പി ഉബൈദുള്ള",
+        "mlaName": "\u0d2a\u0d3f \u0d09\u0d2c\u0d48\u0d26\u0d41\u0d33\u0d4d\u0d33",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. T. Mujeeb",
+          "image": "data/candidate_photos/26kla040.jpg"
+        },
+        "UDF": {
+          "name": "P. K. Kunhalikutty",
+          "image": "data/candidate_photos/26kla180.jpg"
+        },
+        "NDA": {
+          "name": "Ashwathy Gupatha Kumar",
+          "image": "data/candidate_photos/26kla320.jpg"
+        }
       }
     },
     {
@@ -983,8 +1543,22 @@
         "surveyScore": 8.22,
         "surveyRank": 15,
         "surveyAdj": 3.0,
-        "mlaName": "പി കെ കുഞ്ഞാലിക്കുട്ടി",
+        "mlaName": "\u0d2a\u0d3f \u0d15\u0d46 \u0d15\u0d41\u0d1e\u0d4d\u0d1e\u0d3e\u0d32\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Muhammad Sabah Kundupuzhakkal",
+          "image": "data/candidate_photos/26kla041.jpg"
+        },
+        "UDF": {
+          "name": "K. M. Shaji",
+          "image": "data/candidate_photos/26kla181.jpg"
+        },
+        "NDA": {
+          "name": "Jayakrishnan V.N.",
+          "image": "data/candidate_photos/26kla321.jpg"
+        }
       }
     },
     {
@@ -1007,8 +1581,22 @@
         "surveyScore": 3.96,
         "surveyRank": 130,
         "surveyAdj": -3.5,
-        "mlaName": "പി അബ്ദുൽ ഹമീദ്",
+        "mlaName": "\u0d2a\u0d3f \u0d05\u0d2c\u0d4d\u0d26\u0d41\u0d7d \u0d39\u0d2e\u0d40\u0d26\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. C. P. Musthafa",
+          "image": "data/candidate_photos/26kla042.jpg"
+        },
+        "UDF": {
+          "name": "T. V. Ibrahim",
+          "image": "data/candidate_photos/26kla182.jpg"
+        },
+        "NDA": {
+          "name": "M. Preman Master",
+          "image": "data/candidate_photos/26kla322.jpg"
+        }
       }
     },
     {
@@ -1031,8 +1619,22 @@
         "surveyScore": 3.27,
         "surveyRank": 135,
         "surveyAdj": -3.5,
-        "mlaName": "കെ പി എ മജീദ്",
+        "mlaName": "\u0d15\u0d46 \u0d2a\u0d3f \u0d0e \u0d2e\u0d1c\u0d40\u0d26\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Ajit Koladi",
+          "image": "data/candidate_photos/26kla043.jpg"
+        },
+        "UDF": {
+          "name": "P. M. A. Sameer",
+          "image": "data/candidate_photos/26kla183.jpg"
+        },
+        "NDA": {
+          "name": "Riju C. Raghav",
+          "image": "data/candidate_photos/26kla323.jpg"
+        }
       }
     },
     {
@@ -1055,8 +1657,22 @@
         "surveyScore": 7.1,
         "surveyRank": 86,
         "surveyAdj": 1.5,
-        "mlaName": "വി അബ്ദുറഹിമാന്‍",
+        "mlaName": "\u0d35\u0d3f \u0d05\u0d2c\u0d4d\u0d26\u0d41\u0d31\u0d39\u0d3f\u0d2e\u0d3e\u0d28\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Mohamed Sameer T Thiruthiyil House",
+          "image": "data/candidate_photos/26kla851.jpg"
+        },
+        "UDF": {
+          "name": "P. K. Navas",
+          "image": "data/candidate_photos/26kla184.jpg"
+        },
+        "NDA": {
+          "name": "Deepa Puzhakkal",
+          "image": "data/candidate_photos/26kla324.jpg"
+        }
       }
     },
     {
@@ -1079,8 +1695,22 @@
         "surveyScore": 6.83,
         "surveyRank": 95,
         "surveyAdj": 0.0,
-        "mlaName": "കുറുക്കോളി മൊയ്തീന്‍",
+        "mlaName": "\u0d15\u0d41\u0d31\u0d41\u0d15\u0d4d\u0d15\u0d4b\u0d33\u0d3f \u0d2e\u0d4a\u0d2f\u0d4d\u0d24\u0d40\u0d28\u0d4d\u200d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. Abdurahiman",
+          "image": "data/candidate_photos/26kla1052.jpg"
+        },
+        "UDF": {
+          "name": "Kurukkoli Moideen",
+          "image": "data/candidate_photos/26kla185.jpg"
+        },
+        "NDA": {
+          "name": "K. Narayanan Master",
+          "image": "data/candidate_photos/26kla325.jpg"
+        }
       }
     },
     {
@@ -1103,8 +1733,22 @@
         "surveyScore": 6.71,
         "surveyRank": 102,
         "surveyAdj": 0.0,
-        "mlaName": "ആബിദ് ഹുസൈൻ തങ്ങൾ",
+        "mlaName": "\u0d06\u0d2c\u0d3f\u0d26\u0d4d \u0d39\u0d41\u0d38\u0d48\u0d7b \u0d24\u0d19\u0d4d\u0d19\u0d7e",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Preethi",
+          "image": "data/candidate_photos/26kla046.jpg"
+        },
+        "UDF": {
+          "name": "Prof. K. K. Abid Hussain Thangal",
+          "image": "data/candidate_photos/26kla186.jpg"
+        },
+        "NDA": {
+          "name": "Subrahmanian Chunkapally",
+          "image": "data/candidate_photos/26kla326.jpg"
+        }
       }
     },
     {
@@ -1127,8 +1771,22 @@
         "surveyScore": 7.46,
         "surveyRank": 58,
         "surveyAdj": 1.5,
-        "mlaName": "കെ ടി ജലീൽ",
+        "mlaName": "\u0d15\u0d46 \u0d1f\u0d3f \u0d1c\u0d32\u0d40\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. K. T. Jaleel",
+          "image": "data/candidate_photos/26kla047.jpg"
+        },
+        "UDF": {
+          "name": "Adv. V S Joy",
+          "image": "data/candidate_photos/26kla187.jpg"
+        },
+        "NDA": {
+          "name": "Ravi Thelath",
+          "image": "data/candidate_photos/26kla327.jpg"
+        }
       }
     },
     {
@@ -1151,8 +1809,22 @@
         "surveyScore": 6.73,
         "surveyRank": 100,
         "surveyAdj": 0.0,
-        "mlaName": "പി നന്ദകുമാർ",
+        "mlaName": "\u0d2a\u0d3f \u0d28\u0d28\u0d4d\u0d26\u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. M. K. Sakeer",
+          "image": "data/candidate_photos/26kla048.jpg"
+        },
+        "UDF": {
+          "name": "K. P. Noushad Ali",
+          "image": "data/candidate_photos/26kla188.jpg"
+        },
+        "NDA": {
+          "name": "E. Maneesh",
+          "image": "data/candidate_photos/26kla328.jpg"
+        }
       }
     },
     {
@@ -1175,8 +1847,22 @@
         "surveyScore": 7.97,
         "surveyRank": 30,
         "surveyAdj": 1.5,
-        "mlaName": "എം ബി രാജേഷ്",
+        "mlaName": "\u0d0e\u0d02 \u0d2c\u0d3f \u0d30\u0d3e\u0d1c\u0d47\u0d37\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. B. Rajesh",
+          "image": "data/candidate_photos/26kla049.jpg"
+        },
+        "UDF": {
+          "name": "V. T. Balram",
+          "image": "data/candidate_photos/26kla189.jpg"
+        },
+        "NDA": {
+          "name": "V. Unnikrishnan Master",
+          "image": "data/candidate_photos/26kla329.jpg"
+        }
       }
     },
     {
@@ -1199,8 +1885,22 @@
         "surveyScore": 8.08,
         "surveyRank": 25,
         "surveyAdj": 3.0,
-        "mlaName": "മുഹമ്മദ് മുഹ്സിന്‍",
+        "mlaName": "\u0d2e\u0d41\u0d39\u0d2e\u0d4d\u0d2e\u0d26\u0d4d \u0d2e\u0d41\u0d39\u0d4d\u0d38\u0d3f\u0d28\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Muhammad Muhsin",
+          "image": "data/candidate_photos/26kla050.jpg"
+        },
+        "UDF": {
+          "name": "T. P. Shaji",
+          "image": "data/candidate_photos/26kla190.jpg"
+        },
+        "NDA": {
+          "name": "Adv. P. Manoj",
+          "image": "data/candidate_photos/26kla330.jpg"
+        }
       }
     },
     {
@@ -1223,8 +1923,22 @@
         "surveyScore": 7.03,
         "surveyRank": 91,
         "surveyAdj": 1.5,
-        "mlaName": "പി മമ്മിക്കുട്ടി",
+        "mlaName": "\u0d2a\u0d3f \u0d2e\u0d2e\u0d4d\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. Mammikkutty",
+          "image": "data/candidate_photos/26kla051.jpg"
+        },
+        "UDF": {
+          "name": "P. Harigovindan",
+          "image": "data/candidate_photos/26kla191.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Sanku T. Das",
+          "image": "data/candidate_photos/26kla331.jpg"
+        }
       }
     },
     {
@@ -1247,8 +1961,22 @@
         "surveyScore": 7.36,
         "surveyRank": 63,
         "surveyAdj": 1.5,
-        "mlaName": "അഡ്വ. കെ പ്രേംകുമാര്‍",
+        "mlaName": "\u0d05\u0d21\u0d4d\u0d35. \u0d15\u0d46 \u0d2a\u0d4d\u0d30\u0d47\u0d02\u0d15\u0d41\u0d2e\u0d3e\u0d30\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. K. Premkumar",
+          "image": "data/candidate_photos/26kla052.jpg"
+        },
+        "UDF": {
+          "name": "P. K. Sasi",
+          "image": "data/candidate_photos/26kla192.jpg"
+        },
+        "NDA": {
+          "name": "Major Ravi",
+          "image": "data/candidate_photos/26kla332.jpg"
+        }
       }
     },
     {
@@ -1271,8 +1999,22 @@
         "surveyScore": 7.34,
         "surveyRank": 64,
         "surveyAdj": 1.5,
-        "mlaName": "ശാന്തകുമാരി കെ",
+        "mlaName": "\u0d36\u0d3e\u0d28\u0d4d\u0d24\u0d15\u0d41\u0d2e\u0d3e\u0d30\u0d3f \u0d15\u0d46",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Shanthakumari",
+          "image": "data/candidate_photos/26kla053.jpg"
+        },
+        "UDF": {
+          "name": "K. A. Thulasi",
+          "image": "data/candidate_photos/26kla193.jpg"
+        },
+        "NDA": {
+          "name": "Renu Suresh",
+          "image": "data/candidate_photos/26kla333.jpg"
+        }
       }
     },
     {
@@ -1295,8 +2037,22 @@
         "surveyScore": 7.48,
         "surveyRank": 56,
         "surveyAdj": 1.5,
-        "mlaName": "അഡ്വ. എന്‍ ഷംസുദ്ദീൻ",
+        "mlaName": "\u0d05\u0d21\u0d4d\u0d35. \u0d0e\u0d28\u0d4d\u200d \u0d37\u0d02\u0d38\u0d41\u0d26\u0d4d\u0d26\u0d40\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Manzil Aboobacker",
+          "image": "data/candidate_photos/26kla054.jpg"
+        },
+        "UDF": {
+          "name": "Adv. N. Samsudheen",
+          "image": "data/candidate_photos/26kla194.jpg"
+        },
+        "NDA": {
+          "name": "Isaac Varghese",
+          "image": "data/candidate_photos/26kla334.jpg"
+        }
       }
     },
     {
@@ -1319,8 +2075,22 @@
         "surveyScore": 7.08,
         "surveyRank": 88,
         "surveyAdj": 1.5,
-        "mlaName": "എ പ്രഭാകരൻ",
+        "mlaName": "\u0d0e \u0d2a\u0d4d\u0d30\u0d2d\u0d3e\u0d15\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "A. Prabhakaran",
+          "image": "data/candidate_photos/26kla055.jpg"
+        },
+        "UDF": {
+          "name": "A. Suresh",
+          "image": "data/candidate_photos/26kla195.jpg"
+        },
+        "NDA": {
+          "name": "C. Krishnakumar",
+          "image": "data/candidate_photos/26kla335.jpg"
+        }
       }
     },
     {
@@ -1343,8 +2113,22 @@
         "surveyScore": 3.14,
         "surveyRank": 136,
         "surveyAdj": -3.5,
-        "mlaName": "രാഹുല്‍ മാങ്കൂട്ടത്തില്‍",
+        "mlaName": "\u0d30\u0d3e\u0d39\u0d41\u0d32\u0d4d\u200d \u0d2e\u0d3e\u0d19\u0d4d\u0d15\u0d42\u0d1f\u0d4d\u0d1f\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d4d\u200d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "N. M. R. Razaq",
+          "image": "data/candidate_photos/26kla056.jpg"
+        },
+        "UDF": {
+          "name": "Ramesh Pisharody",
+          "image": "data/candidate_photos/26kla196.jpg"
+        },
+        "NDA": {
+          "name": "Sobha Surendran",
+          "image": "data/candidate_photos/26kla336.jpg"
+        }
       }
     },
     {
@@ -1367,8 +2151,22 @@
         "surveyScore": 7.56,
         "surveyRank": 50,
         "surveyAdj": 1.5,
-        "mlaName": "പി പി സുമോദ്",
+        "mlaName": "\u0d2a\u0d3f \u0d2a\u0d3f \u0d38\u0d41\u0d2e\u0d4b\u0d26\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. P. Sumod",
+          "image": "data/candidate_photos/26kla057.jpg"
+        },
+        "UDF": {
+          "name": "K. C. Subramanian",
+          "image": "data/candidate_photos/26kla197.jpg"
+        },
+        "NDA": {
+          "name": "Suresh Babu",
+          "image": "data/candidate_photos/26kla337.jpg"
+        }
       }
     },
     {
@@ -1391,8 +2189,22 @@
         "surveyScore": 6.55,
         "surveyRank": 107,
         "surveyAdj": 0.0,
-        "mlaName": "കെ കൃഷ്ണന്‍കുട്ടി",
+        "mlaName": "\u0d15\u0d46 \u0d15\u0d43\u0d37\u0d4d\u0d23\u0d28\u0d4d\u200d\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv V. Murugadas",
+          "image": "data/candidate_photos/26kla058.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Sumesh Achuthan",
+          "image": "data/candidate_photos/26kla198.jpg"
+        },
+        "NDA": {
+          "name": "Pranesh Rajendran",
+          "image": "data/candidate_photos/26kla338.jpg"
+        }
       }
     },
     {
@@ -1415,8 +2227,22 @@
         "surveyScore": 7.47,
         "surveyRank": 57,
         "surveyAdj": 1.5,
-        "mlaName": "കെ ബാബു",
+        "mlaName": "\u0d15\u0d46 \u0d2c\u0d3e\u0d2c\u0d41",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Preman",
+          "image": "data/candidate_photos/26kla059.jpg"
+        },
+        "UDF": {
+          "name": "A. Thankappan",
+          "image": "data/candidate_photos/26kla199.jpg"
+        },
+        "NDA": {
+          "name": "A. N. Anurag",
+          "image": "data/candidate_photos/26kla339.jpg"
+        }
       }
     },
     {
@@ -1439,8 +2265,22 @@
         "surveyScore": 7.37,
         "surveyRank": 62,
         "surveyAdj": 1.5,
-        "mlaName": "കെ ഡി പ്രസേനന്‍",
+        "mlaName": "\u0d15\u0d46 \u0d21\u0d3f \u0d2a\u0d4d\u0d30\u0d38\u0d47\u0d28\u0d28\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "T. M. Sasi",
+          "image": "data/candidate_photos/26kla060.jpg"
+        },
+        "UDF": {
+          "name": "K. M. Febin",
+          "image": "data/candidate_photos/26kla200.jpg"
+        },
+        "NDA": {
+          "name": "K.V. Prasanna Kumar",
+          "image": "data/candidate_photos/26kla340.jpg"
+        }
       }
     },
     {
@@ -1463,8 +2303,22 @@
         "surveyScore": 7.9,
         "surveyRank": 37,
         "surveyAdj": 1.5,
-        "mlaName": "യു ആർ പ്രദീപ്",
+        "mlaName": "\u0d2f\u0d41 \u0d06\u0d7c \u0d2a\u0d4d\u0d30\u0d26\u0d40\u0d2a\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "U. R. Pradeep",
+          "image": "data/candidate_photos/26kla061.jpg"
+        },
+        "UDF": {
+          "name": "Sivan Veettikkunnu",
+          "image": "data/candidate_photos/26kla201.jpg"
+        },
+        "NDA": {
+          "name": "K. Balakrishnan",
+          "image": "data/candidate_photos/26kla341.jpg"
+        }
       }
     },
     {
@@ -1487,8 +2341,22 @@
         "surveyScore": 7.7,
         "surveyRank": 46,
         "surveyAdj": 1.5,
-        "mlaName": "എ സി മൊയ്തീൻ",
+        "mlaName": "\u0d0e \u0d38\u0d3f \u0d2e\u0d4a\u0d2f\u0d4d\u0d24\u0d40\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "A. C. Moytheen",
+          "image": "data/candidate_photos/26kla062.jpg"
+        },
+        "UDF": {
+          "name": "P. T. Ajayamohan",
+          "image": "data/candidate_photos/26kla202.jpg"
+        },
+        "NDA": {
+          "name": "Rijil K. R.",
+          "image": "data/candidate_photos/26kla342.jpg"
+        }
       }
     },
     {
@@ -1511,8 +2379,22 @@
         "surveyScore": 7.21,
         "surveyRank": 75,
         "surveyAdj": 1.5,
-        "mlaName": "എൻ കെ അക്ബർ",
+        "mlaName": "\u0d0e\u0d7b \u0d15\u0d46 \u0d05\u0d15\u0d4d\u0d2c\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "N. K. Akbar",
+          "image": "data/candidate_photos/26kla063.jpg"
+        },
+        "UDF": {
+          "name": "C. H. Rasheed",
+          "image": "data/candidate_photos/26kla203.jpg"
+        },
+        "NDA": {
+          "name": "B. Gopalakrishnan",
+          "image": "data/candidate_photos/26kla343.jpg"
+        }
       }
     },
     {
@@ -1535,8 +2417,22 @@
         "surveyScore": 6.41,
         "surveyRank": 110,
         "surveyAdj": 0.0,
-        "mlaName": "മുരളി പെരുനെല്ലി",
+        "mlaName": "\u0d2e\u0d41\u0d30\u0d33\u0d3f \u0d2a\u0d46\u0d30\u0d41\u0d28\u0d46\u0d32\u0d4d\u0d32\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "C. Ravindranath",
+          "image": "data/candidate_photos/26kla064.jpg"
+        },
+        "UDF": {
+          "name": "T. N. Prathapan",
+          "image": "data/candidate_photos/26kla204.jpg"
+        },
+        "NDA": {
+          "name": "K. K. Aneesh Kumar",
+          "image": "data/candidate_photos/26kla344.jpg"
+        }
       }
     },
     {
@@ -1559,8 +2455,22 @@
         "surveyScore": 7.74,
         "surveyRank": 43,
         "surveyAdj": 1.5,
-        "mlaName": "സേവ്യർ ചിറ്റിലപ്പള്ളി",
+        "mlaName": "\u0d38\u0d47\u0d35\u0d4d\u0d2f\u0d7c \u0d1a\u0d3f\u0d31\u0d4d\u0d31\u0d3f\u0d32\u0d2a\u0d4d\u0d2a\u0d33\u0d4d\u0d33\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Xeviyar Chittilappally",
+          "image": "data/candidate_photos/26kla065.jpg"
+        },
+        "UDF": {
+          "name": "P N Vaisakh",
+          "image": "data/candidate_photos/26kla205.jpg"
+        },
+        "NDA": {
+          "name": "Adv. T.S. Ullas Babu",
+          "image": "data/candidate_photos/26kla345.jpg"
+        }
       }
     },
     {
@@ -1583,8 +2493,22 @@
         "surveyScore": 7.94,
         "surveyRank": 34,
         "surveyAdj": 1.5,
-        "mlaName": "കെ രാജൻ",
+        "mlaName": "\u0d15\u0d46 \u0d30\u0d3e\u0d1c\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Rajan",
+          "image": "data/candidate_photos/26kla066.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Shaji J Kodankandath",
+          "image": "data/candidate_photos/26kla206.jpg"
+        },
+        "NDA": {
+          "name": "Bijoy Thomas",
+          "image": "data/candidate_photos/26kla346.jpg"
+        }
       }
     },
     {
@@ -1607,8 +2531,22 @@
         "surveyScore": 5.98,
         "surveyRank": 116,
         "surveyAdj": -1.0,
-        "mlaName": "പി ബാലചന്ദ്രൻ",
+        "mlaName": "\u0d2a\u0d3f \u0d2c\u0d3e\u0d32\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Alankode Leelakrishnan",
+          "image": "data/candidate_photos/26kla067.jpg"
+        },
+        "UDF": {
+          "name": "Rajan Pallan",
+          "image": "data/candidate_photos/26kla207.jpg"
+        },
+        "NDA": {
+          "name": "Padmaja Venugopal",
+          "image": "data/candidate_photos/26kla347.jpg"
+        }
       }
     },
     {
@@ -1631,8 +2569,22 @@
         "surveyScore": 6.48,
         "surveyRank": 108,
         "surveyAdj": 0.0,
-        "mlaName": "സി സി മുകുന്ദൻ",
+        "mlaName": "\u0d38\u0d3f \u0d38\u0d3f \u0d2e\u0d41\u0d15\u0d41\u0d28\u0d4d\u0d26\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Geetha Gopi",
+          "image": "data/candidate_photos/26kla068.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Sunil Lalur",
+          "image": "data/candidate_photos/26kla208.jpg"
+        },
+        "NDA": {
+          "name": "C. C. Mukundan",
+          "image": "data/candidate_photos/26kla348.jpg"
+        }
       }
     },
     {
@@ -1655,8 +2607,22 @@
         "surveyScore": 7.74,
         "surveyRank": 44,
         "surveyAdj": 1.5,
-        "mlaName": "ഇ ടി ടൈസൺ മാസ്റ്റർ",
+        "mlaName": "\u0d07 \u0d1f\u0d3f \u0d1f\u0d48\u0d38\u0d7a \u0d2e\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. K. Valsaraj",
+          "image": "data/candidate_photos/26kla069.jpg"
+        },
+        "UDF": {
+          "name": "T. M. Nazar",
+          "image": "data/candidate_photos/26kla209.jpg"
+        },
+        "NDA": {
+          "name": "Athulya Ghosh",
+          "image": "data/candidate_photos/26kla349.jpg"
+        }
       }
     },
     {
@@ -1679,8 +2645,22 @@
         "surveyScore": 7.43,
         "surveyRank": 59,
         "surveyAdj": 1.5,
-        "mlaName": "ആർ ബിന്ദു",
+        "mlaName": "\u0d06\u0d7c \u0d2c\u0d3f\u0d28\u0d4d\u0d26\u0d41",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. R. Bindu",
+          "image": "data/candidate_photos/26kla070.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Thomas Unniyadan",
+          "image": "data/candidate_photos/26kla210.jpg"
+        },
+        "NDA": {
+          "name": "Santhosh Cherkalam",
+          "image": "data/candidate_photos/26kla350.jpg"
+        }
       }
     },
     {
@@ -1703,8 +2683,22 @@
         "surveyScore": 7.79,
         "surveyRank": 41,
         "surveyAdj": 1.5,
-        "mlaName": "കെ കെ രാമചന്ദ്രൻ",
+        "mlaName": "\u0d15\u0d46 \u0d15\u0d46 \u0d30\u0d3e\u0d2e\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. K. Ramachandran",
+          "image": "data/candidate_photos/26kla071.jpg"
+        },
+        "UDF": {
+          "name": "K. M. Babu Raj",
+          "image": "data/candidate_photos/26kla211.jpg"
+        },
+        "NDA": {
+          "name": "A. Nagesh",
+          "image": "data/candidate_photos/26kla351.jpg"
+        }
       }
     },
     {
@@ -1727,8 +2721,22 @@
         "surveyScore": 3.55,
         "surveyRank": 133,
         "surveyAdj": -3.5,
-        "mlaName": "ടി ജെ സനീഷ് കുമാർ ജോസഫ്",
+        "mlaName": "\u0d1f\u0d3f \u0d1c\u0d46 \u0d38\u0d28\u0d40\u0d37\u0d4d \u0d15\u0d41\u0d2e\u0d3e\u0d7c \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv Biju Chirayath",
+          "image": "data/candidate_photos/26kla072.jpg"
+        },
+        "UDF": {
+          "name": "T. J. Saneesh Kumar Joseph",
+          "image": "data/candidate_photos/26kla212.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Charlypaul",
+          "image": "data/candidate_photos/26kla352.jpg"
+        }
       }
     },
     {
@@ -1751,8 +2759,22 @@
         "surveyScore": 7.28,
         "surveyRank": 67,
         "surveyAdj": 1.5,
-        "mlaName": "വി ആർ സുനിൽ കുമാർ",
+        "mlaName": "\u0d35\u0d3f \u0d06\u0d7c \u0d38\u0d41\u0d28\u0d3f\u0d7d \u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. V R Sunil Kumar",
+          "image": "data/candidate_photos/26kla073.jpg"
+        },
+        "UDF": {
+          "name": "Adv. O J Janeesh",
+          "image": "data/candidate_photos/26kla213.jpg"
+        },
+        "NDA": {
+          "name": "Dr. Varghese George",
+          "image": "data/candidate_photos/26kla353.jpg"
+        }
       }
     },
     {
@@ -1775,8 +2797,22 @@
         "surveyScore": 2.82,
         "surveyRank": 139,
         "surveyAdj": -3.5,
-        "mlaName": "എൽദോസ് പി കുന്നപ്പിള്ളി",
+        "mlaName": "\u0d0e\u0d7d\u0d26\u0d4b\u0d38\u0d4d \u0d2a\u0d3f \u0d15\u0d41\u0d28\u0d4d\u0d28\u0d2a\u0d4d\u0d2a\u0d3f\u0d33\u0d4d\u0d33\u0d3f",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Basil Paul",
+          "image": "data/candidate_photos/26kla074.jpg"
+        },
+        "UDF": {
+          "name": "Manoj Moothedan",
+          "image": "data/candidate_photos/26kla214.jpg"
+        },
+        "NDA": {
+          "name": "Jibi Pathikkal",
+          "image": "data/candidate_photos/26kla354.jpg"
+        }
       }
     },
     {
@@ -1799,8 +2835,22 @@
         "surveyScore": 8.18,
         "surveyRank": 21,
         "surveyAdj": 3.0,
-        "mlaName": "റോജി എം ജോൺ",
+        "mlaName": "\u0d31\u0d4b\u0d1c\u0d3f \u0d0e\u0d02 \u0d1c\u0d4b\u0d7a",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Saju Paul",
+          "image": "data/candidate_photos/26kla075.jpg"
+        },
+        "UDF": {
+          "name": "Roji M. John",
+          "image": "data/candidate_photos/26kla215.jpg"
+        },
+        "NDA": {
+          "name": "Promy Kuriakose",
+          "image": "data/candidate_photos/26kla355.jpg"
+        }
       }
     },
     {
@@ -1823,8 +2873,22 @@
         "surveyScore": 7.95,
         "surveyRank": 33,
         "surveyAdj": 1.5,
-        "mlaName": "അൻവർ സാദത്ത്",
+        "mlaName": "\u0d05\u0d7b\u0d35\u0d7c \u0d38\u0d3e\u0d26\u0d24\u0d4d\u0d24\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. A. M. Ariff",
+          "image": "data/candidate_photos/26kla076.jpg"
+        },
+        "UDF": {
+          "name": "Anwar Sadath",
+          "image": "data/candidate_photos/26kla216.jpg"
+        },
+        "NDA": {
+          "name": "M.A. Brahmaraj",
+          "image": "data/candidate_photos/26kla356.jpg"
+        }
       }
     },
     {
@@ -1847,8 +2911,22 @@
         "surveyScore": 7.99,
         "surveyRank": 28,
         "surveyAdj": 1.5,
-        "mlaName": "പി രാജീവ്",
+        "mlaName": "\u0d2a\u0d3f \u0d30\u0d3e\u0d1c\u0d40\u0d35\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. Rajeev",
+          "image": "data/candidate_photos/26kla077.jpg"
+        },
+        "UDF": {
+          "name": "Adv. V. E. Abdul Gafoor",
+          "image": "data/candidate_photos/26kla217.jpg"
+        },
+        "NDA": {
+          "name": "M. P. Binu",
+          "image": "data/candidate_photos/26kla357.jpg"
+        }
       }
     },
     {
@@ -1871,8 +2949,22 @@
         "surveyScore": 8.25,
         "surveyRank": 14,
         "surveyAdj": 3.0,
-        "mlaName": "വി ഡി സതീശൻ",
+        "mlaName": "\u0d35\u0d3f \u0d21\u0d3f \u0d38\u0d24\u0d40\u0d36\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "E. T. Taison Master",
+          "image": "data/candidate_photos/26kla078.jpg"
+        },
+        "UDF": {
+          "name": "Adv. V. D. Satheesan",
+          "image": "data/candidate_photos/26kla218.jpg"
+        },
+        "NDA": {
+          "name": "Vathsala Prasanna Kumar",
+          "image": "data/candidate_photos/26kla358.jpg"
+        }
       }
     },
     {
@@ -1895,8 +2987,22 @@
         "surveyScore": 6.88,
         "surveyRank": 93,
         "surveyAdj": 0.0,
-        "mlaName": "കെ എൻ ഉണ്ണികൃഷ്ണൻ",
+        "mlaName": "\u0d15\u0d46 \u0d0e\u0d7b \u0d09\u0d23\u0d4d\u0d23\u0d3f\u0d15\u0d43\u0d37\u0d4d\u0d23\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. M. B. Shyni",
+          "image": "data/candidate_photos/26kla079.jpg"
+        },
+        "UDF": {
+          "name": "Tony Chammany",
+          "image": "data/candidate_photos/26kla219.jpg"
+        },
+        "NDA": {
+          "name": "Anitha Thomas",
+          "image": "data/candidate_photos/26kla359.jpg"
+        }
       }
     },
     {
@@ -1919,8 +3025,22 @@
         "surveyScore": 7.23,
         "surveyRank": 72,
         "surveyAdj": 1.5,
-        "mlaName": "കെ ജെ മാക്സി",
+        "mlaName": "\u0d15\u0d46 \u0d1c\u0d46 \u0d2e\u0d3e\u0d15\u0d4d\u0d38\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. J. Maxi",
+          "image": "data/candidate_photos/26kla080.jpg"
+        },
+        "UDF": {
+          "name": "Mohammed Shiyas",
+          "image": "data/candidate_photos/26kla220.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Xavier Joolappan",
+          "image": "data/candidate_photos/26kla360.jpg"
+        }
       }
     },
     {
@@ -1943,8 +3063,22 @@
         "surveyScore": 2.68,
         "surveyRank": 140,
         "surveyAdj": -3.5,
-        "mlaName": "കെ ബാബു",
+        "mlaName": "\u0d15\u0d46 \u0d2c\u0d3e\u0d2c\u0d41",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. N. Unnikrishnan",
+          "image": "data/candidate_photos/26kla081.jpg"
+        },
+        "UDF": {
+          "name": "Deepak Joy",
+          "image": "data/candidate_photos/26kla221.jpg"
+        },
+        "NDA": {
+          "name": "Anjali .P. V",
+          "image": "data/candidate_photos/26kla361.jpg"
+        }
       }
     },
     {
@@ -1967,8 +3101,22 @@
         "surveyScore": 4.9,
         "surveyRank": 121,
         "surveyAdj": -2.0,
-        "mlaName": "ടി ജെ വിനോദ്",
+        "mlaName": "\u0d1f\u0d3f \u0d1c\u0d46 \u0d35\u0d3f\u0d28\u0d4b\u0d26\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Sabu George",
+          "image": "data/candidate_photos/26kla082.jpg"
+        },
+        "UDF": {
+          "name": "T. J. Vinod",
+          "image": "data/candidate_photos/26kla222.jpg"
+        },
+        "NDA": {
+          "name": "P.R. Sivasankar",
+          "image": "data/candidate_photos/26kla362.jpg"
+        }
       }
     },
     {
@@ -1991,8 +3139,22 @@
         "surveyScore": 7.28,
         "surveyRank": 68,
         "surveyAdj": 1.5,
-        "mlaName": "ഉമ തോമസ്",
+        "mlaName": "\u0d09\u0d2e \u0d24\u0d4b\u0d2e\u0d38\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Pushpa das",
+          "image": "data/candidate_photos/26kla083.jpg"
+        },
+        "UDF": {
+          "name": "Uma Thomas",
+          "image": "data/candidate_photos/26kla223.jpg"
+        },
+        "NDA": {
+          "name": "Akhil Raj (Akhil Marar)",
+          "image": "data/candidate_photos/26kla363.jpg"
+        }
       }
     },
     {
@@ -2015,8 +3177,22 @@
         "surveyScore": 7.42,
         "surveyRank": 60,
         "surveyAdj": 1.5,
-        "mlaName": "പി വി ശ്രീനിജിൻ",
+        "mlaName": "\u0d2a\u0d3f \u0d35\u0d3f \u0d36\u0d4d\u0d30\u0d40\u0d28\u0d3f\u0d1c\u0d3f\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. P. V. Sreenijin",
+          "image": "data/candidate_photos/26kla084.jpg"
+        },
+        "UDF": {
+          "name": "V. P. Sajeendran",
+          "image": "data/candidate_photos/26kla224.jpg"
+        },
+        "NDA": {
+          "name": "Babu Divakaran",
+          "image": "data/candidate_photos/26kla364.jpg"
+        }
       }
     },
     {
@@ -2039,8 +3215,22 @@
         "surveyScore": 6.59,
         "surveyRank": 106,
         "surveyAdj": 0.0,
-        "mlaName": "അനൂപ് ജേക്കബ്",
+        "mlaName": "\u0d05\u0d28\u0d42\u0d2a\u0d4d \u0d1c\u0d47\u0d15\u0d4d\u0d15\u0d2c\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Sabu K Jacob",
+          "image": "data/candidate_photos/26kla085.jpg"
+        },
+        "UDF": {
+          "name": "Anoop Jacob",
+          "image": "data/candidate_photos/26kla225.jpg"
+        },
+        "NDA": {
+          "name": "Jibi Abraham",
+          "image": "data/candidate_photos/26kla365.jpg"
+        }
       }
     },
     {
@@ -2063,8 +3253,22 @@
         "surveyScore": 4.62,
         "surveyRank": 124,
         "surveyAdj": -2.0,
-        "mlaName": "മാത്യു കുഴൽനാടൻ",
+        "mlaName": "\u0d2e\u0d3e\u0d24\u0d4d\u0d2f\u0d41 \u0d15\u0d41\u0d34\u0d7d\u0d28\u0d3e\u0d1f\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "N. Arun",
+          "image": "data/candidate_photos/26kla086.jpg"
+        },
+        "UDF": {
+          "name": "Dr. Mathew Kuzhalnadan",
+          "image": "data/candidate_photos/26kla226.jpg"
+        },
+        "NDA": {
+          "name": "Sunny Kadoothazhe",
+          "image": "data/candidate_photos/26kla366.jpg"
+        }
       }
     },
     {
@@ -2087,8 +3291,22 @@
         "surveyScore": 7.49,
         "surveyRank": 55,
         "surveyAdj": 1.5,
-        "mlaName": "ആൻ്റണി ജോൺ",
+        "mlaName": "\u0d06\u0d7b\u0d4d\u0d31\u0d23\u0d3f \u0d1c\u0d4b\u0d7a",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Antony John",
+          "image": "data/candidate_photos/26kla087.jpg"
+        },
+        "UDF": {
+          "name": "Shibu Thekkumpuram",
+          "image": "data/candidate_photos/26kla227.jpg"
+        },
+        "NDA": {
+          "name": "Aji Narayanan",
+          "image": "data/candidate_photos/26kla367.jpg"
+        }
       }
     },
     {
@@ -2111,8 +3329,22 @@
         "surveyScore": 7.31,
         "surveyRank": 66,
         "surveyAdj": 1.5,
-        "mlaName": "എ രാജ",
+        "mlaName": "\u0d0e \u0d30\u0d3e\u0d1c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. A. Raja",
+          "image": "data/candidate_photos/26kla088.jpg"
+        },
+        "UDF": {
+          "name": "F. Raja",
+          "image": "data/candidate_photos/26kla228.jpg"
+        },
+        "NDA": {
+          "name": "S. Rajendran",
+          "image": "data/candidate_photos/26kla368.jpg"
+        }
       }
     },
     {
@@ -2135,8 +3367,22 @@
         "surveyScore": 7.62,
         "surveyRank": 48,
         "surveyAdj": 1.5,
-        "mlaName": "എം എം മണി",
+        "mlaName": "\u0d0e\u0d02 \u0d0e\u0d02 \u0d2e\u0d23\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. K. Jayachandran",
+          "image": "data/candidate_photos/26kla089.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Senapathi Venu",
+          "image": "data/candidate_photos/26kla229.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Sangeetha Viswanadhan",
+          "image": "data/candidate_photos/26kla369.jpg"
+        }
       }
     },
     {
@@ -2159,8 +3405,22 @@
         "surveyScore": 3.87,
         "surveyRank": 131,
         "surveyAdj": -3.5,
-        "mlaName": "പി ജെ ജോസഫ്",
+        "mlaName": "\u0d2a\u0d3f \u0d1c\u0d46 \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Cyriac Chazhikadan",
+          "image": "data/candidate_photos/26kla090.jpg"
+        },
+        "UDF": {
+          "name": "Apu John Joseph",
+          "image": "data/candidate_photos/26kla230.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Roy A. Varikkad",
+          "image": "data/candidate_photos/26kla370.jpg"
+        }
       }
     },
     {
@@ -2183,8 +3443,22 @@
         "surveyScore": 7.08,
         "surveyRank": 89,
         "surveyAdj": 1.5,
-        "mlaName": "റോഷി അഗസ്റ്റിൻ",
+        "mlaName": "\u0d31\u0d4b\u0d37\u0d3f \u0d05\u0d17\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d3f\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Roshi Augustine",
+          "image": "data/candidate_photos/26kla091.jpg"
+        },
+        "UDF": {
+          "name": "Roy K. Paulose",
+          "image": "data/candidate_photos/26kla231.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Pradeesh Prabha",
+          "image": "data/candidate_photos/26kla371.jpg"
+        }
       }
     },
     {
@@ -2207,8 +3481,22 @@
         "surveyScore": 6.82,
         "surveyRank": 96,
         "surveyAdj": 0.0,
-        "mlaName": "വാഴൂർ സോമൻ (2021-2025)",
+        "mlaName": "\u0d35\u0d3e\u0d34\u0d42\u0d7c \u0d38\u0d4b\u0d2e\u0d7b (2021-2025)",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Salim Kumar",
+          "image": "data/candidate_photos/26kla092.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Syriac Thomas",
+          "image": "data/candidate_photos/26kla232.jpg"
+        },
+        "NDA": {
+          "name": "V. Ratheesh",
+          "image": "data/candidate_photos/26kla372.jpg"
+        }
       }
     },
     {
@@ -2231,8 +3519,22 @@
         "surveyScore": 3.41,
         "surveyRank": 134,
         "surveyAdj": -3.5,
-        "mlaName": "മാണി സി കാപ്പൻ",
+        "mlaName": "\u0d2e\u0d3e\u0d23\u0d3f \u0d38\u0d3f \u0d15\u0d3e\u0d2a\u0d4d\u0d2a\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Jose K. Mani",
+          "image": "data/candidate_photos/26kla093.jpg"
+        },
+        "UDF": {
+          "name": "Mani C. Kappan",
+          "image": "data/candidate_photos/26kla233.jpg"
+        },
+        "NDA": {
+          "name": "Shone George",
+          "image": "data/candidate_photos/26kla373.jpg"
+        }
       }
     },
     {
@@ -2255,8 +3557,22 @@
         "surveyScore": 3.77,
         "surveyRank": 132,
         "surveyAdj": -3.5,
-        "mlaName": "മോൻസ് ജോസഫ്",
+        "mlaName": "\u0d2e\u0d4b\u0d7b\u0d38\u0d4d \u0d1c\u0d4b\u0d38\u0d2b\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Nirmala Jimmy",
+          "image": "data/candidate_photos/26kla094.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Mons Joseph",
+          "image": "data/candidate_photos/26kla234.jpg"
+        },
+        "NDA": {
+          "name": "Suresh Ettikunnel",
+          "image": "data/candidate_photos/26kla374.jpg"
+        }
       }
     },
     {
@@ -2279,8 +3595,22 @@
         "surveyScore": 5.94,
         "surveyRank": 117,
         "surveyAdj": -1.0,
-        "mlaName": "സി കെ ആശ",
+        "mlaName": "\u0d38\u0d3f \u0d15\u0d46 \u0d06\u0d36",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. Pradeep",
+          "image": "data/candidate_photos/26kla095.jpg"
+        },
+        "UDF": {
+          "name": "K. Binimon",
+          "image": "data/candidate_photos/26kla235.jpg"
+        },
+        "NDA": {
+          "name": "K. Ajith",
+          "image": "data/candidate_photos/26kla375.jpg"
+        }
       }
     },
     {
@@ -2303,8 +3633,22 @@
         "surveyScore": 8.18,
         "surveyRank": 22,
         "surveyAdj": 3.0,
-        "mlaName": "വി എൻ വാസവൻ",
+        "mlaName": "\u0d35\u0d3f \u0d0e\u0d7b \u0d35\u0d3e\u0d38\u0d35\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. N. Vasavan",
+          "image": "data/candidate_photos/26kla096.jpg"
+        },
+        "UDF": {
+          "name": "Nattakam Suresh",
+          "image": "data/candidate_photos/26kla236.jpg"
+        },
+        "NDA": {
+          "name": "Athira D. Nair",
+          "image": "data/candidate_photos/26kla376.jpg"
+        }
       }
     },
     {
@@ -2327,8 +3671,22 @@
         "surveyScore": 4.01,
         "surveyRank": 129,
         "surveyAdj": -2.0,
-        "mlaName": "തിരുവഞ്ചൂർ രാധാകൃഷ്ണൻ",
+        "mlaName": "\u0d24\u0d3f\u0d30\u0d41\u0d35\u0d1e\u0d4d\u0d1a\u0d42\u0d7c \u0d30\u0d3e\u0d27\u0d3e\u0d15\u0d43\u0d37\u0d4d\u0d23\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. K. Anilkumar",
+          "image": "data/candidate_photos/26kla097.jpg"
+        },
+        "UDF": {
+          "name": "Thiruvanchoor Radhakrishnan",
+          "image": "data/candidate_photos/26kla237.jpg"
+        },
+        "NDA": {
+          "name": "P. Anilkumar",
+          "image": "data/candidate_photos/26kla377.jpg"
+        }
       }
     },
     {
@@ -2351,8 +3709,22 @@
         "surveyScore": 8.35,
         "surveyRank": 10,
         "surveyAdj": 3.0,
-        "mlaName": "ചാണ്ടി ഉമ്മൻ",
+        "mlaName": "\u0d1a\u0d3e\u0d23\u0d4d\u0d1f\u0d3f \u0d09\u0d2e\u0d4d\u0d2e\u0d7b",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. M. Radhakrishnan",
+          "image": "data/candidate_photos/26kla098.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Chandy Oommen",
+          "image": "data/candidate_photos/26kla238.jpg"
+        },
+        "NDA": {
+          "name": "Raveendranath Vakathanam",
+          "image": "data/candidate_photos/26kla378.jpg"
+        }
       }
     },
     {
@@ -2375,8 +3747,22 @@
         "surveyScore": 7.17,
         "surveyRank": 80,
         "surveyAdj": 1.5,
-        "mlaName": "ജോബ് മൈക്കിൾ",
+        "mlaName": "\u0d1c\u0d4b\u0d2c\u0d4d \u0d2e\u0d48\u0d15\u0d4d\u0d15\u0d3f\u0d7e",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Job Maichil",
+          "image": "data/candidate_photos/26kla099.jpg"
+        },
+        "UDF": {
+          "name": "Vinu Job",
+          "image": "data/candidate_photos/26kla239.jpg"
+        },
+        "NDA": {
+          "name": "B. Radhakrishna Menon",
+          "image": "data/candidate_photos/26kla379.jpg"
+        }
       }
     },
     {
@@ -2399,8 +3785,22 @@
         "surveyScore": 6.88,
         "surveyRank": 94,
         "surveyAdj": 0.0,
-        "mlaName": "എൻ ജയരാജ്",
+        "mlaName": "\u0d0e\u0d7b \u0d1c\u0d2f\u0d30\u0d3e\u0d1c\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. N. Jayaraj",
+          "image": "data/candidate_photos/26kla100.jpg"
+        },
+        "UDF": {
+          "name": "Prof. Rony K. Baby",
+          "image": "data/candidate_photos/26kla240.jpg"
+        },
+        "NDA": {
+          "name": "Adv. George Kurian",
+          "image": "data/candidate_photos/26kla380.jpg"
+        }
       }
     },
     {
@@ -2423,8 +3823,22 @@
         "surveyScore": 6.67,
         "surveyRank": 104,
         "surveyAdj": 0.0,
-        "mlaName": "സെബാസ്റ്റ്യൻ കുളത്തുങ്കൽ",
+        "mlaName": "\u0d38\u0d46\u0d2c\u0d3e\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d\u0d2f\u0d7b \u0d15\u0d41\u0d33\u0d24\u0d4d\u0d24\u0d41\u0d19\u0d4d\u0d15\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Sebastian Kulathunkal",
+          "image": "data/candidate_photos/26kla101.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Sebastian M.J",
+          "image": "data/candidate_photos/26kla241.jpg"
+        },
+        "NDA": {
+          "name": "P. C. George",
+          "image": "data/candidate_photos/26kla381.jpg"
+        }
       }
     },
     {
@@ -2447,8 +3861,22 @@
         "surveyScore": 6.78,
         "surveyRank": 97,
         "surveyAdj": 0.0,
-        "mlaName": "ദലീമ",
+        "mlaName": "\u0d26\u0d32\u0d40\u0d2e",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Daleema Jojo",
+          "image": "data/candidate_photos/26kla102.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Shanimol Osman",
+          "image": "data/candidate_photos/26kla242.jpg"
+        },
+        "NDA": {
+          "name": "Adv. P.S. Jyothis",
+          "image": "data/candidate_photos/26kla382.jpg"
+        }
       }
     },
     {
@@ -2471,8 +3899,22 @@
         "surveyScore": 7.23,
         "surveyRank": 73,
         "surveyAdj": 1.5,
-        "mlaName": "പി പ്രസാദ്",
+        "mlaName": "\u0d2a\u0d3f \u0d2a\u0d4d\u0d30\u0d38\u0d3e\u0d26\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. Prasad",
+          "image": "data/candidate_photos/26kla103.jpg"
+        },
+        "UDF": {
+          "name": "K. R. Rajendra Prasad",
+          "image": "data/candidate_photos/26kla243.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Anandaraj T. P",
+          "image": "data/candidate_photos/26kla383.jpg"
+        }
       }
     },
     {
@@ -2495,8 +3937,22 @@
         "surveyScore": 7.85,
         "surveyRank": 38,
         "surveyAdj": 1.5,
-        "mlaName": "പി പി ചിത്തരഞ്ജൻ",
+        "mlaName": "\u0d2a\u0d3f \u0d2a\u0d3f \u0d1a\u0d3f\u0d24\u0d4d\u0d24\u0d30\u0d1e\u0d4d\u0d1c\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "P. P. Chitharanjan",
+          "image": "data/candidate_photos/26kla104.jpg"
+        },
+        "UDF": {
+          "name": "A. D. Thomas",
+          "image": "data/candidate_photos/26kla244.jpg"
+        },
+        "NDA": {
+          "name": "M.J. Job",
+          "image": "data/candidate_photos/26kla384.jpg"
+        }
       }
     },
     {
@@ -2519,8 +3975,22 @@
         "surveyScore": 7.28,
         "surveyRank": 69,
         "surveyAdj": 1.5,
-        "mlaName": "എച്ച് സലാം",
+        "mlaName": "\u0d0e\u0d1a\u0d4d\u0d1a\u0d4d \u0d38\u0d32\u0d3e\u0d02",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "H. Salam",
+          "image": "data/candidate_photos/26kla105.jpg"
+        },
+        "UDF": {
+          "name": "G. Sudhakaran",
+          "image": "data/candidate_photos/26kla245.jpg"
+        },
+        "NDA": {
+          "name": "Arun Anirudhan",
+          "image": "data/candidate_photos/26kla385.jpg"
+        }
       }
     },
     {
@@ -2543,8 +4013,22 @@
         "surveyScore": 5.26,
         "surveyRank": 119,
         "surveyAdj": -1.0,
-        "mlaName": "തോമസ് കെ തോമസ്",
+        "mlaName": "\u0d24\u0d4b\u0d2e\u0d38\u0d4d \u0d15\u0d46 \u0d24\u0d4b\u0d2e\u0d38\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Thomas K. Thomas",
+          "image": "data/candidate_photos/26kla106.jpg"
+        },
+        "UDF": {
+          "name": "Reji Cheriyan",
+          "image": "data/candidate_photos/26kla246.jpg"
+        },
+        "NDA": {
+          "name": "Santhosh Santhy",
+          "image": "data/candidate_photos/26kla386.jpg"
+        }
       }
     },
     {
@@ -2567,8 +4051,22 @@
         "surveyScore": 8.53,
         "surveyRank": 5,
         "surveyAdj": 3.0,
-        "mlaName": "രമേശ് ചെന്നിത്തല",
+        "mlaName": "\u0d30\u0d2e\u0d47\u0d36\u0d4d \u0d1a\u0d46\u0d28\u0d4d\u0d28\u0d3f\u0d24\u0d4d\u0d24\u0d32",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "T. T. Jismon",
+          "image": "data/candidate_photos/26kla107.jpg"
+        },
+        "UDF": {
+          "name": "Ramesh Chennithala",
+          "image": "data/candidate_photos/26kla247.jpg"
+        },
+        "NDA": {
+          "name": "Sandeep Vachaspati",
+          "image": "data/candidate_photos/26kla387.jpg"
+        }
       }
     },
     {
@@ -2591,8 +4089,22 @@
         "surveyScore": 8.01,
         "surveyRank": 27,
         "surveyAdj": 3.0,
-        "mlaName": "യു പ്രതിഭ",
+        "mlaName": "\u0d2f\u0d41 \u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d2d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. U. Prathibha",
+          "image": "data/candidate_photos/26kla108.jpg"
+        },
+        "UDF": {
+          "name": "Adv. M. Liju",
+          "image": "data/candidate_photos/26kla248.jpg"
+        },
+        "NDA": {
+          "name": "Thambi Mettuthara",
+          "image": "data/candidate_photos/26kla388.jpg"
+        }
       }
     },
     {
@@ -2615,8 +4127,22 @@
         "surveyScore": 8.96,
         "surveyRank": 1,
         "surveyAdj": 3.0,
-        "mlaName": "എം എസ് അരുണ്‍കുമാര്‍",
+        "mlaName": "\u0d0e\u0d02 \u0d0e\u0d38\u0d4d \u0d05\u0d30\u0d41\u0d23\u0d4d\u200d\u0d15\u0d41\u0d2e\u0d3e\u0d30\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. S. Arun Kumar",
+          "image": "data/candidate_photos/26kla109.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Muthara Raj",
+          "image": "data/candidate_photos/26kla249.jpg"
+        },
+        "NDA": {
+          "name": "Ajimon",
+          "image": "data/candidate_photos/26kla389.jpg"
+        }
       }
     },
     {
@@ -2639,8 +4165,22 @@
         "surveyScore": 7.82,
         "surveyRank": 39,
         "surveyAdj": 1.5,
-        "mlaName": "സജി ചെറിയാന്‍",
+        "mlaName": "\u0d38\u0d1c\u0d3f \u0d1a\u0d46\u0d31\u0d3f\u0d2f\u0d3e\u0d28\u0d4d\u200d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Saji Cherian",
+          "image": "data/candidate_photos/26kla110.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Abi Kuriakose",
+          "image": "data/candidate_photos/26kla250.jpg"
+        },
+        "NDA": {
+          "name": "M. V. Gopakumar",
+          "image": "data/candidate_photos/26kla390.jpg"
+        }
       }
     },
     {
@@ -2663,8 +4203,22 @@
         "surveyScore": 6.2,
         "surveyRank": 112,
         "surveyAdj": 0.0,
-        "mlaName": "മാത്യു ടി തോമസ്‌",
+        "mlaName": "\u0d2e\u0d3e\u0d24\u0d4d\u0d2f\u0d41 \u0d1f\u0d3f \u0d24\u0d4b\u0d2e\u0d38\u0d4d\u200c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Mathew T. Thomas",
+          "image": "data/candidate_photos/26kla111.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Varghese Mammen",
+          "image": "data/candidate_photos/26kla251.jpg"
+        },
+        "NDA": {
+          "name": "Anoop Antony",
+          "image": "data/candidate_photos/26kla391.jpg"
+        }
       }
     },
     {
@@ -2687,8 +4241,22 @@
         "surveyScore": 7.33,
         "surveyRank": 65,
         "surveyAdj": 1.5,
-        "mlaName": "അഡ്വ പ്രമോദ് നാരായൺ",
+        "mlaName": "\u0d05\u0d21\u0d4d\u0d35 \u0d2a\u0d4d\u0d30\u0d2e\u0d4b\u0d26\u0d4d \u0d28\u0d3e\u0d30\u0d3e\u0d2f\u0d7a",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. Pramod Narayan",
+          "image": "data/candidate_photos/26kla112.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Pazhakulam Madhu",
+          "image": "data/candidate_photos/26kla252.jpg"
+        },
+        "NDA": {
+          "name": "Thomas K. Samuel",
+          "image": "data/candidate_photos/26kla392.jpg"
+        }
       }
     },
     {
@@ -2711,8 +4279,22 @@
         "surveyScore": 7.11,
         "surveyRank": 85,
         "surveyAdj": 1.5,
-        "mlaName": "വീണാ ജോര്‍ജ്‌",
+        "mlaName": "\u0d35\u0d40\u0d23\u0d3e \u0d1c\u0d4b\u0d30\u0d4d\u200d\u0d1c\u0d4d\u200c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Veena George",
+          "image": "data/candidate_photos/26kla113.jpg"
+        },
+        "UDF": {
+          "name": "Abin Varkey",
+          "image": "data/candidate_photos/26kla253.jpg"
+        },
+        "NDA": {
+          "name": "Kummanam Rajasekharan",
+          "image": "data/candidate_photos/26kla393.jpg"
+        }
       }
     },
     {
@@ -2735,8 +4317,22 @@
         "surveyScore": 8.68,
         "surveyRank": 3,
         "surveyAdj": 3.0,
-        "mlaName": "കെ യു ജനീഷ് കുമാർ",
+        "mlaName": "\u0d15\u0d46 \u0d2f\u0d41 \u0d1c\u0d28\u0d40\u0d37\u0d4d \u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. K. U. Jenish Kumar",
+          "image": "data/candidate_photos/26kla114.jpg"
+        },
+        "UDF": {
+          "name": "Prof Satheesh Kochuparambil",
+          "image": "data/candidate_photos/26kla254.jpg"
+        },
+        "NDA": {
+          "name": "T. P. Sundareshan",
+          "image": "data/candidate_photos/26kla394.jpg"
+        }
       }
     },
     {
@@ -2759,8 +4355,22 @@
         "surveyScore": 6.16,
         "surveyRank": 113,
         "surveyAdj": 0.0,
-        "mlaName": "ചിറ്റയം ഗോപകുമാർ",
+        "mlaName": "\u0d1a\u0d3f\u0d31\u0d4d\u0d31\u0d2f\u0d02 \u0d17\u0d4b\u0d2a\u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Priji Sasidharan",
+          "image": "data/candidate_photos/26kla115.jpg"
+        },
+        "UDF": {
+          "name": "Adv. C V  Santhakumar",
+          "image": "data/candidate_photos/26kla255.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Pandalam Prathapan",
+          "image": "data/candidate_photos/26kla395.jpg"
+        }
       }
     },
     {
@@ -2783,8 +4393,22 @@
         "surveyScore": 8.21,
         "surveyRank": 17,
         "surveyAdj": 3.0,
-        "mlaName": "സി ആർ മഹേഷ്",
+        "mlaName": "\u0d38\u0d3f \u0d06\u0d7c \u0d2e\u0d39\u0d47\u0d37\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv.M.S. Thara",
+          "image": "data/candidate_photos/26kla116.jpg"
+        },
+        "UDF": {
+          "name": "C. R. Mahesh",
+          "image": "data/candidate_photos/26kla256.jpg"
+        },
+        "NDA": {
+          "name": "V. S. Jithin Dev",
+          "image": "data/candidate_photos/26kla396.jpg"
+        }
       }
     },
     {
@@ -2807,8 +4431,22 @@
         "surveyScore": 7.93,
         "surveyRank": 35,
         "surveyAdj": 1.5,
-        "mlaName": "സുജിത് വിജയൻപിളള",
+        "mlaName": "\u0d38\u0d41\u0d1c\u0d3f\u0d24\u0d4d \u0d35\u0d3f\u0d1c\u0d2f\u0d7b\u0d2a\u0d3f\u0d33\u0d33",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Dr. Sujith Vijayanpillai",
+          "image": "data/candidate_photos/26kla117.jpg"
+        },
+        "UDF": {
+          "name": "Shibu Baby John",
+          "image": "data/candidate_photos/26kla257.jpg"
+        },
+        "NDA": {
+          "name": "K. R. Rajesh",
+          "image": "data/candidate_photos/26kla397.jpg"
+        }
       }
     },
     {
@@ -2831,8 +4469,22 @@
         "surveyScore": 6,
         "surveyRank": 115,
         "surveyAdj": 0.0,
-        "mlaName": "കോവൂർ കുഞ്ഞുമോൻ",
+        "mlaName": "\u0d15\u0d4b\u0d35\u0d42\u0d7c \u0d15\u0d41\u0d1e\u0d4d\u0d1e\u0d41\u0d2e\u0d4b\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Kovoor Kunjumon",
+          "image": "data/candidate_photos/26kla118.jpg"
+        },
+        "UDF": {
+          "name": "Ullas Kovoor",
+          "image": "data/candidate_photos/26kla258.jpg"
+        },
+        "NDA": {
+          "name": "Raji Prasad",
+          "image": "data/candidate_photos/26kla398.jpg"
+        }
       }
     },
     {
@@ -2855,8 +4507,22 @@
         "surveyScore": 7.97,
         "surveyRank": 31,
         "surveyAdj": 1.5,
-        "mlaName": "കെ എൻ ബാലഗോപാൽ",
+        "mlaName": "\u0d15\u0d46 \u0d0e\u0d7b \u0d2c\u0d3e\u0d32\u0d17\u0d4b\u0d2a\u0d3e\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. N. Balagopal",
+          "image": "data/candidate_photos/26kla119.jpg"
+        },
+        "UDF": {
+          "name": "Adv. P. Aisha Potty",
+          "image": "data/candidate_photos/26kla259.jpg"
+        },
+        "NDA": {
+          "name": "R. Reshmi",
+          "image": "data/candidate_photos/26kla399.jpg"
+        }
       }
     },
     {
@@ -2879,8 +4545,22 @@
         "surveyScore": 8.51,
         "surveyRank": 6,
         "surveyAdj": 3.0,
-        "mlaName": "കെ ബി ഗണേഷ് കുമാർ",
+        "mlaName": "\u0d15\u0d46 \u0d2c\u0d3f \u0d17\u0d23\u0d47\u0d37\u0d4d \u0d15\u0d41\u0d2e\u0d3e\u0d7c",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. B. Ganesh Kumar",
+          "image": "data/candidate_photos/26kla120.jpg"
+        },
+        "UDF": {
+          "name": "Jyothikumar chamakkala",
+          "image": "data/candidate_photos/26kla260.jpg"
+        },
+        "NDA": {
+          "name": "Anil Pilla",
+          "image": "data/candidate_photos/26kla400.jpg"
+        }
       }
     },
     {
@@ -2903,8 +4583,22 @@
         "surveyScore": 7.2,
         "surveyRank": 76,
         "surveyAdj": 1.5,
-        "mlaName": "പി എസ് സുപാൽ",
+        "mlaName": "\u0d2a\u0d3f \u0d0e\u0d38\u0d4d \u0d38\u0d41\u0d2a\u0d3e\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "C. Ajaya Prasad",
+          "image": "data/candidate_photos/26kla121.jpg"
+        },
+        "UDF": {
+          "name": "Noushad Yusuf",
+          "image": "data/candidate_photos/26kla261.jpg"
+        },
+        "NDA": {
+          "name": "Adv. B. Raghunathan Pillai",
+          "image": "data/candidate_photos/26kla401.jpg"
+        }
       }
     },
     {
@@ -2927,8 +4621,22 @@
         "surveyScore": 6.34,
         "surveyRank": 111,
         "surveyAdj": 0.0,
-        "mlaName": "ജെ ചിഞ്ചുറാണി",
+        "mlaName": "\u0d1c\u0d46 \u0d1a\u0d3f\u0d1e\u0d4d\u0d1a\u0d41\u0d31\u0d3e\u0d23\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "J. Chinchu Rani",
+          "image": "data/candidate_photos/26kla122.jpg"
+        },
+        "UDF": {
+          "name": "M. M. Naseer",
+          "image": "data/candidate_photos/26kla262.jpg"
+        },
+        "NDA": {
+          "name": "R. S. Arun Raj",
+          "image": "data/candidate_photos/26kla402.jpg"
+        }
       }
     },
     {
@@ -2951,8 +4659,22 @@
         "surveyScore": 7.08,
         "surveyRank": 90,
         "surveyAdj": 1.5,
-        "mlaName": "പി സി വിഷ്ണുനാഥ്‌",
+        "mlaName": "\u0d2a\u0d3f \u0d38\u0d3f \u0d35\u0d3f\u0d37\u0d4d\u0d23\u0d41\u0d28\u0d3e\u0d25\u0d4d\u200c",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "S. L. Sajikumar",
+          "image": "data/candidate_photos/26kla123.jpg"
+        },
+        "UDF": {
+          "name": "P. C. Vishnunadh",
+          "image": "data/candidate_photos/26kla263.jpg"
+        },
+        "NDA": {
+          "name": "Robin Radhakrishnan (Robin RB)",
+          "image": "data/candidate_photos/26kla403.jpg"
+        }
       }
     },
     {
@@ -2975,8 +4697,22 @@
         "surveyScore": 6.1,
         "surveyRank": 114,
         "surveyAdj": 0.0,
-        "mlaName": "എം മുകേഷ്",
+        "mlaName": "\u0d0e\u0d02 \u0d2e\u0d41\u0d15\u0d47\u0d37\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "S. Jayamohan",
+          "image": "data/candidate_photos/26kla124.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Bindhu Krishna",
+          "image": "data/candidate_photos/26kla264.jpg"
+        },
+        "NDA": {
+          "name": "Dr. N. Prathap Kumar",
+          "image": "data/candidate_photos/26kla404.jpg"
+        }
       }
     },
     {
@@ -2999,8 +4735,22 @@
         "surveyScore": 7.9,
         "surveyRank": 36,
         "surveyAdj": 1.5,
-        "mlaName": "എം നൗഷാദ്",
+        "mlaName": "\u0d0e\u0d02 \u0d28\u0d57\u0d37\u0d3e\u0d26\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "M. Noushad",
+          "image": "data/candidate_photos/26kla125.jpg"
+        },
+        "UDF": {
+          "name": "Adv. Vishnu Mohan",
+          "image": "data/candidate_photos/26kla265.jpg"
+        },
+        "NDA": {
+          "name": "Saji D. Anand",
+          "image": "data/candidate_photos/26kla405.jpg"
+        }
       }
     },
     {
@@ -3023,8 +4773,22 @@
         "surveyScore": 7.22,
         "surveyRank": 74,
         "surveyAdj": 1.5,
-        "mlaName": "ജി എസ് ജയലാൽ",
+        "mlaName": "\u0d1c\u0d3f \u0d0e\u0d38\u0d4d \u0d1c\u0d2f\u0d32\u0d3e\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. R.Rajendran",
+          "image": "data/candidate_photos/26kla126.jpg"
+        },
+        "UDF": {
+          "name": "Sooraj Ravi",
+          "image": "data/candidate_photos/26kla266.jpg"
+        },
+        "NDA": {
+          "name": "B. B. Gopakumar",
+          "image": "data/candidate_photos/26kla406.jpg"
+        }
       }
     },
     {
@@ -3047,8 +4811,22 @@
         "surveyScore": 7.52,
         "surveyRank": 52,
         "surveyAdj": 1.5,
-        "mlaName": "വി ജോയ്",
+        "mlaName": "\u0d35\u0d3f \u0d1c\u0d4b\u0d2f\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. V Joy",
+          "image": "data/candidate_photos/26kla127.jpg"
+        },
+        "UDF": {
+          "name": "Varkala Kahar",
+          "image": "data/candidate_photos/26kla267.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Smitha Sundaresan",
+          "image": "data/candidate_photos/26kla407.jpg"
+        }
       }
     },
     {
@@ -3071,8 +4849,22 @@
         "surveyScore": 7.15,
         "surveyRank": 81,
         "surveyAdj": 1.5,
-        "mlaName": "ഒ എസ് അംബിക",
+        "mlaName": "\u0d12 \u0d0e\u0d38\u0d4d \u0d05\u0d02\u0d2c\u0d3f\u0d15",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "O. S. Ambika",
+          "image": "data/candidate_photos/26kla128.jpg"
+        },
+        "UDF": {
+          "name": "Santhosh Bhadran",
+          "image": "data/candidate_photos/26kla268.jpg"
+        },
+        "NDA": {
+          "name": "P. Sudheer",
+          "image": "data/candidate_photos/26kla408.jpg"
+        }
       }
     },
     {
@@ -3095,8 +4887,22 @@
         "surveyScore": 6.92,
         "surveyRank": 92,
         "surveyAdj": 0.0,
-        "mlaName": "വി ശശി",
+        "mlaName": "\u0d35\u0d3f \u0d36\u0d36\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Manoj B Edamana",
+          "image": "data/candidate_photos/26kla129.jpg"
+        },
+        "UDF": {
+          "name": "Ramya Haridas",
+          "image": "data/candidate_photos/26kla269.jpg"
+        },
+        "NDA": {
+          "name": "B. S. Anoop",
+          "image": "data/candidate_photos/26kla409.jpg"
+        }
       }
     },
     {
@@ -3119,8 +4925,22 @@
         "surveyScore": 8.21,
         "surveyRank": 16,
         "surveyAdj": 3.0,
-        "mlaName": "ജി ആർ അനിൽ",
+        "mlaName": "\u0d1c\u0d3f \u0d06\u0d7c \u0d05\u0d28\u0d3f\u0d7d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "G. R. Anil",
+          "image": "data/candidate_photos/26kla130.jpg"
+        },
+        "UDF": {
+          "name": "Meenankal Kumar",
+          "image": "data/candidate_photos/26kla270.jpg"
+        },
+        "NDA": {
+          "name": "Yuvaraj Gokul",
+          "image": "data/candidate_photos/26kla410.jpg"
+        }
       }
     },
     {
@@ -3143,8 +4963,22 @@
         "surveyScore": 8.19,
         "surveyRank": 19,
         "surveyAdj": 3.0,
-        "mlaName": "ഡി കെ മുരളി",
+        "mlaName": "\u0d21\u0d3f \u0d15\u0d46 \u0d2e\u0d41\u0d30\u0d33\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "D. K. Murali",
+          "image": "data/candidate_photos/26kla131.jpg"
+        },
+        "UDF": {
+          "name": "Sudheer Sha Palode",
+          "image": "data/candidate_photos/26kla271.jpg"
+        },
+        "NDA": {
+          "name": "Venu Karanavar",
+          "image": "data/candidate_photos/26kla411.jpg"
+        }
       }
     },
     {
@@ -3167,8 +5001,22 @@
         "surveyScore": 8.05,
         "surveyRank": 26,
         "surveyAdj": 3.0,
-        "mlaName": "കടകംപളളി സുരേന്ദ്രൻ",
+        "mlaName": "\u0d15\u0d1f\u0d15\u0d02\u0d2a\u0d33\u0d33\u0d3f \u0d38\u0d41\u0d30\u0d47\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Kadakampally Surendran",
+          "image": "data/candidate_photos/26kla132.jpg"
+        },
+        "UDF": {
+          "name": "Adv.  T. Sarathchandra Prasad",
+          "image": "data/candidate_photos/26kla272.jpg"
+        },
+        "NDA": {
+          "name": "V. Muraleedharan",
+          "image": "data/candidate_photos/26kla412.jpg"
+        }
       }
     },
     {
@@ -3191,8 +5039,22 @@
         "surveyScore": 8.9,
         "surveyRank": 2,
         "surveyAdj": 3.0,
-        "mlaName": "വി കെ പ്രശാന്ത്",
+        "mlaName": "\u0d35\u0d3f \u0d15\u0d46 \u0d2a\u0d4d\u0d30\u0d36\u0d3e\u0d28\u0d4d\u0d24\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. V.K Prasanth",
+          "image": "data/candidate_photos/26kla133.jpg"
+        },
+        "UDF": {
+          "name": "K. Muraleedharan",
+          "image": "data/candidate_photos/26kla273.jpg"
+        },
+        "NDA": {
+          "name": "R. Sreelekha",
+          "image": "data/candidate_photos/26kla413.jpg"
+        }
       }
     },
     {
@@ -3215,8 +5077,22 @@
         "surveyScore": 5.62,
         "surveyRank": 118,
         "surveyAdj": -1.0,
-        "mlaName": "ആൻ്റണി രാജു",
+        "mlaName": "\u0d06\u0d7b\u0d4d\u0d31\u0d23\u0d3f \u0d30\u0d3e\u0d1c\u0d41",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Sudheer Karamana",
+          "image": "data/candidate_photos/26kla134.jpg"
+        },
+        "UDF": {
+          "name": "C. P. John",
+          "image": "data/candidate_photos/26kla274.jpg"
+        },
+        "NDA": {
+          "name": "Karamana Jayan",
+          "image": "data/candidate_photos/26kla414.jpg"
+        }
       }
     },
     {
@@ -3239,8 +5115,22 @@
         "surveyScore": 8.36,
         "surveyRank": 8,
         "surveyAdj": 3.0,
-        "mlaName": "വി ശിവൻകുട്ടി",
+        "mlaName": "\u0d35\u0d3f \u0d36\u0d3f\u0d35\u0d7b\u0d15\u0d41\u0d1f\u0d4d\u0d1f\u0d3f",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "V. Shivankutty",
+          "image": "data/candidate_photos/26kla135.jpg"
+        },
+        "UDF": {
+          "name": "Adv. KS Sabarinathan",
+          "image": "data/candidate_photos/26kla275.jpg"
+        },
+        "NDA": {
+          "name": "Rajeev Chandrasekhar",
+          "image": "data/candidate_photos/26kla415.jpg"
+        }
       }
     },
     {
@@ -3263,8 +5153,22 @@
         "surveyScore": 7.51,
         "surveyRank": 53,
         "surveyAdj": 1.5,
-        "mlaName": "ജി സ്റ്റീഫൻ",
+        "mlaName": "\u0d1c\u0d3f \u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d40\u0d2b\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. G. Steephen",
+          "image": "data/candidate_photos/26kla136.jpg"
+        },
+        "UDF": {
+          "name": "V. S. Sivakumar",
+          "image": "data/candidate_photos/26kla276.jpg"
+        },
+        "NDA": {
+          "name": "Vivek Gopan",
+          "image": "data/candidate_photos/26kla416.jpg"
+        }
       }
     },
     {
@@ -3287,8 +5191,22 @@
         "surveyScore": 8.17,
         "surveyRank": 23,
         "surveyAdj": 3.0,
-        "mlaName": "സി കെ ഹരീന്ദ്രൻ",
+        "mlaName": "\u0d38\u0d3f \u0d15\u0d46 \u0d39\u0d30\u0d40\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "C. K. Hareendran",
+          "image": "data/candidate_photos/26kla137.jpg"
+        },
+        "UDF": {
+          "name": "Neyyattinkara Sanal",
+          "image": "data/candidate_photos/26kla277.jpg"
+        },
+        "NDA": {
+          "name": "Adv. Gireesh Neyyar",
+          "image": "data/candidate_photos/26kla417.jpg"
+        }
       }
     },
     {
@@ -3311,8 +5229,22 @@
         "surveyScore": 7.68,
         "surveyRank": 47,
         "surveyAdj": 1.5,
-        "mlaName": "ഐ ബി സതീഷ്",
+        "mlaName": "\u0d10 \u0d2c\u0d3f \u0d38\u0d24\u0d40\u0d37\u0d4d",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Adv. I. B. Satheesh",
+          "image": "data/candidate_photos/26kla138.jpg"
+        },
+        "UDF": {
+          "name": "M. R. Baiju",
+          "image": "data/candidate_photos/26kla278.jpg"
+        },
+        "NDA": {
+          "name": "P. K. Krishnadas",
+          "image": "data/candidate_photos/26kla418.jpg"
+        }
       }
     },
     {
@@ -3335,8 +5267,22 @@
         "surveyScore": 4.11,
         "surveyRank": 128,
         "surveyAdj": -2.0,
-        "mlaName": "എം വിൻസെൻ്റ്",
+        "mlaName": "\u0d0e\u0d02 \u0d35\u0d3f\u0d7b\u0d38\u0d46\u0d7b\u0d4d\u0d31\u0d4d",
         "alliance": "UDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "Bhagat Rufus",
+          "image": "data/candidate_photos/26kla139.jpg"
+        },
+        "UDF": {
+          "name": "Adv. M. Vincent",
+          "image": "data/candidate_photos/26kla279.jpg"
+        },
+        "NDA": {
+          "name": "T. N. Suresh",
+          "image": "data/candidate_photos/26kla419.jpg"
+        }
       }
     },
     {
@@ -3359,8 +5305,22 @@
         "surveyScore": 7.18,
         "surveyRank": 78,
         "surveyAdj": 1.5,
-        "mlaName": "കെ ആൻസലൻ",
+        "mlaName": "\u0d15\u0d46 \u0d06\u0d7b\u0d38\u0d32\u0d7b",
         "alliance": "LDF"
+      },
+      "candidates": {
+        "LDF": {
+          "name": "K. Ansalan",
+          "image": "data/candidate_photos/26kla140.jpg"
+        },
+        "UDF": {
+          "name": "N. Sakthan",
+          "image": "data/candidate_photos/26kla280.jpg"
+        },
+        "NDA": {
+          "name": "S. Rajasekharan Nair",
+          "image": "data/candidate_photos/26kla420.jpg"
+        }
       }
     }
   ],
