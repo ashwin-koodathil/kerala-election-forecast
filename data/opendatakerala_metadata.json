@@ -1,0 +1,19 @@
+{
+  "source_repo": "https://github.com/opendatakerala/KLA2026",
+  "constituency_source": "https://raw.githubusercontent.com/opendatakerala/KLA2026/main/src/data/constituencies.json",
+  "party_lookup_source": "https://raw.githubusercontent.com/opendatakerala/KLA2026/main/src/data/party-lookup.json",
+  "historical_api_pattern": "https://api.opendatakerala.org/api/kla2026/{constituency_qid}.json",
+  "notes": [
+    "PollMango data intentionally excluded from these derived datasets.",
+    "Historical results are fetched from the API used by the KLA2026 app.",
+    "Turnout endpoint was not included because it returned errors during inspection.",
+    "Retain OpenDataKerala attribution and review upstream license terms before redistribution."
+  ],
+  "row_counts": {
+    "opendatakerala_constituencies.csv": 140,
+    "opendatakerala_candidates.csv": 883,
+    "opendatakerala_historical_results.csv": 840,
+    "opendatakerala_constituency_features.csv": 140
+  },
+  "historical_api_error_count": 0
+}
