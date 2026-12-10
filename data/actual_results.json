@@ -1,0 +1,1364 @@
+{
+  "election": "2026 Kerala Legislative Assembly Election",
+  "polling_date": "2026-04-09",
+  "counting_date": "2026-05-04",
+  "majority_mark": 71,
+  "total_seats": 140,
+  "actual_tally": {
+    "UDF": 102,
+    "LDF": 35,
+    "NDA": 3
+  },
+  "party_tally": {
+    "INC": 63,
+    "IUML": 22,
+    "KEC": 7,
+    "IND_UDF": 4,
+    "RSP": 3,
+    "KC(J)": 1,
+    "RMPI": 1,
+    "CMP": 1,
+    "CPI(M)": 26,
+    "CPI": 8,
+    "RJD": 1,
+    "BJP": 3
+  },
+  "statewide_benchmarks": [
+    {
+      "cycle": "2021 Assembly",
+      "UDF_pct": 39.47,
+      "LDF_pct": 45.43,
+      "NDA_pct": 11.3,
+      "seats": {
+        "UDF": 41,
+        "LDF": 99,
+        "NDA": 0
+      }
+    },
+    {
+      "cycle": "2024 Lok Sabha",
+      "UDF_pct": 45.14,
+      "LDF_pct": 33.36,
+      "NDA_pct": 19.4,
+      "segments": {
+        "UDF": 111,
+        "LDF": 18,
+        "NDA": 11
+      }
+    },
+    {
+      "cycle": "2025 Local Body",
+      "UDF_pct": 38.81,
+      "LDF_pct": 33.45,
+      "NDA_pct": 14.71,
+      "note": "UDF swept civic bodies; BJP won TVM Corp"
+    },
+    {
+      "cycle": "2026 Forecast (May 3)",
+      "UDF_pct": 41.19,
+      "LDF_pct": 43.66,
+      "NDA_pct": 15.15,
+      "seats": {
+        "UDF": 58,
+        "LDF": 81,
+        "NDA": 1
+      },
+      "note": "Unweighted mean of constituency scores"
+    },
+    {
+      "cycle": "2026 Actual (May 4)",
+      "UDF_pct": 46.55,
+      "LDF_pct": 37.64,
+      "NDA_pct": 14.13,
+      "seats": {
+        "UDF": 102,
+        "LDF": 35,
+        "NDA": 3
+      }
+    }
+  ],
+  "results": [
+    {
+      "number": 1,
+      "constituency": "Manjeshwaram",
+      "district": "Kasaragod",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "A. K. M. Ashraf",
+      "marginVotes": 29252
+    },
+    {
+      "number": 2,
+      "constituency": "Kasaragod",
+      "district": "Kasaragod",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Kallatra Mahin Haji",
+      "marginVotes": 22698
+    },
+    {
+      "number": 3,
+      "constituency": "Udma",
+      "district": "Kasaragod",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "K. Neelakandan",
+      "marginVotes": 4847
+    },
+    {
+      "number": 4,
+      "constituency": "Kanhangad",
+      "district": "Kasaragod",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "Adv. Govindan Pallikkappil",
+      "marginVotes": 15316
+    },
+    {
+      "number": 5,
+      "constituency": "Thrikaripur",
+      "district": "Kasaragod",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Sandeep Varier",
+      "marginVotes": 4431
+    },
+    {
+      "number": 6,
+      "constituency": "Payyanur",
+      "district": "Kannur",
+      "actualWinner": "UDF",
+      "actualParty": "IND",
+      "winnerName": "V. Kunhikrishnan",
+      "marginVotes": 7487,
+      "note": "CPI(M) rebel backed by UDF overturned a 59-year Left fortress (+27.57% 'Safe' prediction error)."
+    },
+    {
+      "number": 7,
+      "constituency": "Kalliasseri",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "M. Vijin",
+      "marginVotes": 18433
+    },
+    {
+      "number": 8,
+      "constituency": "Taliparamba",
+      "district": "Kannur",
+      "actualWinner": "UDF",
+      "actualParty": "IND",
+      "winnerName": "T. K. Govindan Master",
+      "marginVotes": 12425,
+      "note": "Backlash over CPI(M) fielding P. K. Shyamala; UDF-backed rebel T. K. Govindan won by 12,425 votes."
+    },
+    {
+      "number": 9,
+      "constituency": "Irikkur",
+      "district": "Kannur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Sajeev Joseph",
+      "marginVotes": null
+    },
+    {
+      "number": 10,
+      "constituency": "Azhikode",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "K. V. Sumesh",
+      "marginVotes": 349
+    },
+    {
+      "number": 11,
+      "constituency": "Kannur",
+      "district": "Kannur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. T. O. Mohanan",
+      "marginVotes": null
+    },
+    {
+      "number": 12,
+      "constituency": "Dharmadom",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Pinarayi Vijayan",
+      "marginVotes": 19247
+    },
+    {
+      "number": 13,
+      "constituency": "Thalassery",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Karayi Rajan",
+      "marginVotes": 20523
+    },
+    {
+      "number": 14,
+      "constituency": "Kuthuparamba",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "RJD",
+      "winnerName": "P. K. Praveen",
+      "marginVotes": 1286
+    },
+    {
+      "number": 15,
+      "constituency": "Mattanur",
+      "district": "Kannur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "V. K. Sanoj",
+      "marginVotes": 14168
+    },
+    {
+      "number": 16,
+      "constituency": "Peravoor",
+      "district": "Kannur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Sunny Joseph",
+      "marginVotes": null
+    },
+    {
+      "number": 17,
+      "constituency": "Mananthavady",
+      "district": "Wayanad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Usha Vijayan",
+      "marginVotes": 10543
+    },
+    {
+      "number": 18,
+      "constituency": "Sulthan Bathery",
+      "district": "Wayanad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "I. C. Balakrishnan",
+      "marginVotes": 16597
+    },
+    {
+      "number": 19,
+      "constituency": "Kalpetta",
+      "district": "Wayanad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. T. Siddique",
+      "marginVotes": 45031
+    },
+    {
+      "number": 20,
+      "constituency": "Vatakara",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "RMPI",
+      "winnerName": "K. K. Rema",
+      "marginVotes": null
+    },
+    {
+      "number": 21,
+      "constituency": "Kuttiady",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Parakkal Abdulla",
+      "marginVotes": null
+    },
+    {
+      "number": 22,
+      "constituency": "Nadapuram",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "K. M. Abhijith",
+      "marginVotes": null
+    },
+    {
+      "number": 23,
+      "constituency": "Koyilandy",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "K. Praveen Kumar",
+      "marginVotes": null
+    },
+    {
+      "number": 24,
+      "constituency": "Perambra",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Adv. Fathima Thahiliya",
+      "marginVotes": 5087,
+      "note": "Veteran CPI(M) leader T. P. Ramakrishnan lost to IUML's Fathima Thahiliya by 5,087 votes."
+    },
+    {
+      "number": 25,
+      "constituency": "Balussery",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "V. T. Sooraj",
+      "marginVotes": null
+    },
+    {
+      "number": 26,
+      "constituency": "Elathur",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Vidya Balakrishnan",
+      "marginVotes": 12162
+    },
+    {
+      "number": 27,
+      "constituency": "Kozhikode North",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. K. Jayanth",
+      "marginVotes": null
+    },
+    {
+      "number": 28,
+      "constituency": "Kozhikode South",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Adv. V. K. Fyzal Babu",
+      "marginVotes": null
+    },
+    {
+      "number": 29,
+      "constituency": "Beypore",
+      "district": "Kozhikode",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "P. A. Mohamed Riyas",
+      "marginVotes": 7487,
+      "note": "Sole LDF survivor in Kozhikode (1/13); P. A. Mohamed Riyas beat P. V. Anvar by 7,487 votes."
+    },
+    {
+      "number": 30,
+      "constituency": "Kunnamangalam",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "M. A. Razak Master",
+      "marginVotes": null
+    },
+    {
+      "number": 31,
+      "constituency": "Koduvally",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "P. K. Firos",
+      "marginVotes": null
+    },
+    {
+      "number": 32,
+      "constituency": "Thiruvambady",
+      "district": "Kozhikode",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "C. K. Kasim",
+      "marginVotes": null
+    },
+    {
+      "number": 33,
+      "constituency": "Kondotty",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "T. P. Ashrafali",
+      "marginVotes": null
+    },
+    {
+      "number": 34,
+      "constituency": "Eranad",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "P. K. Basheer",
+      "marginVotes": null
+    },
+    {
+      "number": 35,
+      "constituency": "Nilambur",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Aryadan Shoukath",
+      "marginVotes": null,
+      "note": "Correctly flagged as UDF swing seat; Aryadan Shoukath had already won the 2025 by-election."
+    },
+    {
+      "number": 36,
+      "constituency": "Wandoor",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "A. P. Anil Kumar",
+      "marginVotes": null
+    },
+    {
+      "number": 37,
+      "constituency": "Manjeri",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "M. Rahmathulla",
+      "marginVotes": null
+    },
+    {
+      "number": 38,
+      "constituency": "Perinthalmanna",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Najeeb Kanthapuram",
+      "marginVotes": null
+    },
+    {
+      "number": 39,
+      "constituency": "Mankada",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Manjalamkuzhi Ali",
+      "marginVotes": null
+    },
+    {
+      "number": 40,
+      "constituency": "Malappuram",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "P. K. Kunhalikutty",
+      "marginVotes": null
+    },
+    {
+      "number": 41,
+      "constituency": "Vengara",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "K. M. Shaji",
+      "marginVotes": null
+    },
+    {
+      "number": 42,
+      "constituency": "Vallikkunnu",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "T. V. Ibrahim",
+      "marginVotes": null
+    },
+    {
+      "number": 43,
+      "constituency": "Tirurangadi",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "P. M. A. Sameer",
+      "marginVotes": null
+    },
+    {
+      "number": 44,
+      "constituency": "Tanur",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "P. K. Navas",
+      "marginVotes": null
+    },
+    {
+      "number": 45,
+      "constituency": "Tirur",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Kurukkoli Moideen",
+      "marginVotes": null
+    },
+    {
+      "number": 46,
+      "constituency": "Kottakkal",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "K. K. Abid Hussain Thangal",
+      "marginVotes": null
+    },
+    {
+      "number": 47,
+      "constituency": "Thavanur",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "V. S. Joy",
+      "marginVotes": null
+    },
+    {
+      "number": 48,
+      "constituency": "Ponnani",
+      "district": "Malappuram",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "K. P. Noushad Ali",
+      "marginVotes": null
+    },
+    {
+      "number": 49,
+      "constituency": "Thrithala",
+      "district": "Palakkad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "V. T. Balram",
+      "marginVotes": 8385,
+      "note": "Local Self-Government Minister M. B. Rajesh lost to Congress's V. T. Balram by 8,385 votes."
+    },
+    {
+      "number": 50,
+      "constituency": "Pattambi",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "Muhammed Muhassin",
+      "marginVotes": 9442
+    },
+    {
+      "number": 51,
+      "constituency": "Shornur",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "P. Mammikutty",
+      "marginVotes": null
+    },
+    {
+      "number": 52,
+      "constituency": "Ottapalam",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Adv. K. Premkumar",
+      "marginVotes": null
+    },
+    {
+      "number": 53,
+      "constituency": "Kongad",
+      "district": "Palakkad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Thulasi Teacher",
+      "marginVotes": 3706
+    },
+    {
+      "number": 54,
+      "constituency": "Mannarkkad",
+      "district": "Palakkad",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Adv. N. Samsudheen",
+      "marginVotes": null
+    },
+    {
+      "number": 55,
+      "constituency": "Malampuzha",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "A. Prabhakaran",
+      "marginVotes": 19721
+    },
+    {
+      "number": 56,
+      "constituency": "Palakkad",
+      "district": "Palakkad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Ramesh Pisharody",
+      "marginVotes": 13147,
+      "note": "Model penalized UDF incumbent score (3.14, -3.5%), yet Ramesh Pisharody retained Palakkad by 13,147 votes."
+    },
+    {
+      "number": 57,
+      "constituency": "Tarur",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "P. P. Sumod",
+      "marginVotes": 11910
+    },
+    {
+      "number": 58,
+      "constituency": "Chittur",
+      "district": "Palakkad",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Sumesh Achuthan",
+      "marginVotes": 6510
+    },
+    {
+      "number": 59,
+      "constituency": "Nenmara",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "K. Preman",
+      "marginVotes": 3305
+    },
+    {
+      "number": 60,
+      "constituency": "Alathur",
+      "district": "Palakkad",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "T. M. Sasi",
+      "marginVotes": 8553
+    },
+    {
+      "number": 61,
+      "constituency": "Chelakkara",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "U. R. Pradeep",
+      "marginVotes": 29386
+    },
+    {
+      "number": 62,
+      "constituency": "Kunnamkulam",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "A. C. Moideen",
+      "marginVotes": 4563
+    },
+    {
+      "number": 63,
+      "constituency": "Guruvayur",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "N. K. Akbar",
+      "marginVotes": 1998
+    },
+    {
+      "number": 64,
+      "constituency": "Manalur",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Prof. C. Raveendranath",
+      "marginVotes": 126,
+      "note": "Closest race in Kerala: CPI(M)'s Prof. C. Raveendranath survived by just 126 votes."
+    },
+    {
+      "number": 65,
+      "constituency": "Wadakkanchery",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Xavier Chittilappilly",
+      "marginVotes": 5690
+    },
+    {
+      "number": 66,
+      "constituency": "Ollur",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "K. Rajan",
+      "marginVotes": 8884
+    },
+    {
+      "number": 67,
+      "constituency": "Thrissur",
+      "district": "Thrissur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Rajan J. Pallan",
+      "marginVotes": 26803
+    },
+    {
+      "number": 68,
+      "constituency": "Nattika",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "Geetha Gopi",
+      "marginVotes": 7093
+    },
+    {
+      "number": 69,
+      "constituency": "Kaipamangalam",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "K. K. Valsaraj",
+      "marginVotes": 9944
+    },
+    {
+      "number": 70,
+      "constituency": "Irinjalakuda",
+      "district": "Thrissur",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Adv. Thomas Unniyadan",
+      "marginVotes": 10212,
+      "note": "Higher Education Minister R. Bindu lost to KEC's Thomas Unniyadan by 10,212 votes."
+    },
+    {
+      "number": 71,
+      "constituency": "Puthukkad",
+      "district": "Thrissur",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "K. K. Ramachandran",
+      "marginVotes": 2853
+    },
+    {
+      "number": 72,
+      "constituency": "Chalakudy",
+      "district": "Thrissur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Saneeshkumar Joseph",
+      "marginVotes": null,
+      "note": "Model's ONLY miss among 20 predicted swing seats: penalized UDF incumbent (3.55, -3.5%), predicted UDF->LDF flip, but UDF held."
+    },
+    {
+      "number": 73,
+      "constituency": "Kodungallur",
+      "district": "Thrissur",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. O. J. Janeesh",
+      "marginVotes": 8308
+    },
+    {
+      "number": 74,
+      "constituency": "Perumbavoor",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Manoj Moothedan",
+      "marginVotes": null
+    },
+    {
+      "number": 75,
+      "constituency": "Angamaly",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Roji M. John",
+      "marginVotes": null
+    },
+    {
+      "number": 76,
+      "constituency": "Aluva",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Anwar Sadath",
+      "marginVotes": null
+    },
+    {
+      "number": 77,
+      "constituency": "Kalamassery",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "IUML",
+      "winnerName": "Adv. V. E. Abdul Gafoor",
+      "marginVotes": null,
+      "note": "Industries Minister P. Rajeev lost to IUML's V. E. Abdul Gafoor by >16,000 votes."
+    },
+    {
+      "number": 78,
+      "constituency": "Paravur",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. V. D. Satheesan",
+      "marginVotes": null
+    },
+    {
+      "number": 79,
+      "constituency": "Vypin",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Tony Chammany",
+      "marginVotes": null
+    },
+    {
+      "number": 80,
+      "constituency": "Kochi",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Mohammed Shiyas",
+      "marginVotes": null
+    },
+    {
+      "number": 81,
+      "constituency": "Thrippunithura",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Deepak Joy",
+      "marginVotes": null
+    },
+    {
+      "number": 82,
+      "constituency": "Ernakulam",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "T. J. Vinod",
+      "marginVotes": null
+    },
+    {
+      "number": 83,
+      "constituency": "Thrikkakara",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Uma Thomas",
+      "marginVotes": null
+    },
+    {
+      "number": 84,
+      "constituency": "Kunnathunad",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "V. P. Sajeendran",
+      "marginVotes": null
+    },
+    {
+      "number": 85,
+      "constituency": "Piravom",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "KC(J)",
+      "winnerName": "Anoop Jacob",
+      "marginVotes": null
+    },
+    {
+      "number": 86,
+      "constituency": "Muvattupuzha",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Dr. Mathew Kuzhalnadan",
+      "marginVotes": null
+    },
+    {
+      "number": 87,
+      "constituency": "Kothamangalam",
+      "district": "Ernakulam",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Shibu Theckumpuram",
+      "marginVotes": null
+    },
+    {
+      "number": 88,
+      "constituency": "Devikulam",
+      "district": "Idukki",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "F. Raja",
+      "marginVotes": null
+    },
+    {
+      "number": 89,
+      "constituency": "Udumbanchola",
+      "district": "Idukki",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Senapathy Venu",
+      "marginVotes": null
+    },
+    {
+      "number": 90,
+      "constituency": "Thodupuzha",
+      "district": "Idukki",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Apu John Joseph",
+      "marginVotes": null
+    },
+    {
+      "number": 91,
+      "constituency": "Idukki",
+      "district": "Idukki",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Roy K. Paulose",
+      "marginVotes": null
+    },
+    {
+      "number": 92,
+      "constituency": "Peerumade",
+      "district": "Idukki",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Cyriac Thomas",
+      "marginVotes": null
+    },
+    {
+      "number": 93,
+      "constituency": "Pala",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "IND",
+      "winnerName": "Mani C. Kappen",
+      "marginVotes": 2991,
+      "note": "Despite a 3.41 (-3.5%) Reporter TV penalty, Mani C. Kappen beat Jose K. Mani by 2,991 votes."
+    },
+    {
+      "number": 94,
+      "constituency": "Kaduthuruthy",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Adv. Mons Joseph",
+      "marginVotes": null
+    },
+    {
+      "number": 95,
+      "constituency": "Vaikom",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "K. Binimon",
+      "marginVotes": null,
+      "note": "LDF stronghold in both 2021 & 2024 LS that collapsed in Kottayam's 9-0 UDF sweep."
+    },
+    {
+      "number": 96,
+      "constituency": "Ettumanoor",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Nattakom Suresh",
+      "marginVotes": null
+    },
+    {
+      "number": 97,
+      "constituency": "Kottayam",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Thiruvanchoor Radhakrishnan",
+      "marginVotes": null
+    },
+    {
+      "number": 98,
+      "constituency": "Puthuppally",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Chandy Oommen",
+      "marginVotes": null
+    },
+    {
+      "number": 99,
+      "constituency": "Changanassery",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Vinu Job Kuzhimannil",
+      "marginVotes": null
+    },
+    {
+      "number": 100,
+      "constituency": "Kanjirappally",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Prof. Rony K. Baby",
+      "marginVotes": null
+    },
+    {
+      "number": 101,
+      "constituency": "Poonjar",
+      "district": "Kottayam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Sebastian M. J.",
+      "marginVotes": null
+    },
+    {
+      "number": 102,
+      "constituency": "Aroor",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Shanimol Osman",
+      "marginVotes": 9324
+    },
+    {
+      "number": 103,
+      "constituency": "Cherthala",
+      "district": "Alappuzha",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "P. Prasad",
+      "marginVotes": 14489
+    },
+    {
+      "number": 104,
+      "constituency": "Alappuzha",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "A. D. Thomas",
+      "marginVotes": 21015
+    },
+    {
+      "number": 105,
+      "constituency": "Ambalappuzha",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "IND",
+      "winnerName": "G. Sudhakaran",
+      "marginVotes": 27935,
+      "note": "Former CPI(M) minister G. Sudhakaran ran as a UDF-backed Independent and crushed LDF by 27,935 votes."
+    },
+    {
+      "number": 106,
+      "constituency": "Kuttanad",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Reji Cherian",
+      "marginVotes": 20600
+    },
+    {
+      "number": 107,
+      "constituency": "Haripad",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Ramesh Chennithala",
+      "marginVotes": 23377
+    },
+    {
+      "number": 108,
+      "constituency": "Kayamkulam",
+      "district": "Alappuzha",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "M. Liju",
+      "marginVotes": 15572
+    },
+    {
+      "number": 109,
+      "constituency": "Mavelikara",
+      "district": "Alappuzha",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "M. S. Arun Kumar",
+      "marginVotes": 15736,
+      "note": "Reporter TV Rank #1 MLA (8.96/10) M. S. Arun Kumar was one of the few LDF incumbents to actually hold comfortably (+15,736)."
+    },
+    {
+      "number": 110,
+      "constituency": "Chengannur",
+      "district": "Alappuzha",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Saji Cherian",
+      "marginVotes": 10292
+    },
+    {
+      "number": 111,
+      "constituency": "Thiruvalla",
+      "district": "Pathanamthitta",
+      "actualWinner": "UDF",
+      "actualParty": "KEC",
+      "winnerName": "Adv. Varghese Mammen",
+      "marginVotes": null
+    },
+    {
+      "number": 112,
+      "constituency": "Ranni",
+      "district": "Pathanamthitta",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Pazhakulam Madhu",
+      "marginVotes": null
+    },
+    {
+      "number": 113,
+      "constituency": "Aranmula",
+      "district": "Pathanamthitta",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Abin Varkey Kodiyattu",
+      "marginVotes": 18985,
+      "note": "Health Minister Veena George lost to Congress's Abin Varkey by ~18,985 votes."
+    },
+    {
+      "number": 114,
+      "constituency": "Konni",
+      "district": "Pathanamthitta",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Adv. K. U. Jenish Kumar",
+      "marginVotes": 1838
+    },
+    {
+      "number": 115,
+      "constituency": "Adoor",
+      "district": "Pathanamthitta",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. C. V. Santhakumar",
+      "marginVotes": null
+    },
+    {
+      "number": 116,
+      "constituency": "Karunagappally",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "C. R. Mahesh",
+      "marginVotes": null
+    },
+    {
+      "number": 117,
+      "constituency": "Chavara",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "RSP",
+      "winnerName": "Shibu Baby John",
+      "marginVotes": null
+    },
+    {
+      "number": 118,
+      "constituency": "Kunnathur",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "RSP",
+      "winnerName": "Ullas Kovur",
+      "marginVotes": 25314
+    },
+    {
+      "number": 119,
+      "constituency": "Kottarakkara",
+      "district": "Kollam",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "K. N. Balagopal",
+      "marginVotes": 1012,
+      "note": "Finance Minister K. N. Balagopal barely survived by 1,012 votes against Adv. P. Aisha Potty."
+    },
+    {
+      "number": 120,
+      "constituency": "Pathanapuram",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Jyothi Kumar Chamakkala",
+      "marginVotes": null,
+      "note": "Despite K. B. Ganesh Kumar's #6 Reporter TV rating (8.51, +3.0% boost) & 'Safe +12.24%' call, UDF won."
+    },
+    {
+      "number": 121,
+      "constituency": "Punalur",
+      "district": "Kollam",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "C. Ajayaprasad",
+      "marginVotes": 21529
+    },
+    {
+      "number": 122,
+      "constituency": "Chadayamangalam",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "M. M. Naseer",
+      "marginVotes": null
+    },
+    {
+      "number": 123,
+      "constituency": "Kundara",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "P. C. Vishnunadh",
+      "marginVotes": null
+    },
+    {
+      "number": 124,
+      "constituency": "Kollam",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. Bindhu Krishna",
+      "marginVotes": null
+    },
+    {
+      "number": 125,
+      "constituency": "Eravipuram",
+      "district": "Kollam",
+      "actualWinner": "UDF",
+      "actualParty": "RSP",
+      "winnerName": "Adv. Vishnu Mohan",
+      "marginVotes": null
+    },
+    {
+      "number": 126,
+      "constituency": "Chathannoor",
+      "district": "Kollam",
+      "actualWinner": "NDA",
+      "actualParty": "BJP",
+      "winnerName": "B. B. Gopakumar",
+      "marginVotes": 4398,
+      "note": "BJP's B. B. Gopakumar pulled off a shock win (+4,398) in a seat rated 'Safe LDF +13.91%'."
+    },
+    {
+      "number": 127,
+      "constituency": "Varkala",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Adv. V. Joy",
+      "marginVotes": 2050
+    },
+    {
+      "number": 128,
+      "constituency": "Attingal",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "O. S. Ambika",
+      "marginVotes": 13375
+    },
+    {
+      "number": 129,
+      "constituency": "Chirayinkeezhu",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Ramya Haridas",
+      "marginVotes": null
+    },
+    {
+      "number": 130,
+      "constituency": "Nedumangad",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "LDF",
+      "actualParty": "CPI",
+      "winnerName": "G. R. Anil",
+      "marginVotes": 21583
+    },
+    {
+      "number": 131,
+      "constituency": "Vamanapuram",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Sudheersha Palode",
+      "marginVotes": null
+    },
+    {
+      "number": 132,
+      "constituency": "Kazhakkoottam",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "NDA",
+      "actualParty": "BJP",
+      "winnerName": "V. Muraleedharan",
+      "marginVotes": 428,
+      "note": "BJP ex-Union Minister V. Muraleedharan edged Kadakampally Surendran (8.05 rating) by 428 votes after BJP won TVM Corp."
+    },
+    {
+      "number": 133,
+      "constituency": "Vattiyoorkavu",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "K. Muraleedharan",
+      "marginVotes": 5425,
+      "note": "Reporter TV Rank #2 MLA V. K. Prasanth (8.90, +3.0% boost) lost to Congress's K. Muraleedharan by 5,425 votes."
+    },
+    {
+      "number": 134,
+      "constituency": "Thiruvananthapuram",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "CMP",
+      "winnerName": "C. P. John",
+      "marginVotes": null
+    },
+    {
+      "number": 135,
+      "constituency": "Nemom",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "NDA",
+      "actualParty": "BJP",
+      "winnerName": "Rajeev Chandrasekhar",
+      "marginVotes": 4978,
+      "note": "Model's lone correct NDA call (+1.91%); BJP state chief Rajeev Chandrasekhar defeated Minister V. Sivankutty by 4,978 votes."
+    },
+    {
+      "number": 136,
+      "constituency": "Aruvikkara",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "Adv. G. Steephen",
+      "marginVotes": 2843
+    },
+    {
+      "number": 137,
+      "constituency": "Parassala",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "LDF",
+      "actualParty": "CPI(M)",
+      "winnerName": "C. K. Hareendran",
+      "marginVotes": 15013
+    },
+    {
+      "number": 138,
+      "constituency": "Kattakkada",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "M. R. Baiju",
+      "marginVotes": 7136
+    },
+    {
+      "number": 139,
+      "constituency": "Kovalam",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "Adv. M. Vincent",
+      "marginVotes": null
+    },
+    {
+      "number": 140,
+      "constituency": "Neyyattinkara",
+      "district": "Thiruvananthapuram",
+      "actualWinner": "UDF",
+      "actualParty": "INC",
+      "winnerName": "N. Shakthan",
+      "marginVotes": 6966
+    }
+  ]
+}

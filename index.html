@@ -48,14 +48,70 @@
     .site-header {
       background: linear-gradient(135deg, #1a1a1a 0%, #2d2520 100%);
       color: white;
-      padding: 32px 0;
+      padding: 28px 0 24px;
       border-bottom: 3px solid var(--gold);
     }
+    .header-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
     .header-inner { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
     .header-icon { font-size: 2.5rem; }
     .header-text h1 { font-size: 1.8rem; font-weight: 800; letter-spacing: -0.02em; }
     .header-text h1 em { color: var(--accent); font-style: normal; }
     .header-text p { color: #b0a89e; font-size: 0.9rem; margin-top: 4px; }
+    .site-nav { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #d6cfc7;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.05);
+      transition: all 0.2s;
+    }
+    .nav-pill:hover { background: rgba(255,255,255,0.12); color: white; }
+    .nav-pill.active {
+      background: var(--accent);
+      color: #1a1a1a;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Post-Election Banner */
+    .postmortem-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+      border: 1px solid #f59e0b;
+      border-left: 5px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-top: 24px;
+      box-shadow: var(--shadow);
+    }
+    .postmortem-banner-text { font-size: 0.88rem; color: #3b2f1e; line-height: 1.5; }
+    .postmortem-banner-text strong { color: #1a1a1a; }
+    .postmortem-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #1a1a1a;
+      color: var(--accent);
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.15s, background 0.15s;
+    }
+    .postmortem-cta:hover { background: #2d2520; transform: translateY(-1px); }
 
     /* Method Card */
     .method-card {
@@ -501,16 +557,30 @@
 <body>
 
   <header class="site-header">
-    <div class="container header-inner">
-      <div class="header-icon">🗳️</div>
-      <div class="header-text">
-        <h1>Kerala <em>2026</em> — Seat Forecast</h1>
-        <p>Data-driven election prediction across all 140 constituencies using ensemble modeling &amp; public survey</p>
+    <div class="container header-top">
+      <div class="header-inner">
+        <div class="header-icon">🗳️</div>
+        <div class="header-text">
+          <h1>Kerala <em>2026</em> — Seat Forecast</h1>
+          <p>Data-driven election prediction across all 140 constituencies using ensemble modeling &amp; public survey</p>
+        </div>
       </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-pill active" href="index.html">🗳️ Original Forecast</a>
+        <a class="nav-pill" href="analysis.html">🔬 Post-Election Analysis</a>
+      </nav>
     </div>
   </header>
 
   <main class="container">
+    <div class="postmortem-banner">
+      <div class="postmortem-banner-text">
+        <strong>Post-Election Audit Available:</strong> This frozen May 3 forecast projected <strong>LDF 81 · UDF 58 · NDA 1</strong>.
+        Actual May 4 results produced a historic landslide: <strong>UDF 102 · LDF 35 · NDA 3</strong> (94/140 seats correct; 100% of misses favored LDF).
+      </div>
+      <a class="postmortem-cta" href="analysis.html">Read Why the Forecast Missed →</a>
+    </div>
+
     <div class="method-card">
       <div class="method-header">
         <div class="method-icon">⭐</div>
@@ -558,6 +628,7 @@
         <br>This is a data-driven projection, not a poll. Actual results may vary.
       </div>
       <div class="footer-links">
+        <a href="analysis.html">Post-Election Analysis ↗</a>
         <a href="https://reportertv.in" target="_blank">Reporter TV Survey ↗</a>
         <a href="https://data.opendatakerala.org" target="_blank">OpenDataKerala ↗</a>
         <a href="https://github.com/AshwinKumarBV/KLA2026" target="_blank">KLA2026 Project ↗</a>

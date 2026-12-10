@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kerala 2026 Post-Election Analysis — Why the Forecast Missed</title>
+  <meta name="description" content="Detailed technical, statistical, and political post-mortem comparing the May 3 Kerala 2026 seat forecast (LDF 81, UDF 58, NDA 1) against actual May 4 election results (UDF 102, LDF 35, NDA 3).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f5f0eb;
+      --bg-card: #ffffff;
+      --bg-card-hover: #fafaf8;
+      --text: #1a1a1a;
+      --text-muted: #66615b;
+      --border: #e0dcd7;
+      --border-light: #eae6e1;
+      --ldf: #d32f2f;
+      --ldf-bg: #fce4e4;
+      --udf: #1565c0;
+      --udf-bg: #e3eefa;
+      --nda: #e67e22;
+      --nda-bg: #fef3e2;
+      --hit: #15803d;
+      --hit-bg: #dcfce7;
+      --miss: #b91c1c;
+      --miss-bg: #fee2e2;
+      --warn: #a16207;
+      --warn-bg: #fef9c3;
+      --gold: #b8860b;
+      --accent: #d4a843;
+      --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-lg: 0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+      --radius: 10px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+    .mono { font-family: 'DM Mono', monospace; }
+
+    /* Header & Nav */
+    .site-header {
+      background: linear-gradient(135deg, #1a1a1a 0%, #2d2520 100%);
+      color: white;
+      padding: 28px 0 24px;
+      border-bottom: 3px solid var(--gold);
+    }
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .header-inner { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .header-icon { font-size: 2.3rem; }
+    .header-text h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+    .header-text h1 em { color: var(--accent); font-style: normal; }
+    .header-text p { color: #b8b0a6; font-size: 0.9rem; margin-top: 4px; max-width: 680px; }
+    .site-nav {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: #d6cfc7;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(255,255,255,0.05);
+      transition: all 0.2s;
+    }
+    .nav-pill:hover { background: rgba(255,255,255,0.12); color: white; }
+    .nav-pill.active {
+      background: var(--accent);
+      color: #1a1a1a;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Section Headings */
+    .section-block { margin-top: 32px; }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .section-kicker {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 4px;
+    }
+    .section-title { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.015em; }
+    .section-sub { color: var(--text-muted); font-size: 0.88rem; max-width: 820px; }
+
+    /* Cards & Grids */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+    /* Executive Banner */
+    .verdict-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      margin-top: 26px;
+      box-shadow: var(--shadow);
+    }
+    .verdict-lead {
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .verdict-lead strong { color: #111; }
+
+    /* KPI Cards */
+    .kpi-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+    .kpi-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+    .kpi-val { font-size: 2rem; font-weight: 900; margin-top: 4px; letter-spacing: -0.02em; }
+    .kpi-note { font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; }
+
+    /* Dual Seat Tally Bars */
+    .tally-compare-row { margin-bottom: 18px; }
+    .tally-compare-row:last-child { margin-bottom: 0; }
+    .tally-row-label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tally-bar {
+      display: flex;
+      height: 44px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      position: relative;
+      background: var(--border-light);
+    }
+    .tally-seg {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: white;
+      transition: flex 0.35s ease;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .tally-seg.ldf { background: var(--ldf); }
+    .tally-seg.udf { background: var(--udf); }
+    .tally-seg.nda { background: var(--nda); }
+    .majority-line {
+      position: absolute;
+      left: calc(71 / 140 * 100%);
+      top: 0; bottom: 0;
+      width: 2px;
+      background: repeating-linear-gradient(to bottom, #111 0, #111 4px, transparent 4px, transparent 8px);
+      z-index: 2;
+    }
+    .majority-tag {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Map & Forensic Inspector */
+    .map-section {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .map-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .map-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .mode-btn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-card-hover);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .mode-btn:hover { border-color: var(--gold); }
+    .mode-btn.active {
+      background: #1a1a1a;
+      color: white;
+      border-color: #1a1a1a;
+    }
+    #map-container svg { width: 100%; height: auto; display: block; }
+    #map-container path { cursor: pointer; transition: opacity 0.2s, stroke-width 0.2s, fill 0.25s; }
+    #map-container path:hover { opacity: 1 !important; stroke: #ffd700 !important; stroke-width: 0.014 !important; filter: brightness(1.1); }
+    .map-legend {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+    .map-legend-item { display: flex; align-items: center; gap: 5px; }
+    .map-legend-dot { width: 12px; height: 12px; border-radius: 3px; }
+    #map-tooltip {
+      position: fixed;
+      display: none;
+      background: #1a1a1a;
+      color: white;
+      padding: 9px 12px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      pointer-events: none;
+      z-index: 999;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      line-height: 1.45;
+    }
+
+    /* Forensic Card */
+    .card-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      min-height: 540px;
+      max-height: 760px;
+      overflow-y: auto;
+    }
+    .card-content { padding: 22px; position: relative; }
+    .cc-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; padding-right: 28px; }
+    .cc-name-row { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .cc-number {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.78rem;
+      background: var(--border-light);
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+    .cc-name { font-size: 1.35rem; font-weight: 800; }
+    .cc-district { color: var(--text-muted); font-size: 0.82rem; margin-top: 2px; }
+    .cc-close {
+      position: absolute; right: 14px; top: 14px;
+      background: none; border: none; font-size: 1.2rem;
+      cursor: pointer; color: var(--text-muted);
+    }
+    .compare-vs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .vs-box {
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 10px 12px;
+      background: var(--bg-card-hover);
+    }
+    .vs-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .vs-val {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+    .vs-sub { font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+
+    .status-pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .status-hit { background: var(--hit-bg); color: var(--hit); }
+    .status-miss { background: var(--miss-bg); color: var(--miss); }
+    .status-safemiss { background: #991b1b; color: white; }
+
+    .badge {
+      padding: 2px 9px;
+      border-radius: 4px;
+      font-weight: 700;
+      font-size: 0.74rem;
+      color: white;
+      display: inline-block;
+    }
+    .conf-badge { padding: 2px 8px; border-radius: 4px; font-size: 0.7rem; font-weight: 600; display: inline-block; }
+    .conf-safe { background: #dcfce7; color: #166534; }
+    .conf-lean { background: #fef9c3; color: #854d0e; }
+    .conf-tossup { background: #fee2e2; color: #991b1b; }
+
+    .cc-vote-row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .cc-vote-label { font-weight: 700; font-size: 0.76rem; width: 32px; }
+    .cc-vote-bar-bg { flex: 1; height: 18px; background: var(--border-light); border-radius: 4px; overflow: hidden; }
+    .cc-vote-bar { height: 100%; border-radius: 4px; }
+    .cc-vote-pct { font-family: 'DM Mono', monospace; font-size: 0.76rem; width: 48px; text-align: right; }
+
+    .cc-section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 7px;
+      margin-top: 14px;
+    }
+    .history-pills { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; font-size: 0.74rem; }
+    .history-year { color: var(--text-muted); font-family: 'DM Mono', monospace; font-size: 0.7rem; }
+
+    .forensic-note {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      font-size: 0.82rem;
+      line-height: 1.5;
+    }
+
+    .cand-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 8px; }
+    .cand-card {
+      background: var(--bg-card-hover);
+      border: 1px solid var(--border-light);
+      border-radius: 8px;
+      padding: 9px 6px;
+      text-align: center;
+      position: relative;
+    }
+    .cand-card.winner-card {
+      background: #f0fdf4;
+      border-color: #86efac;
+      box-shadow: 0 0 0 1px #86efac;
+    }
+    .cand-img-wrap {
+      width: 48px; height: 48px; border-radius: 50%; margin: 0 auto 6px;
+      overflow: hidden; background: var(--border-light); border: 2px solid white;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    }
+    .cand-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .cand-name { font-size: 0.7rem; font-weight: 700; line-height: 1.25; min-height: 2.5em; }
+    .cand-party { font-size: 0.65rem; font-weight: 800; margin-top: 2px; }
+    .winner-tag {
+      display: inline-block; margin-top: 3px; font-size: 0.62rem; font-weight: 700;
+      background: #15803d; color: white; padding: 1px 6px; border-radius: 999px;
+    }
+
+    /* Audit & Cause Cards */
+    .audit-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .audit-tag {
+      display: inline-block;
+      font-family: 'DM Mono', monospace;
+      font-size: 0.68rem;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #f3efe9;
+      color: var(--gold);
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .audit-card h3 { font-size: 1rem; font-weight: 800; margin-bottom: 6px; }
+    .audit-card p { font-size: 0.85rem; color: var(--text-muted); }
+    .code-snippet {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.74rem;
+      background: #1f1c18;
+      color: #f4efe8;
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin-top: 10px;
+      overflow-x: auto;
+      line-height: 1.45;
+    }
+
+    .cause-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .cause-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .cause-num {
+      font-family: 'DM Mono', monospace;
+      font-weight: 700;
+      font-size: 0.85rem;
+      background: #1a1a1a;
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .cause-title { font-size: 1.15rem; font-weight: 800; }
+    .cause-body { font-size: 0.88rem; color: #3a3632; line-height: 1.65; }
+    .cause-body p + p { margin-top: 10px; }
+
+    /* Interactive Swing Simulator */
+    .sim-box {
+      margin-top: 16px;
+      padding: 18px;
+      background: #faf7f2;
+      border: 1px solid #e7dfd2;
+      border-radius: 8px;
+    }
+    .sim-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .sim-slider { width: 100%; accent-color: var(--udf); cursor: pointer; }
+    .sim-metrics {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+      font-size: 0.84rem;
+    }
+    .sim-chip {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-weight: 700;
+    }
+
+    /* Data Tables */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      margin-top: 10px;
+    }
+    .data-table th {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      text-align: left;
+      padding: 9px 10px;
+      background: #f7f3ef;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+    .data-table td {
+      padding: 9px 10px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    /* Horizontal Benchmark Bars */
+    .bench-row {
+      display: grid;
+      grid-template-columns: 230px 1fr 110px;
+      align-items: center;
+      gap: 12px;
+      padding: 7px 0;
+      font-size: 0.83rem;
+    }
+    .bench-bar-bg { height: 22px; background: var(--border-light); border-radius: 4px; overflow: hidden; }
+    .bench-bar-fill { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 8px; color: white; font-size: 0.72rem; font-weight: 700; }
+
+    /* District Compare */
+    .dist-row {
+      display: grid;
+      grid-template-columns: 145px 1fr 1fr 75px;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 0.81rem;
+    }
+    .dist-bar { display: flex; height: 20px; border-radius: 4px; overflow: hidden; background: var(--border-light); }
+    .dist-seg { display: flex; align-items: center; justify-content: center; font-size: 0.66rem; font-weight: 700; color: white; }
+
+    /* Filters & Full Audit Table */
+    .filters { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }
+    .filters input, .filters select {
+      font-family: inherit; font-size: 0.82rem; padding: 8px 12px;
+      border: 1px solid var(--border); border-radius: 6px; background: var(--bg-card);
+    }
+    .filters input { flex: 1; min-width: 220px; }
+    .table-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    .audit-table { width: 100%; border-collapse: collapse; }
+    .audit-table thead { background: #f7f3ef; }
+    .audit-table th {
+      font-family: 'DM Mono', monospace; font-size: 0.7rem; text-transform: uppercase;
+      letter-spacing: 0.05em; padding: 10px 12px; text-align: left;
+      color: var(--text-muted); cursor: pointer; user-select: none; white-space: nowrap;
+    }
+    .audit-table td { padding: 9px 12px; border-top: 1px solid var(--border-light); font-size: 0.81rem; }
+    .audit-table tbody tr { cursor: pointer; transition: background 0.15s; }
+    .audit-table tbody tr:hover { background: var(--bg-card-hover); }
+    .audit-table tbody tr.active-row { background: #fef3c7; }
+    .audit-table tbody tr.miss-row { background: #fff8f8; }
+    .audit-table tbody tr.miss-row:hover { background: #fef2f2; }
+
+    /* Takeaways */
+    .lesson-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .lesson-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .lesson-item h4 { font-size: 0.95rem; font-weight: 800; margin-bottom: 6px; color: var(--gold); }
+    .lesson-item p { font-size: 0.84rem; color: var(--text-muted); }
+
+    /* Footer */
+    .site-footer {
+      background: #1a1a1a;
+      color: #b0a89e;
+      padding: 32px 0;
+      margin-top: 48px;
+      font-size: 0.82rem;
+    }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-links a { color: var(--accent); text-decoration: none; margin-left: 16px; }
+    .footer-links a:hover { text-decoration: underline; }
+
+    @media (max-width: 960px) {
+      .map-section, .grid-2, .grid-3, .grid-4, .lesson-list { grid-template-columns: 1fr; }
+      .dist-row { grid-template-columns: 110px 1fr 1fr 56px; font-size: 0.74rem; }
+      .bench-row { grid-template-columns: 1fr; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-top">
+      <div class="header-inner">
+        <div class="header-icon">🔬</div>
+        <div class="header-text">
+          <h1>Kerala <em>2026</em> — Why the Prediction Missed</h1>
+          <p>Post-election forensic audit comparing the May 3 forecast (LDF 81 · UDF 58 · NDA 1) against the actual May 4 verdict (UDF 102 · LDF 35 · NDA 3)</p>
+        </div>
+      </div>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a class="nav-pill" href="index.html">🗳️ Original Forecast</a>
+        <a class="nav-pill active" href="analysis.html">🔬 Post-Election Analysis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="verdict-card">
+      <div class="section-kicker">Executive Summary</div>
+      <p class="verdict-lead" id="exec-summary">
+        Loading forensic dataset...
+      </p>
+    </div>
+
+    <!-- KPI Strip -->
+    <section class="section-block">
+      <div class="grid-4" id="kpi-grid"></div>
+    </section>
+
+    <!-- Predicted vs Actual Seat Bars + Baseline Benchmarks -->
+    <section class="section-block grid-2">
+      <div class="card" id="tally-compare-card"></div>
+      <div class="card" id="benchmark-card"></div>
+    </section>
+
+    <!-- Interactive Map & Forensic Card -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Geographic &amp; Constituency Forensics</div>
+          <h2 class="section-title">Predicted vs. Actual Map Explorer</h2>
+        </div>
+        <p class="section-sub">Toggle between actual results, forecast errors, and the original May 3 prediction. Click any constituency to inspect its history, survey bias, candidates, and why the model hit or missed.</p>
+      </div>
+      <div class="map-section">
+        <div class="map-wrap">
+          <div class="map-controls" id="map-controls">
+            <button class="mode-btn active" data-mode="error" onclick="setMapMode('error')">Error Map (46 Misses)</button>
+            <button class="mode-btn" data-mode="actual" onclick="setMapMode('actual')">Actual Results (102–35–3)</button>
+            <button class="mode-btn" data-mode="predicted" onclick="setMapMode('predicted')">May 3 Forecast (81–58–1)</button>
+          </div>
+          <div id="map-container"></div>
+          <div class="map-legend" id="map-legend"></div>
+        </div>
+        <div class="card-wrap" id="card-wrap"></div>
+      </div>
+      <div id="map-tooltip"></div>
+    </section>
+
+    <!-- Part 1: Web-Page & Codebase Audit -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Part I · Web-Page &amp; Pipeline Audit</div>
+          <h2 class="section-title">Structural Bugs &amp; Blind Spots in the Forecast App</h2>
+        </div>
+        <p class="section-sub">Auditing <code>index.html</code>, <code>data/predictions.json</code>, and <code>update_json.py</code> reveals several code and metadata issues built directly into the site.</p>
+      </div>
+      <div class="grid-2" id="webpage-audit-grid"></div>
+    </section>
+
+    <!-- Part 2: 5 Root Causes -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Part II · Root-Cause Study</div>
+          <h2 class="section-title">Five Reasons the Model Predicted LDF 81 Instead of UDF 102</h2>
+        </div>
+      </div>
+      <div id="causes-container"></div>
+    </section>
+
+    <!-- Part 3: District Comparison -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Part III · Regional Breakdown</div>
+          <h2 class="section-title">District-by-District: Forecast vs. Actual</h2>
+        </div>
+        <p class="section-sub">The model performed reasonably in Thrissur (10/13) and Palakkad (10/12), where LDF retained Ezhava/local bases, while collapsing across Kozhikode (6/13), Kottayam (4/9), Alappuzha (4/9), and Pathanamthitta (1/5).</p>
+      </div>
+      <div class="card" id="district-compare-card"></div>
+    </section>
+
+    <!-- Part 4: Full 140-Seat Table -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Part IV · Complete Dataset</div>
+          <h2 class="section-title">All 140 Constituencies — Forecast Audit Table</h2>
+        </div>
+      </div>
+      <div class="filters" id="table-filters"></div>
+      <div class="mono" style="font-size:0.75rem;color:var(--text-muted);margin-bottom:8px;" id="table-count"></div>
+      <div class="table-wrap">
+        <table class="audit-table" id="audit-table"></table>
+      </div>
+    </section>
+
+    <!-- Part 5: Lessons & Next Model Fixes -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Part V · Corrective Blueprint</div>
+          <h2 class="section-title">How to Fix the Forecasting Pipeline for Future Elections</h2>
+        </div>
+      </div>
+      <div class="lesson-list">
+        <div class="lesson-item">
+          <h4>1. Recency Weighting &amp; Local Body Priors</h4>
+          <p>Stop averaging 10–15 year old assembly waves equally with recent polls. Weight the 2024 Lok Sabha segments and December 2025 local body vote shares heavily so structural realignments are reflected instead of assumed away as "national noise."</p>
+        </div>
+        <div class="lesson-item">
+          <h4>2. Replace Open Online Polls with Calibrated Swing</h4>
+          <p>Drop unweighted online MLA ratings (which had a +1.58 pt pro-LDF skew and 0% signal among penalized UDF incumbents). Use representative probability surveys or model a state-wide uniform swing term with historical anti-incumbency priors.</p>
+        </div>
+        <div class="lesson-item">
+          <h4>3. Probabilistic Margins Instead of Deterministic Cutoffs</h4>
+          <p>Simulate correlated state-wide error (&sigma; &approx; 5–7 pp) via Monte Carlo draws rather than labeling deterministic 10.1% margins as "Safe." A single 7.5 pp uniform shift flipped 14 "Safe" seats simultaneously.</p>
+        </div>
+        <div class="lesson-item">
+          <h4>4. Wire Candidate &amp; Rebel Signals Into Features</h4>
+          <p><code>update_json.py</code> added 2026 candidates after predictions were frozen. Incumbent replacements, expelled dissidents backed by the rival front (Payyanur, Taliparamba, Ambalappuzha), and star/Union Minister entries must enter the model itself.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Kerala 2026 Election Post-Mortem</strong> · Comparing frozen May 3 forecast (<code>data/predictions.json</code>) vs. verified May 4 results (<code>data/actual_results.json</code>).
+      </div>
+      <div class="footer-links">
+        <a href="index.html">← Back to Forecast</a>
+        <a href="https://results.eci.gov.in" target="_blank">ECI Results ↗</a>
+        <a href="https://github.com/AshwinKumarBV/KLA2026" target="_blank">KLA2026 Project ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const AC = { LDF: '#d32f2f', UDF: '#1565c0', NDA: '#e67e22' };
+    const CONF_CLS = { Safe: 'conf-safe', Lean: 'conf-lean', 'Toss-up': 'conf-tossup' };
+
+    let predData = null;
+    let actData = null;
+    let rows = [];
+    let rowByQid = {};
+    let selectedNum = 6; // Default to Payyanur (#6), the largest Safe miss, so user sees immediate rich context
+    let mapMode = 'error';
+    let sortKey = 'number';
+    let sortAsc = true;
+    let fOutcome = 'all';
+    let fDistrict = 'All';
+    let fPred = 'All';
+    let fAct = 'All';
+    let fSearch = '';
+
+    async function init() {
+      const [pRes, aRes] = await Promise.all([
+        fetch('data/predictions.json'),
+        fetch('data/actual_results.json')
+      ]);
+      predData = await pRes.json();
+      actData = await aRes.json();
+
+      const actMap = {};
+      for (const r of actData.results) actMap[r.number] = r;
+
+      rows = predData.predictions.map(p => {
+        const a = actMap[p.number];
+        const cf = p.combinedFactors || {};
+        const hit = p.predictedWinner === a.actualWinner;
+        const safeMiss = !hit && p.confidence === 'Safe';
+        const flipped2021 = p.winner2021 !== a.actualWinner;
+        const ls24Disagreed = p.predictedWinner !== p.lokWinner2024;
+        return {
+          ...p,
+          ...a,
+          surveyScore: cf.surveyScore ?? null,
+          surveyRank: cf.surveyRank ?? null,
+          surveyAdj: cf.surveyAdj ?? 0,
+          incAlliance: cf.alliance ?? p.winner2021,
+          mlaName: cf.mlaName ?? '',
+          hit,
+          safeMiss,
+          flipped2021,
+          ls24Disagreed
+        };
+      });
+
+      rowByQid = {};
+      for (const r of rows) {
+        if (r.qid) rowByQid[r.qid] = r;
+      }
+
+      renderExecutiveAndKPIs();
+      renderTalliesAndBenchmarks();
+      renderWebpageAudit();
+      renderCauses();
+      renderDistrictCompare();
+      renderFilters();
+      renderTable();
+      renderCard();
+      await loadMap();
+    }
+
+    function pct(n, d) { return ((n / d) * 100).toFixed(1); }
+
+    function renderExecutiveAndKPIs() {
+      const hits = rows.filter(r => r.hit).length;
+      const misses = rows.length - hits;
+      const ldfToUdf = rows.filter(r => r.predictedWinner === 'LDF' && r.actualWinner === 'UDF').length;
+      const ldfToNda = rows.filter(r => r.predictedWinner === 'LDF' && r.actualWinner === 'NDA').length;
+      const ls24Hits = rows.filter(r => r.lokWinner2024 === r.actualWinner).length;
+      const safeMisses = rows.filter(r => r.safeMiss).length;
+      const safeTotal = rows.filter(r => r.confidence === 'Safe').length;
+
+      const avgLdf = rows.reduce((s, r) => s + r.ldfScore, 0) / rows.length;
+      const avgUdf = rows.reduce((s, r) => s + r.udfScore, 0) / rows.length;
+      const actualLead = 46.55 - 37.64;
+      const predLead = avgLdf - avgUdf;
+      const gap = actualLead + predLead;
+
+      document.getElementById('exec-summary').innerHTML = `
+        On May 3, 2026, this website projected a comfortable third consecutive term for the Left Democratic Front (<strong>LDF 81 · UDF 58 · NDA 1</strong>).
+        The next day, voters delivered a sweeping anti-incumbency verdict in the opposite direction: <strong>UDF 102 · LDF 35 · NDA 3</strong>.
+        Across all 140 constituencies, the forecast got <strong>${hits} right (${pct(hits, 140)}%)</strong> and missed <strong>${misses}</strong>—with a striking <strong>100% directional bias (${misses}/${misses} errors over-predicted LDF: ${ldfToUdf} went UDF, ${ldfToNda} went NDA)</strong>.
+        Even a naive rule picking the 2024 Lok Sabha segment leader would have scored <strong>${ls24Hits}/140 (${pct(ls24Hits, 140)}%)</strong>, beating the ensemble + survey pipeline by <strong>+${ls24Hits - hits} seats</strong>.
+      `;
+
+      document.getElementById('kpi-grid').innerHTML = `
+        <div class="kpi-card">
+          <div class="kpi-label">Constituency Accuracy</div>
+          <div class="kpi-val">${hits}<span style="font-size:1.1rem;color:var(--text-muted)">/140</span></div>
+          <div class="kpi-note">${pct(hits,140)}% correct · ${misses} seats missed</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Directional Bias of Errors</div>
+          <div class="kpi-val" style="color:var(--ldf)">100%</div>
+          <div class="kpi-note">${ldfToUdf} LDF→UDF · ${ldfToNda} LDF→NDA · 0 UDF→LDF</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Statewide Margin Error</div>
+          <div class="kpi-val" style="color:var(--udf)">${gap.toFixed(1)} pp</div>
+          <div class="kpi-note">Predicted LDF +${predLead.toFixed(1)}% vs Actual UDF +${actualLead.toFixed(1)}%</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">"Safe" Seats That Flipped</div>
+          <div class="kpi-val" style="color:var(--miss)">${safeMisses}<span style="font-size:1.1rem;color:var(--text-muted)">/${safeTotal}</span></div>
+          <div class="kpi-note">Safe accuracy only ${pct(safeTotal - safeMisses, safeTotal)}% (incl. Payyanur +27.6%)</div>
+        </div>
+      `;
+    }
+
+    function renderTalliesAndBenchmarks() {
+      const pt = predData.summary.seat_tally;
+      const at = actData.actual_tally;
+
+      document.getElementById('tally-compare-card').innerHTML = `
+        <div class="section-kicker">Seat Totals vs. 71 Majority</div>
+        <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:14px;">Predicted vs. Actual Assembly Composition</h3>
+        <div class="tally-compare-row">
+          <div class="tally-row-label">
+            <span>May 3 Forecast</span>
+            <span class="mono" style="font-size:0.78rem">LDF ${pt.LDF} · UDF ${pt.UDF} · NDA ${pt.NDA}</span>
+          </div>
+          <div class="tally-bar">
+            <div class="tally-seg ldf" style="flex:${pt.LDF}">${pt.LDF}</div>
+            <div class="tally-seg udf" style="flex:${pt.UDF}">${pt.UDF}</div>
+            <div class="tally-seg nda" style="flex:${Math.max(pt.NDA, 2)}">${pt.NDA}</div>
+            <div class="majority-line"></div>
+          </div>
+        </div>
+        <div class="tally-compare-row">
+          <div class="tally-row-label">
+            <span>May 4 Actual Result</span>
+            <span class="mono" style="font-size:0.78rem">UDF ${at.UDF} · LDF ${at.LDF} · NDA ${at.NDA}</span>
+          </div>
+          <div class="tally-bar">
+            <div class="tally-seg ldf" style="flex:${at.LDF}">${at.LDF}</div>
+            <div class="tally-seg udf" style="flex:${at.UDF}">${at.UDF}</div>
+            <div class="tally-seg nda" style="flex:${at.NDA}">${at.NDA}</div>
+            <div class="majority-line"></div>
+          </div>
+          <div class="majority-tag">
+            <span>← LDF / Left</span>
+            <span>▲ 71 Majority Mark</span>
+            <span>UDF / NDA →</span>
+          </div>
+        </div>
+        <div style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border-light);font-size:0.8rem;color:var(--text-muted);">
+          <strong>Actual Party Tally:</strong> INC 63, IUML 22, KEC 7, UDF-IND 4, RSP 3, KC(J) 1, RMPI 1, CMP 1 · CPI(M) 26, CPI 8, RJD 1 · BJP 3.
+        </div>
+      `;
+
+      const accModel = rows.filter(r => r.hit).length;
+      const acc24 = rows.filter(r => r.lokWinner2024 === r.actualWinner).length;
+      const acc11 = rows.filter(r => r.winner2011 === r.actualWinner).length;
+      const acc21 = rows.filter(r => r.winner2021 === r.actualWinner).length;
+      const acc16 = rows.filter(r => r.winner2016 === r.actualWinner).length;
+      const accShift = rows.filter(r => {
+        const s = { LDF: r.ldfScore - 7.5, UDF: r.udfScore + 7.5, NDA: r.ndaScore };
+        const w = Object.keys(s).reduce((a, b) => s[a] > s[b] ? a : b);
+        return w === r.actualWinner;
+      }).length;
+
+      const benches = [
+        { label: 'Counterfactual: -7.5 pp LDF→UDF', hits: accShift, color: '#15803d' },
+        { label: 'Naive 2024 Lok Sabha Leader', hits: acc24, color: '#1565c0' },
+        { label: 'This Site (Ensemble + Survey)', hits: accModel, color: '#b8860b' },
+        { label: '2011 Assembly Winner', hits: acc11, color: '#6b7280' },
+        { label: '2021 Assembly Winner', hits: acc21, color: '#9ca3af' },
+        { label: '2016 Assembly Winner', hits: acc16, color: '#9ca3af' }
+      ];
+
+      document.getElementById('benchmark-card').innerHTML = `
+        <div class="section-kicker">Model Benchmarks</div>
+        <h3 style="font-size:1.05rem;font-weight:800;margin-bottom:10px;">Accuracy vs. Simple Baselines (Out of 140 Seats)</h3>
+        ${benches.map(b => `
+          <div class="bench-row">
+            <div style="font-weight:600;font-size:0.8rem">${b.label}</div>
+            <div class="bench-bar-bg">
+              <div class="bench-bar-fill" style="width:${(b.hits/140*100).toFixed(1)}%;background:${b.color}">${pct(b.hits,140)}%</div>
+            </div>
+            <div class="mono" style="text-align:right;font-size:0.78rem">${b.hits}/140</div>
+          </div>
+        `).join('')}
+        <p style="margin-top:10px;font-size:0.78rem;color:var(--text-muted);">
+          Notice that 2011 (15 years earlier, the last UDF wave) beat both 2016 and 2021—and 2024 Lok Sabha beat the model by 16 seats.
+        </p>
+      `;
+    }
+
+    function renderWebpageAudit() {
+      const zeroGapCount = rows.filter(r => r.surveyAdj !== 0).length;
+      const boostedCount = rows.filter(r => r.surveyAdj > 0).length;
+      const penalizedCount = rows.filter(r => r.surveyAdj < 0).length;
+
+      document.getElementById('webpage-audit-grid').innerHTML = `
+        <div class="audit-card">
+          <div class="audit-tag">BUG #1 · data/predictions.json</div>
+          <h3>Contradictory &amp; Incomplete Metadata</h3>
+          <p>The page banner reads the <code>description</code> field verbatim from <code>predictions.json</code>, which claims only two thresholds (<code>8+</code> and <code>&lt;4</code>) and says <em>"0 incumbents boosted, 0 penalized by survey sentiment."</em> In reality, <strong>${zeroGapCount}/140 constituencies</strong> received adjustments across five undocumented tiers (<code>+3.0%</code>, <code>+1.5%</code>, <code>-1.0%</code>, <code>-2.0%</code>, <code>-3.5%</code>): <strong>${boostedCount} boosted</strong> and <strong>${penalizedCount} penalized</strong>.</p>
+          <div class="code-snippet">"description": "... Highly rated MLAs (8+) get a +3% incumbent boost; poorly rated (&lt;4) get a -3.5% penalty. 0 incumbents boosted, 0 penalized by survey sentiment."</div>
+        </div>
+
+        <div class="audit-card">
+          <div class="audit-tag">BUG #2 · update_json.py</div>
+          <h3>2026 Candidates Are Cosmetic Only</h3>
+          <p>On May 3 (one day before counting), <code>update_json.py</code> injected actual 2026 candidates and photos from <code>constituency_candidates_with_image_paths.csv</code> into <code>predictions.json</code>. Because scores were frozen beforehand, the cards displayed UDF-backed CPI(M) rebels (V. Kunhikrishnan, T. K. Govindan, G. Sudhakaran) right underneath predictions that credited the sitting LDF MLAs.</p>
+          <div class="code-snippet">for p in data['predictions']:<br>&nbsp;&nbsp;if c in candidates: p['candidates'] = candidates[c]  # UI display only</div>
+        </div>
+
+        <div class="audit-card">
+          <div class="audit-tag">DESIGN FLAW · Confidence &amp; Calibration</div>
+          <h3>Deterministic Cutoffs Mask Correlated Error</h3>
+          <p>The UI labels margins as <code>Safe (&ge;10%)</code>, <code>Lean (5–10%)</code>, or <code>Toss-up (&lt;5%)</code> without modeling state-wide correlated swing uncertainty. When an unmodeled 7.5 pp LDF→UDF wave hit, <strong>14 of 63 "Safe" calls failed</strong> and "Lean" calls hit just <strong>53.1%</strong>—worse than Toss-ups (<strong>62.2%</strong>).</p>
+        </div>
+
+        <div class="audit-card">
+          <div class="audit-tag">UX &amp; PRESENTATION · index.html</div>
+          <h3>UI Observations in the Original Page</h3>
+          <p>The vanilla dashboard loads all 140 SVG paths (100% <code>data-qid</code> match) cleanly, but clicking a table row below the fold updates the top card without scrolling into view, NDA's 1-seat bar segment uses a visual clamp (<code>Math.max(t.NDA, 1)</code>), and no post-election comparison layer existed prior to this page.</p>
+        </div>
+      `;
+    }
+
+    function renderCauses() {
+      const ldfScores = rows.filter(r => r.incAlliance === 'LDF').map(r => r.surveyScore);
+      const udfScores = rows.filter(r => r.incAlliance === 'UDF').map(r => r.surveyScore);
+      const ldfMean = (ldfScores.reduce((a,b)=>a+b,0)/ldfScores.length).toFixed(2);
+      const udfMean = (udfScores.reduce((a,b)=>a+b,0)/udfScores.length).toFixed(2);
+      const ldfMin = Math.min(...ldfScores).toFixed(2);
+      const udfMin = Math.min(...udfScores).toFixed(2);
+      const ldfBoosted = rows.filter(r => r.incAlliance === 'LDF' && r.surveyAdj > 0).length;
+      const udfPenalized = rows.filter(r => r.incAlliance === 'UDF' && r.surveyAdj < 0).length;
+
+      // Cross-tab 2021 x 2024
+      const buckets = [
+        { label: '2021 LDF · 2024 UDF', filter: r => r.winner2021==='LDF' && r.lokWinner2024==='UDF' },
+        { label: '2021 LDF · 2024 LDF', filter: r => r.winner2021==='LDF' && r.lokWinner2024==='LDF' },
+        { label: '2021 LDF · 2024 NDA', filter: r => r.winner2021==='LDF' && r.lokWinner2024==='NDA' },
+        { label: '2021 UDF · 2024 UDF', filter: r => r.winner2021==='UDF' && r.lokWinner2024==='UDF' }
+      ];
+
+      // Survey buckets
+      const survBuckets = [
+        { label: 'LDF +3.0% (8.0+)', fn: r => r.incAlliance==='LDF' && r.surveyAdj===3.0 },
+        { label: 'LDF +1.5% (7.0–7.99)', fn: r => r.incAlliance==='LDF' && r.surveyAdj===1.5 },
+        { label: 'LDF 0.0% (6.0–6.99)', fn: r => r.incAlliance==='LDF' && r.surveyAdj===0.0 },
+        { label: 'LDF -1.0% (5.0–5.99)', fn: r => r.incAlliance==='LDF' && r.surveyAdj===-1.0 },
+        { label: 'UDF -3.5% (<4.0)', fn: r => r.incAlliance==='UDF' && r.surveyAdj===-3.5 },
+        { label: 'UDF -2.0% (4.0–4.99)', fn: r => r.incAlliance==='UDF' && r.surveyAdj===-2.0 },
+        { label: 'UDF 0 to +3.0% (6.5+)', fn: r => r.incAlliance==='UDF' && r.surveyAdj>=0 }
+      ];
+
+      // Confidence stats
+      const confStats = ['Safe', 'Lean', 'Toss-up'].map(c => {
+        const sub = rows.filter(r => r.confidence === c);
+        const ok = sub.filter(r => r.hit).length;
+        return { c, total: sub.length, ok, acc: (ok / sub.length * 100).toFixed(1) };
+      });
+
+      const safeMissList = rows.filter(r => r.safeMiss).sort((a,b) => b.predictedMargin - a.predictedMargin);
+
+      // Build dual histogram SVG for surveyScore
+      const bins = [2,3,4,5,6,7,8];
+      const ldfHist = bins.map(b => ldfScores.filter(s => s >= b && s < b+1).length);
+      const udfHist = bins.map(b => udfScores.filter(s => s >= b && s < b+1).length);
+      const maxH = Math.max(...ldfHist, ...udfHist);
+
+      const histSvg = `
+        <svg viewBox="0 0 640 205" style="width:100%;max-width:640px;height:auto;display:block;margin-top:12px;">
+          <rect x="0" y="0" width="640" height="205" fill="#faf8f5" rx="8" stroke="#e5e0d8"/>
+          <text x="16" y="22" font-size="11" font-weight="700" fill="#1a1a1a">Reporter TV Incumbent Score Distribution (1–10 Scale) — LDF vs. UDF</text>
+          ${bins.map((b, i) => {
+            const x = 42 + i * 82;
+            const hL = (ldfHist[i] / maxH) * 120;
+            const hU = (udfHist[i] / maxH) * 120;
+            return `
+              <rect x="${x}" y="${158 - hL}" width="26" height="${hL}" fill="#d32f2f" rx="2"/>
+              <text x="${x + 13}" y="${153 - hL}" font-size="10" text-anchor="middle" fill="#b91c1c" font-weight="700">${ldfHist[i] || ''}</text>
+              <rect x="${x + 30}" y="${158 - hU}" width="26" height="${hU}" fill="#1565c0" rx="2"/>
+              <text x="${x + 43}" y="${153 - hU}" font-size="10" text-anchor="middle" fill="#1565c0" font-weight="700">${udfHist[i] || ''}</text>
+              <text x="${x + 28}" y="175" font-size="10" text-anchor="middle" fill="#555">${b}–${b+1}</text>
+            `;
+          }).join('')}
+          <line x1="30" y1="158" x2="615" y2="158" stroke="#ccc"/>
+          <rect x="440" y="12" width="10" height="10" fill="#d32f2f" rx="2"/><text x="454" y="21" font-size="10" fill="#333">LDF (n=99, avg ${ldfMean})</text>
+          <rect x="545" y="12" width="10" height="10" fill="#1565c0" rx="2"/><text x="559" y="21" font-size="10" fill="#333">UDF (n=41, avg ${udfMean})</text>
+          <text x="16" y="194" font-size="9.5" fill="#777">Notice: 0 LDF MLAs scored below 5.12; UDF had 11 below 4.0 and an empty gap between 4.91 and 6.58.</text>
+        </svg>
+      `;
+
+      // Vote share trajectory SVG
+      const trajData = actData.statewide_benchmarks;
+      const trajSvg = `
+        <svg viewBox="0 0 640 190" style="width:100%;max-width:640px;height:auto;display:block;margin-top:12px;">
+          <rect x="0" y="0" width="640" height="190" fill="#faf8f5" rx="8" stroke="#e5e0d8"/>
+          <text x="16" y="22" font-size="11" font-weight="700" fill="#1a1a1a">Statewide Vote Share Trajectory Across Cycles (%)</text>
+          ${[20, 30, 40, 50].map(v => {
+            const y = 155 - ((v - 10) / 42) * 115;
+            return `<line x1="45" y1="${y}" x2="615" y2="${y}" stroke="#ece7df" stroke-dasharray="3,3"/>
+                    <text x="38" y="${y+3}" font-size="9" text-anchor="end" fill="#888">${v}%</text>`;
+          }).join('')}
+          ${(() => {
+            const xs = [85, 210, 335, 460, 585];
+            const yFn = v => 155 - ((v - 10) / 42) * 115;
+            const pathFor = key => xs.map((x, i) => `${i===0?'M':'L'}${x},${yFn(trajData[i][key]).toFixed(1)}`).join(' ');
+            return `
+              <path d="${pathFor('UDF_pct')}" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+              <path d="${pathFor('LDF_pct')}" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
+              <path d="${pathFor('NDA_pct')}" fill="none" stroke="#e67e22" stroke-width="2"/>
+              ${xs.map((x, i) => {
+                const d = trajData[i];
+                return `
+                  <circle cx="${x}" cy="${yFn(d.UDF_pct)}" r="4" fill="#1565c0"/>
+                  <text x="${x}" y="${yFn(d.UDF_pct)-7}" font-size="9" text-anchor="middle" fill="#1565c0" font-weight="700">${d.UDF_pct}%</text>
+                  <circle cx="${x}" cy="${yFn(d.LDF_pct)}" r="4" fill="#d32f2f"/>
+                  <text x="${x}" y="${yFn(d.LDF_pct)+13}" font-size="9" text-anchor="middle" fill="#d32f2f" font-weight="700">${d.LDF_pct}%</text>
+                  <circle cx="${x}" cy="${yFn(d.NDA_pct)}" r="3.5" fill="#e67e22"/>
+                  <text x="${x}" y="176" font-size="9" text-anchor="middle" fill="#444" font-weight="600">${d.cycle.replace(' (May 3)','*').replace(' (May 4)','')}</text>
+                `;
+              }).join('')}
+            `;
+          })()}
+        </svg>
+      `;
+
+      document.getElementById('causes-container').innerHTML = `
+        <article class="cause-card">
+          <div class="cause-header">
+            <span class="cause-num">CAUSE 01</span>
+            <h3 class="cause-title">Unmodeled Macro Anti-Incumbency Wave (-7.7 pp LDF / +7.1 pp UDF Swing)</h3>
+          </div>
+          <div class="cause-body">
+            <p>After a historic decade of uninterrupted LDF rule (2016–2026), strong anti-incumbency set in over delayed welfare pensions, fiscal stress, rising prices, and controversies around temple administration (including the Sabarimala gold issue). Across Kerala, LDF's actual vote share fell from <strong>45.43% (2021)</strong> to <strong>37.64% (2026)</strong>, while UDF rose from <strong>39.47%</strong> to <strong>46.55%</strong> and NDA climbed from <strong>11.30%</strong> to <strong>14.13%</strong>.</p>
+            <p>Yet the forecast's unweighted constituency averages projected <strong>LDF 43.66% vs. UDF 41.19% (+2.47% LDF edge)</strong>—missing the real statewide UDF +8.91% lead by <strong>11.4 percentage points</strong>. Because the model had no macro anti-incumbency parameter, it misread a broad statewide wave.</p>
+            ${trajSvg}
+            <div class="sim-box">
+              <div class="sim-top">
+                <div>
+                  <strong style="font-size:0.9rem;">Interactive Counterfactual: What if the Model Included an Anti-Incumbency Swing?</strong>
+                  <div style="font-size:0.78rem;color:var(--text-muted);">Shift votes linearly from LDF to UDF across all 140 seats (keeping NDA constant) to test how much error was pure macro swing:</div>
+                </div>
+                <span class="mono" id="sim-val-label" style="font-weight:700;font-size:0.95rem;color:var(--udf)">+0.0 pp shift</span>
+              </div>
+              <input class="sim-slider" id="swing-slider" type="range" min="0" max="12" step="0.5" value="0" oninput="updateSwingSim(this.value)">
+              <div class="sim-metrics" id="sim-metrics"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="cause-card">
+          <div class="cause-header">
+            <span class="cause-num">CAUSE 02</span>
+            <h3 class="cause-title">Stale Historical Anchoring (2011–2021) &amp; Omission of Dec 2025 Local Body Polls</h3>
+          </div>
+          <div class="cause-body">
+            <p>The ensemble's base layer combined three assembly elections (2011, 2016, 2021) with one parliamentary election (2024 LS). Because 2016 (91 LDF) and 2021 (99 LDF) were two consecutive Left waves, historical averaging heavily outvoted the 2024 Lok Sabha tsunami (where UDF led <strong>111 segments</strong>, LDF <strong>18</strong>, and NDA <strong>11</strong>).</p>
+            <p>Crucially, in the <strong>70 battleground seats</strong> that LDF won in 2021 but UDF led in 2024 LS, the model expected 76% reversion back to LDF (predicting 53 LDF / 17 UDF). The exact mirror image occurred: <strong>UDF won 53, LDF kept 16, NDA won 1</strong>. Moreover, the model omitted the <strong>December 2025 Kerala Local Body Elections</strong>—held just 4 months before April 2026—where UDF swept civic bodies (38.81% vs LDF 33.45%) and BJP captured Thiruvananthapuram Corporation.</p>
+            <table class="data-table">
+              <thead><tr><th>Segment Group (2021 → 2024 LS)</th><th>Seats</th><th>Model Forecast</th><th>Actual 2026 Result</th><th>Model Hit Rate</th></tr></thead>
+              <tbody>
+                ${buckets.map(b => {
+                  const sub = rows.filter(b.filter);
+                  const cnt = arr => ['UDF','LDF','NDA'].map(a => `${a} ${arr.filter(x=>x===a).length}`).filter(s=>!s.endsWith(' 0')).join(' · ');
+                  const hits = sub.filter(r => r.hit).length;
+                  return `<tr>
+                    <td><strong>${b.label}</strong></td>
+                    <td class="mono">${sub.length}</td>
+                    <td>${cnt(sub.map(r=>r.predictedWinner))}</td>
+                    <td><strong>${cnt(sub.map(r=>r.actualWinner))}</strong></td>
+                    <td class="mono">${hits}/${sub.length} (${pct(hits,sub.length)}%)</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="cause-card">
+          <div class="cause-header">
+            <span class="cause-num">CAUSE 03</span>
+            <h3 class="cause-title">Reporter TV Online Survey Skew &amp; Asymmetric Incumbent Adjustments</h3>
+          </div>
+          <div class="cause-body">
+            <p>Reporter TV's digital survey (<em>"കേരളത്തിന്റെ മനസറിയാൻ"</em>) was an open, self-selected online poll rather than a probability sample. In digitally mobilized Kerala politics, LDF cadres heavily boosted sitting Left MLAs: LDF's 99 incumbents averaged <strong>${ldfMean}/10</strong> (minimum <strong>${ldfMin}</strong>—zero LDF MLAs below 5.0!), granting <strong>${ldfBoosted} of 99 LDF MLAs</strong> a +1.5% or +3.0% boost. Meanwhile, UDF's 41 incumbents averaged <strong>${udfMean}/10</strong> (min <strong>${udfMin}</strong>), penalizing <strong>${udfPenalized} of 41 UDF MLAs</strong> by -2.0% or -3.5%.</p>
+            <p>The actual ballots completely refuted those adjustments: <strong>20 out of 20 (100%) penalized UDF incumbents retained their seats for UDF</strong> (including Chalakudy, where a -3.5% penalty created the model's only wrong swing-seat call), whereas <strong>36 of 57 LDF incumbents boosted +1.5%</strong> and <strong>7 of 18 LDF-held seats boosted +3.0%</strong> lost—including #2-ranked Vattiyoorkavu (8.90) and #6-ranked Pathanapuram (8.51). Removing <code>surveyAdj</code> alone shifts the baseline from LDF 81 down toward LDF 74.</p>
+            ${histSvg}
+            <table class="data-table">
+              <thead><tr><th>Incumbent Tier (surveyAdj)</th><th>Seats</th><th>Predicted</th><th>Actual 2026</th><th>Hit Rate</th></tr></thead>
+              <tbody>
+                ${survBuckets.map(sb => {
+                  const sub = rows.filter(sb.fn);
+                  const cnt = arr => ['UDF','LDF','NDA'].map(a => `${a} ${arr.filter(x=>x===a).length}`).filter(s=>!s.endsWith(' 0')).join(' · ');
+                  const hits = sub.filter(r => r.hit).length;
+                  return `<tr>
+                    <td><strong>${sb.label}</strong></td>
+                    <td class="mono">${sub.length}</td>
+                    <td>${cnt(sub.map(r=>r.predictedWinner))}</td>
+                    <td><strong>${cnt(sub.map(r=>r.actualWinner))}</strong></td>
+                    <td class="mono">${hits}/${sub.length} (${pct(hits,sub.length)}%)</td>
+                  </tr>`;
+                }).join('')}
+              </tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="cause-card">
+          <div class="cause-header">
+            <span class="cause-num">CAUSE 04</span>
+            <h3 class="cause-title">Broken Confidence Calibration — "Safe" Predictions Missed 22% of the Time</h3>
+          </div>
+          <div class="cause-body">
+            <p>Adding +1.5% and +3.0% survey bonuses to sitting LDF MLAs artificially pushed dozens of fragile races over the 5% ("Lean") and 10% ("Safe") cutoffs. As a result, <strong>Lean predictions hit just 53.1%</strong>—worse than Toss-ups (62.2%)—and <strong>14 "Safe" LDF seats flipped</strong>. Interestingly, the model got <strong>19 of 20 predicted swing seats right</strong> (missing only Chalakudy), showing its directional detector worked where the base didn't block it, while missing 45 additional flips.</p>
+            <div class="grid-3" style="margin-top:12px;">
+              ${confStats.map(cs => `
+                <div style="padding:12px;border:1px solid var(--border-light);border-radius:8px;background:var(--bg-card-hover);">
+                  <div class="mono" style="font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;">${cs.c} Tier</div>
+                  <div style="font-size:1.5rem;font-weight:900;margin-top:2px;">${cs.acc}%</div>
+                  <div style="font-size:0.78rem;color:var(--text-muted);">${cs.ok}/${cs.total} correct (${cs.total - cs.ok} missed)</div>
+                </div>
+              `).join('')}
+            </div>
+            <div class="cc-section-label">All 14 "Safe" Misses (Click any to inspect on map)</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;">
+              ${safeMissList.map(r => `
+                <button class="mode-btn" style="font-size:0.74rem;padding:5px 9px;" onclick="focusSeat(${r.number})">
+                  #${r.number} ${r.constituency} <span style="color:var(--ldf)">+${r.predictedMargin.toFixed(1)}%</span> → <strong style="color:${AC[r.actualWinner]}">${r.actualWinner}</strong>
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        </article>
+
+        <article class="cause-card">
+          <div class="cause-header">
+            <span class="cause-num">CAUSE 05</span>
+            <h3 class="cause-title">Candidate Blindness, Rebel Revolts, Cabinet Rout &amp; Asymmetric NDA Breakthrough</h3>
+          </div>
+          <div class="cause-body">
+            <p>Even with the 2026 candidate list stored locally, the model scored races purely off past party shares and the <em>2021 incumbent MLA's</em> survey score. That created three localized shocks:</p>
+            <div class="grid-3" style="margin-top:12px;">
+              <div style="padding:14px;border:1px solid var(--border-light);border-radius:8px;background:var(--bg-card-hover);">
+                <strong style="font-size:0.88rem;">1. UDF-Backed CPI(M) Rebels</strong>
+                <p style="font-size:0.8rem;color:var(--text-muted);margin-top:6px;">Dissident Left leaders backed by UDF shattered decades-old red fortresses: <strong>Payyanur</strong> (V. Kunhikrishnan +7,487 vs +27.6% Safe LDF call), <strong>Taliparamba</strong> (T. K. Govindan +12,425 amid nepotism backlash), and <strong>Ambalappuzha</strong> (ex-minister G. Sudhakaran +27,935).</p>
+              </div>
+              <div style="padding:14px;border:1px solid var(--border-light);border-radius:8px;background:var(--bg-card-hover);">
+                <strong style="font-size:0.88rem;">2. Cabinet Minister Wipeout</strong>
+                <p style="font-size:0.8rem;color:var(--text-muted);margin-top:6px;">13 of 21 LDF ministers lost—including M. B. Rajesh (Thrithala), P. Rajeev (Kalamassery), Veena George (Aranmula), R. Bindu (Irinjalakuda), V. Sivankutty (Nemom), and J. Chinchu Rani (Chadayamangalam)—overwhelming incumbent personal ratings.</p>
+              </div>
+              <div style="padding:14px;border:1px solid var(--border-light);border-radius:8px;background:var(--bg-card-hover);">
+                <strong style="font-size:0.88rem;">3. TVM/Kollam vs. Thrissur NDA</strong>
+                <p style="font-size:0.8rem;color:var(--text-muted);margin-top:6px;">Model nailed Nemom (+1.9%) but missed <strong>Kazhakkoottam</strong> (V. Muraleedharan +428) and <strong>Chathannoor</strong> (+4,398) after BJP won TVM Corp in Dec 2025. Meanwhile in Thrissur (where NDA led 6 LS segments in 2024), NDA won 0 seats and LDF held 9/13.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+
+      updateSwingSim(0);
+    }
+
+    function updateSwingSim(val) {
+      const shift = parseFloat(val);
+      document.getElementById('sim-val-label').textContent = `+${shift.toFixed(1)} pp LDF→UDF`;
+      let tally = { UDF: 0, LDF: 0, NDA: 0 };
+      let hits = 0;
+      for (const r of rows) {
+        const l = r.ldfScore - shift;
+        const u = r.udfScore + shift;
+        const n = r.ndaScore;
+        const w = (u >= l && u >= n) ? 'UDF' : (l >= u && l >= n) ? 'LDF' : 'NDA';
+        tally[w]++;
+        if (w === r.actualWinner) hits++;
+      }
+      document.getElementById('sim-metrics').innerHTML = `
+        <div class="sim-chip" style="color:var(--udf)">Simulated UDF: ${tally.UDF} <span style="color:#777;font-weight:400">(actual 102)</span></div>
+        <div class="sim-chip" style="color:var(--ldf)">Simulated LDF: ${tally.LDF} <span style="color:#777;font-weight:400">(actual 35)</span></div>
+        <div class="sim-chip" style="color:var(--nda)">Simulated NDA: ${tally.NDA} <span style="color:#777;font-weight:400">(actual 3)</span></div>
+        <div class="sim-chip" style="color:var(--hit)">Seat Accuracy: ${hits}/140 (${pct(hits,140)}%)</div>
+      `;
+    }
+
+    function renderDistrictCompare() {
+      const districts = [...new Set(rows.map(r => r.district))];
+      const distRows = districts.map(d => {
+        const sub = rows.filter(r => r.district === d);
+        const hits = sub.filter(r => r.hit).length;
+        const pC = a => sub.filter(r => r.predictedWinner === a).length;
+        const aC = a => sub.filter(r => r.actualWinner === a).length;
+        return { d, total: sub.length, hits, acc: hits / sub.length, p: { LDF: pC('LDF'), UDF: pC('UDF'), NDA: pC('NDA') }, a: { LDF: aC('LDF'), UDF: aC('UDF'), NDA: aC('NDA') } };
+      }).sort((x, y) => x.acc - y.acc);
+
+      const barHtml = c => `
+        <div class="dist-bar">
+          ${c.LDF ? `<div class="dist-seg" style="flex:${c.LDF};background:${AC.LDF}">${c.LDF}</div>` : ''}
+          ${c.UDF ? `<div class="dist-seg" style="flex:${c.UDF};background:${AC.UDF}">${c.UDF}</div>` : ''}
+          ${c.NDA ? `<div class="dist-seg" style="flex:${c.NDA};background:${AC.NDA}">${c.NDA}</div>` : ''}
+        </div>
+      `;
+
+      document.getElementById('district-compare-card').innerHTML = `
+        <div class="dist-row" style="font-family:'DM Mono',monospace;font-size:0.7rem;color:var(--text-muted);text-transform:uppercase;border-bottom:1px solid var(--border);">
+          <div>District (Sorted Lowest Hit Rate)</div>
+          <div>May 3 Forecast</div>
+          <div>May 4 Actual</div>
+          <div style="text-align:right">Accuracy</div>
+        </div>
+        ${distRows.map(r => `
+          <div class="dist-row">
+            <div style="font-weight:700">${r.d} <span class="mono" style="color:var(--text-muted);font-size:0.72rem">(${r.total})</span></div>
+            <div>${barHtml(r.p)}</div>
+            <div>${barHtml(r.a)}</div>
+            <div class="mono" style="text-align:right;font-weight:700;color:${r.acc<0.6?'var(--miss)':r.acc>=0.85?'var(--hit)':'var(--text)'}">${r.hits}/${r.total} (${Math.round(r.acc*100)}%)</div>
+          </div>
+        `).join('')}
+      `;
+    }
+
+    function setMapMode(mode) {
+      mapMode = mode;
+      document.querySelectorAll('#map-controls .mode-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.mode === mode);
+      });
+      colorMap();
+      renderLegend();
+    }
+
+    function renderLegend() {
+      const el = document.getElementById('map-legend');
+      if (mapMode === 'error') {
+        el.innerHTML = `
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:#86efac;border:1px solid #16a34a"></div> Correct Call (94)</div>
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:#1565c0"></div> Missed: LDF → UDF (44)</div>
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:#e67e22"></div> Missed: LDF → NDA (2)</div>
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:#1565c0;outline:2px solid #991b1b"></div> Dark outline = "Safe" Miss (14)</div>
+        `;
+      } else {
+        el.innerHTML = `
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:var(--ldf)"></div> LDF (${mapMode==='actual'?35:81})</div>
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:var(--udf)"></div> UDF (${mapMode==='actual'?102:58})</div>
+          <div class="map-legend-item"><div class="map-legend-dot" style="background:var(--nda)"></div> NDA (${mapMode==='actual'?3:1})</div>
+        `;
+      }
+    }
+
+    async function loadMap() {
+      const res = await fetch('data/kla-map.svg');
+      let svgText = await res.text();
+      svgText = svgText.replace(/<style>.*?<\/style>/s, '');
+      const container = document.getElementById('map-container');
+      container.innerHTML = svgText;
+      const tooltip = document.getElementById('map-tooltip');
+
+      container.querySelectorAll('path').forEach(path => {
+        const qid = path.getAttribute('data-qid');
+        path.addEventListener('mouseenter', () => {
+          const r = rowByQid[qid];
+          if (r && tooltip) {
+            tooltip.innerHTML = `
+              <strong>#${r.number} ${r.constituency}</strong> (${r.district})<br>
+              Pred: <span style="color:${AC[r.predictedWinner]}">${r.predictedWinner}</span> (${r.confidence} +${r.predictedMargin.toFixed(1)}%)<br>
+              Actual: <span style="color:${AC[r.actualWinner]}">${r.actualWinner}</span> (${r.actualParty} · ${r.winnerName})
+              ${r.hit ? ' · <strong style="color:#86efac">HIT</strong>' : ' · <strong style="color:#fca5a5">MISS</strong>'}
+            `;
+            tooltip.style.display = 'block';
+          }
+        });
+        path.addEventListener('mousemove', e => {
+          if (tooltip) { tooltip.style.left = (e.clientX + 14) + 'px'; tooltip.style.top = (e.clientY - 10) + 'px'; }
+        });
+        path.addEventListener('mouseleave', () => { if (tooltip) tooltip.style.display = 'none'; });
+        path.addEventListener('click', () => {
+          const r = rowByQid[qid];
+          if (r) selectConstituency(r.number, false);
+        });
+      });
+
+      renderLegend();
+      colorMap();
+    }
+
+    function colorMap() {
+      const container = document.getElementById('map-container');
+      if (!container) return;
+      container.querySelectorAll('path').forEach(path => {
+        const qid = path.getAttribute('data-qid');
+        const r = rowByQid[qid];
+        if (!r) return;
+
+        if (mapMode === 'error') {
+          if (r.hit) {
+            path.style.fill = '#bbf7d0';
+            path.style.opacity = '0.78';
+            path.style.stroke = '#15803d';
+            path.style.strokeWidth = '0.0025';
+          } else {
+            path.style.fill = AC[r.actualWinner];
+            path.style.opacity = r.safeMiss ? '1' : '0.82';
+            path.style.stroke = r.safeMiss ? '#7f1d1d' : '#1a1a1a';
+            path.style.strokeWidth = r.safeMiss ? '0.009' : '0.003';
+          }
+        } else if (mapMode === 'actual') {
+          path.style.fill = AC[r.actualWinner];
+          path.style.opacity = '0.88';
+          path.style.stroke = '#222';
+          path.style.strokeWidth = '0.003';
+        } else {
+          path.style.fill = AC[r.predictedWinner];
+          path.style.opacity = r.confidence === 'Safe' ? '0.92' : r.confidence === 'Lean' ? '0.65' : '0.4';
+          path.style.stroke = '#222';
+          path.style.strokeWidth = '0.003';
+        }
+
+        if (selectedNum === r.number) {
+          path.style.stroke = '#ffd700';
+          path.style.strokeWidth = '0.015';
+          path.style.opacity = '1';
+        }
+      });
+    }
+
+    function autoDiagnosis(r) {
+      if (r.note) return r.note;
+      const parts = [];
+      if (!r.hit) {
+        if (r.lokWinner2024 === r.actualWinner) {
+          parts.push(`2024 Lok Sabha already pointed to ${r.lokWinner2024}, but the 2011–2021 history pulled the forecast back to ${r.predictedWinner}.`);
+        } else {
+          parts.push(`Both 2021 and 2024 LS favored ${r.lokWinner2024}, so the 2026 ${r.actualWinner} flip reflects the late anti-incumbency wave.`);
+        }
+        if (r.surveyAdj > 0 && r.incAlliance === 'LDF') {
+          parts.push(`Reporter TV's ${r.surveyScore.toFixed(2)}/10 rating added a +${r.surveyAdj.toFixed(1)}% LDF boost, widening the false margin.`);
+        }
+        if (r.safeMiss) {
+          parts.push(`Rated "Safe" (+${r.predictedMargin.toFixed(1)}%) with zero uncertainty buffer.`);
+        }
+      } else {
+        if (r.actualWinner === 'UDF' && r.surveyAdj < 0) {
+          parts.push(`Model correctly called UDF despite penalizing the UDF incumbent (${r.surveyScore.toFixed(2)}/10, ${r.surveyAdj.toFixed(1)}%).`);
+        } else {
+          parts.push(`Correct call: ${r.actualWinner} won in line with the ${r.lokWinner2024 === r.actualWinner ? '2024 Lok Sabha lead and ' : ''}final tally.`);
+        }
+      }
+      return parts.join(' ');
+    }
+
+    function renderCard() {
+      const wrap = document.getElementById('card-wrap');
+      const r = rows.find(x => x.number === selectedNum);
+      if (!r) return;
+
+      const statusBadge = r.safeMiss
+        ? '<span class="status-pill status-safemiss">Safe Miss</span>'
+        : r.hit
+          ? '<span class="status-pill status-hit">Correct Call</span>'
+          : '<span class="status-pill status-miss">Forecast Miss</span>';
+
+      wrap.innerHTML = `
+        <div class="card-content">
+          <div class="cc-header">
+            <div>
+              <div class="cc-name-row">
+                <span class="cc-number">#${r.number}</span>
+                <span class="cc-name">${r.constituency}</span>
+                ${statusBadge}
+              </div>
+              <div class="cc-district">${r.district} District</div>
+            </div>
+          </div>
+
+          <div class="compare-vs">
+            <div class="vs-box">
+              <div class="vs-label">May 3 Forecast</div>
+              <div class="vs-val">
+                <span class="badge" style="background:${AC[r.predictedWinner]}">${r.predictedWinner}</span>
+                <span class="conf-badge ${CONF_CLS[r.confidence]}">${r.confidence}</span>
+              </div>
+              <div class="vs-sub">Margin +${r.predictedMargin.toFixed(2)}%</div>
+            </div>
+            <div class="vs-box" style="${r.hit ? '' : 'border-color:#fca5a5;background:#fff7f7;'}">
+              <div class="vs-label">May 4 Actual Result</div>
+              <div class="vs-val">
+                <span class="badge" style="background:${AC[r.actualWinner]}">${r.actualWinner}</span>
+                <span style="font-size:0.86rem">${r.actualParty}</span>
+              </div>
+              <div class="vs-sub">${r.winnerName}${r.marginVotes ? ` · +${r.marginVotes.toLocaleString()} votes` : ''}</div>
+            </div>
+          </div>
+
+          <div class="cc-section-label">Model Projected Vote Shares</div>
+          ${['LDF', 'UDF', 'NDA'].map(a => `
+            <div class="cc-vote-row">
+              <span class="cc-vote-label" style="color:${AC[a]}">${a}</span>
+              <div class="cc-vote-bar-bg"><div class="cc-vote-bar" style="width:${r[a.toLowerCase()+'Score']}%;background:${AC[a]}"></div></div>
+              <span class="cc-vote-pct">${r[a.toLowerCase()+'Score'].toFixed(1)}%</span>
+            </div>
+          `).join('')}
+
+          <div class="cc-section-label">Election Trajectory (2011 → 2026)</div>
+          <div class="history-pills">
+            <span class="history-year">2011</span><span class="badge" style="background:${AC[r.winner2011]}">${r.winner2011}</span>
+            <span class="history-year">2016</span><span class="badge" style="background:${AC[r.winner2016]}">${r.winner2016}</span>
+            <span class="history-year">2021</span><span class="badge" style="background:${AC[r.winner2021]}">${r.winner2021}</span>
+            <span class="history-year">24 LS</span><span class="badge" style="background:${AC[r.lokWinner2024]}">${r.lokWinner2024}</span>
+            <span class="history-year">2026</span><span class="badge" style="background:${AC[r.actualWinner]}">${r.actualWinner}</span>
+          </div>
+
+          <div class="cc-section-label">Reporter TV Survey Signal (${r.incAlliance} Incumbent)</div>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:0.82rem;background:var(--bg-card-hover);padding:10px 12px;border-radius:8px;border:1px solid var(--border-light);">
+            <span>Score: <strong>${r.surveyScore !== null ? r.surveyScore.toFixed(2) : '—'}/10</strong></span>
+            <span>Rank: <strong>#${r.surveyRank ?? '—'}/140</strong></span>
+            <span>Model Adj: <strong style="color:${r.surveyAdj > 0 ? 'var(--hit)' : r.surveyAdj < 0 ? 'var(--miss)' : 'var(--text-muted)'}">${r.surveyAdj > 0 ? '+' : ''}${r.surveyAdj.toFixed(1)}%</strong></span>
+          </div>
+
+          <div class="forensic-note">
+            <strong>Forensic Diagnosis:</strong> ${autoDiagnosis(r)}
+          </div>
+
+          ${r.candidates ? `
+            <div class="cc-section-label">2026 Candidates</div>
+            <div class="cand-grid">
+              ${['LDF', 'UDF', 'NDA'].map(a => {
+                const isW = r.actualWinner === a;
+                return `
+                  <div class="cand-card ${isW ? 'winner-card' : ''}" style="border-top:3px solid ${AC[a]}">
+                    <div class="cand-img-wrap"><img src="${r.candidates[a].image}" onerror="this.style.display='none'" alt="${r.candidates[a].name}"></div>
+                    <div class="cand-name" title="${r.candidates[a].name}">${r.candidates[a].name}</div>
+                    <div class="cand-party" style="color:${AC[a]}">${a}</div>
+                    ${isW ? '<div class="winner-tag">✓ Winner</div>' : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    function selectConstituency(num, shouldScroll = false) {
+      selectedNum = num;
+      renderCard();
+      renderTable();
+      colorMap();
+      if (shouldScroll) {
+        document.getElementById('card-wrap').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function focusSeat(num) {
+      selectConstituency(num, true);
+      document.querySelector('.map-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function renderFilters() {
+      const districts = [...new Set(rows.map(r => r.district))].sort();
+      document.getElementById('table-filters').innerHTML = `
+        <input type="text" placeholder="Search constituency, district, or winner..." value="${fSearch}" oninput="fSearch=this.value;renderTable()">
+        <select onchange="fOutcome=this.value;renderTable()">
+          <option value="all" ${fOutcome==='all'?'selected':''}>All 140 Seats</option>
+          <option value="miss" ${fOutcome==='miss'?'selected':''}>Missed Only (46)</option>
+          <option value="safemiss" ${fOutcome==='safemiss'?'selected':''}>Safe Misses Only (14)</option>
+          <option value="hit" ${fOutcome==='hit'?'selected':''}>Correct Only (94)</option>
+          <option value="flip21" ${fOutcome==='flip21'?'selected':''}>Flipped vs 2021 (64)</option>
+          <option value="ls24diff" ${fOutcome==='ls24diff'?'selected':''}>Model ≠ 2024 LS (64)</option>
+        </select>
+        <select onchange="fPred=this.value;renderTable()">
+          <option value="All">Predicted: All</option>
+          <option value="LDF">Predicted: LDF</option>
+          <option value="UDF">Predicted: UDF</option>
+          <option value="NDA">Predicted: NDA</option>
+        </select>
+        <select onchange="fAct=this.value;renderTable()">
+          <option value="All">Actual: All</option>
+          <option value="UDF">Actual: UDF</option>
+          <option value="LDF">Actual: LDF</option>
+          <option value="NDA">Actual: NDA</option>
+        </select>
+        <select onchange="fDistrict=this.value;renderTable()">
+          <option value="All">All Districts</option>
+          ${districts.map(d => `<option value="${d}">${d}</option>`).join('')}
+        </select>
+      `;
+    }
+
+    function getFilteredRows() {
+      let list = [...rows];
+      if (fOutcome === 'miss') list = list.filter(r => !r.hit);
+      else if (fOutcome === 'safemiss') list = list.filter(r => r.safeMiss);
+      else if (fOutcome === 'hit') list = list.filter(r => r.hit);
+      else if (fOutcome === 'flip21') list = list.filter(r => r.flipped2021);
+      else if (fOutcome === 'ls24diff') list = list.filter(r => r.ls24Disagreed);
+
+      if (fPred !== 'All') list = list.filter(r => r.predictedWinner === fPred);
+      if (fAct !== 'All') list = list.filter(r => r.actualWinner === fAct);
+      if (fDistrict !== 'All') list = list.filter(r => r.district === fDistrict);
+      if (fSearch) {
+        const q = fSearch.toLowerCase();
+        list = list.filter(r =>
+          r.constituency.toLowerCase().includes(q) ||
+          r.district.toLowerCase().includes(q) ||
+          r.winnerName.toLowerCase().includes(q)
+        );
+      }
+
+      list.sort((a, b) => {
+        const va = a[sortKey], vb = b[sortKey];
+        if (typeof va === 'string') return sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+        return sortAsc ? (va ?? -999) - (vb ?? -999) : (vb ?? -999) - (va ?? -999);
+      });
+      return list;
+    }
+
+    function toggleSort(key) {
+      if (sortKey === key) sortAsc = !sortAsc;
+      else { sortKey = key; sortAsc = true; }
+      renderTable();
+    }
+
+    function sortIcon(key) { return sortKey === key ? (sortAsc ? '↑' : '↓') : ''; }
+
+    function renderTable() {
+      const list = getFilteredRows();
+      document.getElementById('table-count').textContent = `Showing ${list.length} of 140 constituencies (click any row to inspect)`;
+      document.getElementById('audit-table').innerHTML = `
+        <thead>
+          <tr>
+            <th onclick="toggleSort('number')"># ${sortIcon('number')}</th>
+            <th onclick="toggleSort('constituency')">Constituency ${sortIcon('constituency')}</th>
+            <th onclick="toggleSort('district')">District ${sortIcon('district')}</th>
+            <th onclick="toggleSort('predictedWinner')">Predicted ${sortIcon('predictedWinner')}</th>
+            <th onclick="toggleSort('predictedMargin')">Margin ${sortIcon('predictedMargin')}</th>
+            <th>Conf.</th>
+            <th>24 LS</th>
+            <th onclick="toggleSort('surveyScore')">Survey ${sortIcon('surveyScore')}</th>
+            <th onclick="toggleSort('actualWinner')">Actual ${sortIcon('actualWinner')}</th>
+            <th>Winner &amp; Party</th>
+            <th>Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${list.map(r => `
+            <tr onclick="selectConstituency(${r.number}, true)" class="${selectedNum===r.number ? 'active-row' : (!r.hit ? 'miss-row' : '')}">
+              <td class="mono">${r.number}</td>
+              <td><strong>${r.constituency}</strong></td>
+              <td>${r.district}</td>
+              <td><span class="badge" style="background:${AC[r.predictedWinner]}">${r.predictedWinner}</span></td>
+              <td class="mono">+${r.predictedMargin.toFixed(1)}%</td>
+              <td><span class="conf-badge ${CONF_CLS[r.confidence]}">${r.confidence}</span></td>
+              <td><span class="badge" style="background:${AC[r.lokWinner2024]}">${r.lokWinner2024}</span></td>
+              <td class="mono">${r.surveyScore.toFixed(2)} <span style="color:${r.surveyAdj>0?'var(--hit)':r.surveyAdj<0?'var(--miss)':'#888'}">(${r.surveyAdj>0?'+':''}${r.surveyAdj})</span></td>
+              <td><span class="badge" style="background:${AC[r.actualWinner]}">${r.actualWinner}</span></td>
+              <td>${r.winnerName} <span class="mono" style="color:var(--text-muted);font-size:0.72rem">(${r.actualParty})</span></td>
+              <td>${r.safeMiss ? '<span class="status-pill status-safemiss">Safe Miss</span>' : r.hit ? '<span class="status-pill status-hit">Hit</span>' : '<span class="status-pill status-miss">Miss</span>'}</td>
+            </tr>
+          `).join('')}
+        </tbody>
+      `;
+    }
+
+    init();
+  </script>
+</body>
+</html>
